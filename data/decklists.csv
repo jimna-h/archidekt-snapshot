@@ -1101,3 +1101,7 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-11-22,17493352,The Queen of Dale,hob,Normal,true,1
 2026-11-24,5714358,"Bilbo, Fellow Conspirator",hoc,Foil,true,1
 2026-11-24,5714358,"Mutagen Man, Living Ooze",tmt,Foil,false,0
+2026-11-28,25536840,Approach of the Second Sun,sta,Etched,false,1
+2026-11-28,25536840,Approach of the Second Sun,sta,Normal,true,0
+2026-11-28,26722467,Share the Spoils,afc,Normal,false,1
+2026-11-28,26722467,Share the Spoils,afc,Normal,true,0
