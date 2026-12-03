@@ -1728,14 +1728,9 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-03,Vandalblast,sld,Foil,3.22,5.49,3.2
 2026-12-03,Avatar's Wrath,tla,Normal,4.7,6.49,4.24
 2026-12-03,Flickering Hound,fra,Normal,4.44,6.49,4.13
-2026-12-03,Bloodstained Mire,mh3,Normal,19.4,27.99,19.13
 2026-12-03,Oltec Matterweaver,big,Normal,2.05,2.29,0.95
-2026-12-03,Flooded Strand,mh3,Normal,18.03,23.99,15.3
-2026-12-03,Windswept Heath,mh3,Normal,13.24,17.99,10.88
 2026-12-03,Welcoming Vampire,tdc,Normal,3.04,6.49,4.13
 2026-12-03,Arid Mesa,mh2,Normal,31.25,37.99,27.07
-2026-12-03,Marsh Flats,mh2,Normal,32.98,44.99,28.63
-2026-12-03,Scalding Tarn,mh2,Normal,36.18,44.99,29.49
 2026-12-03,The Lonely Mountain,hob,Normal,0.38,0.99,0.56
 2026-12-03,Sundown Pass,sos,Normal,2.73,4.49,3.22
 2026-12-03,Sunscorched Divide,soc,Normal,0.3,0.69,0.25
@@ -1748,16 +1743,17 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-03,Elegant Parlor,mkm,Normal,8.42,15.99,9.62
 2026-12-03,Fabled Passage,frc,Normal,0.63,1.79,1.06
 2026-12-03,Rugged Prairie,soc,Normal,0.33,0.79,0.36
-2026-12-03,Prismatic Vista,mh1,Normal,31.66,39.99,33.06
 2026-12-03,Battlefield Forge,trc,Normal,0.21,0.59,0.31
 2026-12-03,Sundering Eruption // Volcanic Fissure,mh3,Normal,1.09,3.99,1.14
 2026-12-03,Sunbillow Verge,dft,Normal,11.6,18.99,9.36
 2026-12-03,Clifftop Retreat,trc,Normal,0.26,0.49,0.21
 2026-12-03,Legion Leadership // Legion Stronghold,mh3,Normal,0.45,1.29,0.47
-2026-12-03,Mountain,pip,Normal,0.2,0.49,0.18
 2026-12-03,Brightblade Stoat,blb,Normal,0.19,0.35,0.15
 2026-12-03,Command Tower,trc,Normal,0.35,0.99,0.23
 2026-12-03,Arena of Glory,mh3,Normal,9.94,15.99,9.3
+2026-12-03,Flamekin Village,ecc,Normal,0.29,0.69,0.36
+2026-12-03,Karn's Bastion,sld,Foil,8.23,8.99,5.37
+2026-12-03,Mountain,pip,Normal,0.2,0.49,0.18
 2026-12-03,The Gaffer,ltc,Normal,6.86,10.99,7.96
 2026-12-03,Leonin Elder,mrd,Normal,0.31,0.79,0.42
 2026-12-03,Ashes of the Abhorrent,xln,Normal,0.72,1.29,1.0
@@ -2204,6 +2200,7 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-03,Spire Garden,clb,Normal,6.97,10.99,8.0
 2026-12-03,Temple Garden,rvr,Normal,9.04,11.99,6.98
 2026-12-03,Sunpetal Grove,tdc,Normal,0.42,0.99,0.69
+2026-12-03,Windswept Heath,mh3,Normal,13.24,17.99,10.88
 2026-12-03,Overgrown Farmland,fra,Normal,1.26,1.99,0.86
 2026-12-03,Studious First-Year // Rampant Growth,sos,Foil,0.44,0.79,0.21
 2026-12-03,Soul Partition,bro,Normal,0.48,1.79,0.25
@@ -2422,6 +2419,7 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-03,Temple of the False God,cm2,Normal,0.28,0.35,0.19
 2026-12-03,Scavenger Grounds,c21,Normal,0.48,0.49,2.0
 2026-12-03,Mariposa Military Base,pip,Normal,0.47,0.59,0.23
+2026-12-03,Prismatic Vista,mh1,Normal,31.66,39.99,33.06
 2026-12-03,Talon Gates of Madara,m3c,Normal,30.47,32.99,24.15
 2026-12-03,Terrain Generator,clb,Normal,2.62,4.99,1.66
 2026-12-03,Witch's Clinic,c21,Normal,6.35,13.99,5.37
