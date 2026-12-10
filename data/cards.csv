@@ -3,6 +3,7 @@ card_name,type_line,mana_value,color_identity
 Abandoned Air Temple,Land,0,W
 Abhorrent Oculus,Creature — Eye,3,U
 Abolish,Instant,3,W
+Abrade,Instant,2,R
 Academy Manufactor,Artifact Creature — Assembly-Worker,3,
 Academy Ruins,Legendary Land,0,U
 Access Tunnel,Land,0,
@@ -21,6 +22,7 @@ Ajani's Anguish,Enchantment,1,R
 "Akiri, Fearless Voyager",Legendary Creature — Warrior Kor,3,WR
 Alhammarret's Archive,Legendary Artifact,5,
 Altar of Dementia,Artifact,2,
+Amy Rose,Legendary Creature — Warrior Hedgehog,4,WR
 Ancient Den,Artifact Land,0,W
 Ancient Tomb,Land,0,
 Angel of Indemnity,Creature — Warrior Angel,6,W
@@ -125,6 +127,7 @@ Charismatic Conqueror,Creature — Vampire Soldier,2,W
 Chivalric Alliance,Enchantment,2,W
 Chocobo Camp,Land,0,G
 Choose Your Weapon,Instant,3,G
+Chromatic Lantern,Artifact,3,
 Chromatic Orrery,Legendary Artifact,7,
 Chrome Mox,Artifact,0,
 Chthonian Nightmare,Enchantment,2,B
@@ -245,6 +248,7 @@ Field of the Dead,Land,0,
 Firebender Ascension,Enchantment,2,R
 Five Hundred Year Diary,Legendary Artifact — Clue Book,4,U
 Flagstones of Trokair,Legendary Land,0,W
+Flamekin Village,Land,0,R
 Flaming Fist,Legendary Enchantment — Background,3,W
 Flare of Denial,Instant,3,U
 Flickering Hound,Creature — Dog,4,W
@@ -281,6 +285,7 @@ Glasspool Mimic // Glasspool Shore,Creature — Rogue Shapeshifter,3,U
 Glitch Interpreter,Creature — Human Wizard,3,U
 Gloomlake Verge,Land,0,UB
 Godless Shrine,Land — Plains Swamp,0,WB
+"Gogo, Mysterious Mime",Legendary Creature — Wizard,4,R
 Golgari Thug,Creature — Human Warrior,2,B
 "Gollum, Obsessed Stalker",Legendary Creature — Horror Halfling,2,B
 Gossip's Talent,Enchantment — Class,2,U
@@ -345,6 +350,7 @@ Inkshield,Instant,5,WB
 "Inner Calm, Outer Strength",Instant — Arcane,3,G
 Inspiring Overseer,Creature — Cleric Angel,3,W
 Inspiring Statuary,Artifact,3,
+Inspiring Vantage,Land,0,WR
 Into the Flood Maw,Instant,1,U
 Invasion of Gobakhan // Lightshield Array,Battle — Siege,2,W
 Inventors' Fair,Legendary Land,0,
@@ -365,6 +371,7 @@ Kami of Celebration,Creature — Spirit,5,R
 Kami of False Hope,Creature — Spirit,1,W
 Kami of Whispered Hopes,Creature — Spirit,3,G
 Kappa Cannoneer,Artifact Creature — Warrior Turtle,6,U
+Karn's Bastion,Land,0,
 "Katara, Water Tribe's Hope",Legendary Creature — Human Warrior Ally,5,WU
 "Kediss, Emberclaw Familiar",Legendary Creature — Elemental Lizard,2,R
 "Kellan, the Fae-Blooded // Birthright Boon",Legendary Creature — Human Faerie,3,WR
@@ -469,6 +476,7 @@ Ohran Frostfang,Snow Creature — Snake,5,G
 "Oko, Thief of Crowns",Legendary Planeswalker — Oko,3,UG
 Oltec Matterweaver,Creature — Human Artificer,3,W
 Ominous Cemetery,Land,0,
+Opera Love Song,Instant,2,R
 Orcish Bowmasters,Creature — Archer Orc,2,B
 Orochi Soul-Reaver,Creature — Rogue Snake Ninja,6,B
 Orzhov Signet,Artifact,2,WB
@@ -518,6 +526,7 @@ Ranger's Guile,Instant,1,G
 Razorgrass Ambush // Razorgrass Field,Instant,2,W
 Razortide Bridge,Artifact Land,0,WU
 Razorverge Thicket,Land,0,WG
+Reckless Impulse,Sorcery,2,R
 Reclamation Sage,Creature — Elf Shaman,3,G
 Reconnaissance Mission,Enchantment,4,U
 Recruiter of the Guard,Creature — Human Soldier,3,W
@@ -528,6 +537,7 @@ Rejuvenating Springs,Land,0,UG
 Relic of Legends,Artifact,3,
 Reliquary Tower,Land,0,
 Remote Farm,Land,0,W
+Replicator,Artifact,2,
 Restoration Angel,Creature — Angel,4,W
 Restoration Seminar,Sorcery — Lesson,7,W
 Return of the Wildspeaker,Instant,5,G
@@ -640,8 +650,10 @@ Spirited Companion,Enchantment Creature — Dog,2,W
 Springheart Nantuko,Enchantment Creature — Monk Insect,2,G
 Spry and Mighty,Sorcery,5,G
 Spyglass Siren,Creature — Pirate Siren,1,U
+Staff of Compleation,Artifact,3,
 Starfleet Communicator,Artifact — Equipment Communicator,3,
 Starscape Cleric,Creature — Cleric Bat,2,B
+Starting Town,Land — Town,0,
 Steelshaper's Gift,Sorcery,1,W
 Stinkweed Imp,Creature — Imp,3,B
 Stitcher's Supplier,Creature — Zombie,1,B
@@ -705,6 +717,7 @@ The Goose Mother,Legendary Creature — Bird Hydra,2,UG
 The Great Henge,Legendary Artifact,9,G
 The Grey Havens,Legendary Land,0,
 The Indomitable,Legendary Artifact — Vehicle,4,U
+The Jolly Balloon Man,Legendary Creature — Human Clown,3,WR
 The Lonely Mountain,Land — Mountain,0,R
 The Meathook Massacre,Legendary Enchantment,2,B
 The One Ring,Legendary Artifact,4,
@@ -725,6 +738,7 @@ Thieving Skydiver,Creature — Merfolk Rogue,2,U
 Thornglint Bridge,Artifact Land,0,WG
 Thornspire Verge,Land,0,RG
 Thran Dynamo,Artifact,4,
+Three Blind Mice,Enchantment — Saga,3,W
 Three Tree City,Legendary Land,0,
 Three Visits,Sorcery,2,G
 Throne of Geth,Artifact,2,
@@ -822,6 +836,7 @@ Wood Elves,Creature — Elf Scout,3,G
 Wooded Bastion,Land,0,WG
 Wooded Foothills,Land,0,
 Woodland Cemetery,Land,0,BG
+Wrenn's Resolve,Sorcery,2,R
 Wu Light Cavalry,Creature — Human Soldier,2,U
 Wurmcoil Engine,Artifact Creature — Wurm Phyrexian,6,
 "Wyleth, Soul of Steel",Legendary Creature — Human Warrior,3,WR
