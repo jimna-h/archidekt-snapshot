@@ -392,6 +392,10 @@ function renderDecks() {
       <span class="ddelta num ${tone(st.dFirst)}">${st.dFirst == null ? "" : signed(st.dFirst)}</span>
     </button>`;
   const all = sortBy(realDecks().map(deckStats), deckSort);
+  if (deckSort.k === "name") all.sort((a, b) => {
+    const ca = deckMeta.get(a.id)?.created_at || "", cb = deckMeta.get(b.id)?.created_at || "";
+    return (ca ? Date.parse(ca) : Infinity) - (cb ? Date.parse(cb) : Infinity) || a.name.localeCompare(b.name);
+  });
   const real = [...all.filter(s => !s.stale), ...all.filter(s => s.stale)];
   $("deckList").innerHTML = item(deckStats(decks.get(ALL))) + item(deckStats(decks.get(AVG))) + `<div class="deck-sep" role="presentation"></div>` + real.map(item).join("");
 }

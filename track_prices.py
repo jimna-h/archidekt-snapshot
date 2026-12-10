@@ -87,7 +87,7 @@ FIELDNAMES = [
 
 DECK_FIELDNAMES = ["deck_id", "deck_name", "commanders", "commander_ids", "first_seen", "last_seen",
                    # for the deck cards: Archidekt's bracket setting and the cards behind it
-                   "bracket", "owner", "updated", "game_changers", "nonland_tutors",
+                   "created_at", "bracket", "owner", "updated", "game_changers", "nonland_tutors",
                    "mass_land_denial", "extra_turns", "combos"]
 PROFILE_FIELDS = DECK_FIELDNAMES[6:]
 TOTAL_FIELDNAMES = ["date", "deck_id", "cards"] + [
@@ -271,6 +271,8 @@ def deck_profile(deck, entries):
             combos[pair] = int(sum(mana[n] for n in pair))
     combo_text = " | ".join(f"{a} + {b} ({mv})" for (a, b), mv in sorted(combos.items(), key=lambda x: (x[1], x[0])))
     return {
+        # Archidekt creation time; used to keep deck lists in their original order.
+        "created_at": deck.get("createdAt") or "",
         "bracket": deck.get("edhBracket") or "",
         "owner": (deck.get("owner") or {}).get("username", ""),
         # when the deck was last edited on Archidekt, as a local date
