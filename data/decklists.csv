@@ -1244,3 +1244,5 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-12-09,28192021,"Wyleth, Soul of Steel",cmr,Foil,true,0
 2026-12-10,5714358,Chromatic Lantern,brr,Normal,true,1
 2026-12-10,5714358,Chromatic Lantern,rvr,Normal,true,0
+2026-12-12,26722467,"Kutzil, Malamet Exemplar",lci,Normal,false,0
+2026-12-12,26722467,Wild Wasteland,pip,Normal,true,1
