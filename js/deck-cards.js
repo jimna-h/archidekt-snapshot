@@ -97,7 +97,7 @@ function fitGameChangers() {
 }
 
 function renderDeckCards() {
-  const list = sortBy(realDecks().filter(d => !isStale(d)), { k: "name", dir: 1 });
+  const list = realDecks().filter(d => !isStale(d)).sort(compareDeckCreation);
   $("cardSheet").innerHTML = list.map(deckCardHtml).join("") || `<div class="muted">No decks yet.</div>`;
   // load every card's art up front, so printing never catches an image that hasn't loaded yet
   $("cardSheet").querySelectorAll("img").forEach(img => img.loading = "eager");
