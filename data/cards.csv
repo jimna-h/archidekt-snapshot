@@ -45,6 +45,7 @@ Arid Mesa,Land,0,
 "Arwen, Weaver of Hope",Legendary Creature — Elf Noble,3,G
 Ash Barrens,Land,0,
 Ashes of the Abhorrent,Enchantment,2,W
+Ashnod's Altar,Artifact,3,
 Astrid Peth,Legendary Creature — Human,2,W
 Augur of Autumn,Creature — Human Druid,3,G
 Aunt May,Legendary Creature — Human Citizen,1,W
@@ -166,6 +167,7 @@ Darkstar Augur,Creature — Bat Warlock,3,B
 Dauthi Voidwalker,Creature — Rogue Dauthi,2,B
 "David and Carol Marcus, Creators",Legendary Creature — Human Scientist,3,G
 "Daxos, Blessed by the Sun",Legendary Enchantment Creature — Demigod,2,W
+Deadeye Navigator,Creature — Spirit,6,U
 Deadly Rollick,Instant,4,B
 "Deadpool, Trading Card",Legendary Creature — Mutant Mercenary Hero,4,BR
 Deathcap Glade,Land,0,BG
@@ -281,6 +283,7 @@ Giant Growth,Instant,1,G
 Gift of the Viper,Instant,1,G
 Gilded Lotus,Artifact,5,
 "Gix, Yawgmoth Praetor",Legendary Creature — Praetor Phyrexian,3,B
+Glaring Fleshraker,Creature — Eldrazi Drone,3,
 Glasspool Mimic // Glasspool Shore,Creature — Rogue Shapeshifter,3,U
 Glitch Interpreter,Creature — Human Wizard,3,U
 Gloomlake Verge,Land,0,UB
@@ -293,6 +296,7 @@ Graduation Day,Enchantment,1,W
 Graham O'Brien,Legendary Creature — Human Pilot,2,G
 Grasslands,Land,0,
 Grateful Apparition,Creature — Spirit,2,W
+Gray Merchant of Asphodel,Creature — Zombie,5,B
 "Grazilaxx, Illithid Scholar",Legendary Creature — Horror,3,U
 Great Hall of the Citadel,Land,0,
 Grim Hireling,Creature — Rogue Tiefling,4,B
@@ -335,6 +339,7 @@ Homeward Path,Land,0,
 Horizon Canopy,Land,0,WG
 Horizon of Progress,Land,0,
 Horn of Gondor,Legendary Artifact,3,
+Hullbreaker Horror,Creature — Horror Kraken,7,U
 Hushwood Verge,Land,0,WG
 Icetill Explorer,Creature — Scout Insect,4,G
 Idol of Oblivion,Artifact,2,
@@ -393,6 +398,7 @@ Legion Leadership // Legion Stronghold,Instant,2,WR
 "Legion's Landing // Adanto, the First Fort",Legendary Enchantment,1,W
 "Leonardo, Cutting Edge",Legendary Creature — Mutant Ninja Turtle,2,W
 Leonin Elder,Creature — Cleric Cat,1,W
+Leveler,Artifact Creature — Juggernaut,5,
 Lifecreed Duo,Creature — Bird Bat,2,W
 Lightning Greaves,Artifact — Equipment,2,
 "Lightning, Army of One",Legendary Creature — Human Soldier,3,WR
@@ -417,6 +423,7 @@ Luminarch Ascension,Enchantment,2,W
 Lunarch Veteran // Luminous Phantom,Creature — Human Cleric,1,W
 Lush Portico,Land — Plains Forest,0,WG
 "Lyra, Archangel of Dawn",Legendary Creature — Knight Angel,3,W
+Maester Seymour,Legendary Creature — Human Cleric Elf,3,G
 Mage-Ring Network,Land,0,
 "Malcolm, Alluring Scoundrel",Legendary Creature — Pirate Siren,2,U
 "Malcolm, Keen-Eyed Navigator",Legendary Creature — Pirate Siren,3,U
@@ -456,14 +463,18 @@ Morphic Pool,Land,0,UB
 Mosswort Bridge,Land,0,G
 Mountain,Basic Land — Mountain,0,R
 Mountain Valley,Land,0,
+Mox Amber,Legendary Artifact,0,
+Mox Opal,Legendary Artifact,0,
 "Mutagen Man, Living Ooze",Legendary Creature — Ooze Mutant,2,G
 Mutagenic Growth,Instant,1,G
 Myriad Landscape,Land,0,
+Mystic Sanctuary,Land — Island,0,U
 Mystifying Maze,Land,0,
 Nature's Lore,Sorcery,2,G
 Necron Deathmark,Artifact Creature — Necron,5,B
 Needleverge Pathway // Pillarverge Pathway,Land,0,WR
 Nether Traitor,Creature — Spirit,2,B
+Nomad Stadium,Land,0,W
 Northampton Farm,Land,0,
 Notorious Throng,Kindred Sorcery — Rogue,4,U
 Noxious Gearhulk,Artifact Creature — Construct,6,B
@@ -495,6 +506,7 @@ Patrolling Peacemaker,Artifact Creature — Soldier Robot,3,W
 Pearl Medallion,Artifact,2,
 Pendelhaven,Legendary Land,0,G
 Peregrin Took,Legendary Creature — Citizen Halfling,3,G
+Peregrine Drake,Creature — Drake,5,U
 Perimeter Enforcer,Creature — Human Detective,2,W
 Pest Infestation,Sorcery,1,G
 "Photon, Lady of Light",Legendary Creature — Human Hero,4,W
@@ -590,6 +602,7 @@ Sculpting Steel,Artifact,3,
 Seat of the Synod,Artifact Land,0,U
 Selfless Spirit,Creature — Cleric Spirit,2,W
 Semblance Anvil,Artifact,3,
+Sensei's Divining Top,Artifact,1,
 "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",Legendary Creature — Human Soldier Avatar,3,B
 Sequestered Stash,Land,0,
 Serah Farron // Crystallized Serah,Legendary Creature — Human Citizen,3,WG
@@ -704,6 +717,7 @@ Temporal Anomaly,Land,0,G
 Terrain Generator,Land,0,
 Terrasymbiosis,Enchantment,3,G
 Tezzeret the Seeker,Legendary Planeswalker — Tezzeret,5,U
+Thassa's Oracle,Creature — Wizard Merfolk,2,U
 "Thassa, Deep-Dwelling",Legendary Enchantment Creature — God,4,U
 The Blue Spirit,Legendary Creature — Human Rogue Ally,4,U
 The Cabbage Merchant,Legendary Creature — Human Citizen,3,G
@@ -795,6 +809,7 @@ Vein Ripper,Creature — Vampire Assassin,6,B
 Verdant Catacombs,Land,0,
 Vernal Fen,Land — Swamp Forest,0,BG
 Vesuva,Land,0,
+Victimize,Sorcery,3,B
 Victory Chimes,Artifact,3,
 Villainous Wrath,Sorcery,5,B
 Vines of Vastwood,Instant,1,G
