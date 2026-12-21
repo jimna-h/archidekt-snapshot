@@ -1298,3 +1298,5 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-12-15,28192021,Three Blind Mice,woe,Normal,true,0
 2026-12-20,4279849,Nomad Stadium,ody,Normal,false,1
 2026-12-20,4279849,Nomad Stadium,ody,Normal,true,0
+2026-12-21,17493352,"Kurn, Son of Mogh",trc,Normal,false,1
+2026-12-21,17493352,"Kurn, Son of Mogh",trc,Normal,true,0

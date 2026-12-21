@@ -20,7 +20,6 @@ Sarah Jane Smith,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — C
 Darkstar Augur,,08887c45-02e5-40a3-b13f-5245a80938ff,Darkstar Augur,Token Creature — Bat Warlock,1,1,B,"Flying / At the beginning of your upkeep, reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. / (This token's mana cost is {2}{B}.)",01b55966-0910-484d-9b2b-0a59233c44c4
 The Lonely Mountain,,c92fc51f-5d4e-4e41-bcbc-4259d36f9f39,Dwarf,Token Creature — Dwarf,2,2,R,,9fcb3a3f-c0d4-43d4-8549-826a38bfa27d
 Idol of Oblivion,,41014a6a-0f5b-48ae-8cb8-9a89f0f0180f,Eldrazi,Token Creature — Eldrazi,10,10,,,c9854bcf-8729-45b9-9ea3-c43898e4fe5f
-Glaring Fleshraker,,3aaf906a-e749-4e86-ac79-97650b92f271,Eldrazi Spawn,Token Creature — Eldrazi Spawn,0,1,,Sacrifice this creature: Add {C}.,e32795e1-5548-43ef-8cd6-c605a19ef708
 Generous Gift,,079c46cc-feb0-4998-8593-c8b739afdb82,Elephant,Token Creature — Elephant,3,3,G,,fb9a8f49-5b72-4480-ac58-904b7707ac0b
 Bitterbloom Bearer,,521939c6-cf5a-4b92-874f-11f2889061d7,Faerie,Token Creature — Faerie,1,1,UB,Flying,01524db2-c96f-4902-8394-bc7a7128e573
 Faerie Slumber Party,,6004bdef-b952-40db-9113-921e6d6b8964,Faerie,Token Creature — Faerie,1,1,U,Flying / This creature can block only creatures with flying.,0f9a993f-1f2b-4b17-b415-e975b7873e18
@@ -75,7 +74,6 @@ Temporal Anomaly,,d01f45d8-36ae-49c4-9f1c-ba9bce6da2bc,New Planet,Token Land —
 "Moseo, Vein's New Dean",,fdad48dc-8042-4763-bbf6-a69a1d609b20,Pest,Token Creature — Pest,1,1,BG,"Whenever this token attacks, you gain 1 life.",40b22872-7b7b-4a6d-a343-4152e552b00a
 Pest Infestation,,37c4adc8-7455-4725-95fb-169a8b0254e5,Pest,Token Creature — Pest,1,1,BG,"When this creature dies, you gain 1 life.",e2e4c096-b083-4d19-ab8f-799e767819b4
 Defend the Rider,,36a21469-6134-497d-9796-95454415a068,Pilot,Token Creature — Pilot,1,1,,This token saddles Mounts and crews Vehicles as though its power were 2 greater.,8672d795-04f9-4089-9c92-6d6ff628da12
-Dowsing Dagger // Lost Vale,,639d5f0d-d0ea-49bf-9075-12252315601e,Plant,Token Creature — Plant,0,2,G,Defender (This creature can't attack.),642d1d93-22d0-43f9-8691-6790876185a0
 Currency Converter,,9acbc363-827c-4146-a004-81be179a8c28,Rogue,Token Creature — Rogue,2,2,B,,0526330e-40eb-4c5f-b0f5-5489839e5f44
 Royal Treatment,,48b92b4d-ba82-4ea4-a48b-3d2813350260,Royal // Young Hero,Token Enchantment — Aura Role // Token Enchantment — Aura Role,,,,"Enchant creature / Enchanted creature gets +1/+1 and has ward {1}. (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)",cff8ef48-2988-4d21-837e-01f1459e07c5
 Sand Scout,,7705873e-6fe6-4b25-965d-5f3df1680f66,Sand Warrior,Token Creature — Sand Warrior,1,1,WRG,,f3e51b4d-3859-48c2-a409-0fc096a6d484
