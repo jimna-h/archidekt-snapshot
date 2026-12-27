@@ -1302,3 +1302,9 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-12-21,17493352,"Kurn, Son of Mogh",trc,Normal,true,0
 2026-12-24,5005670,"Fblthp, Impossibly Lost",fra,Normal,false,1
 2026-12-24,5005670,Starfleet Communicator,trc,Normal,true,0
+2026-12-27,4279849,Canopy Vista,ltc,Normal,false,0
+2026-12-27,4279849,Lifegift,bok,Normal,false,1
+2026-12-27,4279849,Solarium Sentry,fra,Foil,false,0
+2026-12-27,4279849,Tarnished Citadel,ody,Normal,false,1
+2026-12-27,5005670,Mothdust Changeling,mor,Normal,true,1
+2026-12-27,5005670,Skyserpent Seeker,dft,Normal,false,0
