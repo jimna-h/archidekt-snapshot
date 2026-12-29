@@ -24804,89 +24804,199 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-28,Gemstone Caverns,eos,Normal,91.3,119.99,85.0
 2026-12-28,Sergeant John Benton,who,Foil,10.92,9.99,10.02
 2026-12-28,City of Brass,2x2,Normal,27.15,37.99,22.0
-2026-12-29,"Delney, Streetwise Lookout",mkm,Normal,36.55,54.99,34.75
-2026-12-29,The Echoverse Fulcrum,fra,Normal,2.21,2.99,3.37
-2026-12-29,Castle Ardenvale,peld,Normal,2.58,2.49,0.2
-2026-12-29,Alhammarret's Archive,c21,Normal,8.83,11.99,10.0
-2026-12-29,Loran of the Third Path,blc,Normal,4.46,6.49,4.45
-2026-12-29,Claim Jumper,otj,Foil,0.67,0.79,1.3
-2026-12-29,Spirited Companion,plst,Normal,0.26,0.79,0.49
-2026-12-29,Inspiring Overseer,snc,Normal,0.29,0.39,0.2
-2026-12-29,Helpful Hunter,fdn,Normal,0.4,0.39,0.22
-2026-12-29,Sun Titan,sld,Normal,6.05,7.99,5.76
-2026-12-29,Witch Enchanter // Witch-Blessed Meadow,mh3,Normal,3.94,6.49,4.36
-2026-12-29,Pearl Medallion,mh3,Normal,10.62,14.99,8.41
-2026-12-29,Tocasia's Welcome,bro,Normal,3.74,5.99,4.9
-2026-12-29,Path to Exile,ltc,Normal,1.64,3.49,1.47
-2026-12-29,Swords to Plowshares,dmr,Normal,2.08,2.99,1.4
-2026-12-29,Plains,hob,Foil,0.38,0.79,0.59
-2026-12-29,Enduring Innocence,dsk,Normal,2.97,4.49,3.95
-2026-12-29,Razorgrass Ambush // Razorgrass Field,mh3,Normal,0.33,0.49,0.31
-2026-12-29,Illustrious Wanderglyph,lcc,Normal,23.71,34.99,18.95
-2026-12-29,Charismatic Conqueror,lcc,Normal,27.24,37.99,26.02
-2026-12-29,Lotus Field,soc,Normal,2.76,4.49,2.96
-2026-12-29,Redemption Choir,lcc,Normal,0.34,0.79,0.51
-2026-12-29,Lotus Vale,wth,Normal,45.32,42.99,25.49
-2026-12-29,Tataru Taru,fic,Normal,7.93,9.49,7.74
-2026-12-29,"Emeria, the Sky Ruin",soc,Normal,8.15,12.99,6.4
-2026-12-29,War Room,soc,Normal,3.58,3.99,4.0
-2026-12-29,Three Tree City,blb,Normal,49.12,74.99,40.0
+2026-12-29,Bojuka Bog,brc,Normal,3.68,5.99,4.5
+2026-12-29,Blood Artist,plst,Normal,3.47,5.99,2.0
+2026-12-29,"Journey to Eternity // Atzal, Cave of Eternity",rix,Normal,4.35,6.49,5.0
+2026-12-29,Dread Return,cmm,Normal,0.53,1.49,0.8
+2026-12-29,Viridian Emissary,mbs,Normal,0.24,0.35,0.21
+2026-12-29,Woodland Cemetery,sld,Foil,18.08,18.99,16.99
+2026-12-29,Thespian's Stage,who,Normal,0.69,0.99,0.64
+2026-12-29,Stitcher's Supplier,m19,Normal,0.69,1.79,1.1
+2026-12-29,Noxious Gearhulk,moc,Normal,0.7,1.49,0.53
 2026-12-29,Urza's Cave,mh3,Normal,2.19,3.49,1.52
-2026-12-29,Trouble in Pairs,mkc,Normal,37.11,44.99,26.57
-2026-12-29,Arid Archway,otj,Normal,2.58,2.29,0.82
-2026-12-29,Sand Scout,otc,Normal,5.35,9.49,7.09
-2026-12-29,Soul's Attendant,roe,Normal,8.97,13.99,6.49
-2026-12-29,Idol of Oblivion,c19,Normal,4.2,5.49,4.84
-2026-12-29,Selfless Spirit,blc,Normal,0.67,1.99,1.0
-2026-12-29,Authority of the Consuls,fdn,Normal,7.33,9.49,4.98
-2026-12-29,Excise the Imperfect,moc,Normal,0.49,0.79,0.49
-2026-12-29,Recruiter of the Guard,mh3,Normal,7.09,11.99,7.0
-2026-12-29,Mirror Entity,plst,Normal,0.99,2.79,1.01
-2026-12-29,Parting Gust,blb,Foil,2.28,2.99,2.5
-2026-12-29,Knight of the White Orchid,sld,Foil,1.23,2.99,3.2
-2026-12-29,Remote Farm,mmq,Normal,1.24,0.99,0.87
-2026-12-29,"Boseiju, Who Shelters All",sld,Foil,14.39,16.99,12.5
-2026-12-29,Chivalric Alliance,moc,Normal,15.16,23.99,17.93
-2026-12-29,Archaeomancer's Map,soc,Normal,1.47,2.49,1.58
-2026-12-29,Guardian Scalelord,moc,Normal,3.31,2.29,2.99
-2026-12-29,"Legion's Landing // Adanto, the First Fort",xln,Normal,3.39,4.99,2.75
-2026-12-29,Fountainport,blb,Normal,2.86,3.49,3.1
-2026-12-29,Currency Converter,frc,Normal,0.45,0.49,0.45
-2026-12-29,Erode,sos,Normal,8.91,14.99,10.17
-2026-12-29,Abolish,pcy,Normal,1.02,1.49,0.76
-2026-12-29,Esper Sentinel,mh2,Normal,60.21,79.99,44.76
-2026-12-29,"Emeria's Call // Emeria, Shattered Skyclave",znr,Normal,4.04,5.99,3.4
-2026-12-29,Guide of Souls,mh3,Foil,4.04,5.99,3.48
-2026-12-29,Loyal Warhound,blc,Normal,0.47,1.79,0.49
-2026-12-29,Kindly Customer,tle,Normal,0.3,0.69,0.65
-2026-12-29,Cathar Commando,mid,Normal,0.23,0.35,0.13
-2026-12-29,Mentor of the Meek,2x2,Normal,0.75,1.79,0.95
-2026-12-29,"Bennie Bracks, Zoologist",mkc,Normal,13.71,19.99,11.98
-2026-12-29,Deserted Temple,mh3,Normal,0.79,1.79,0.9
-2026-12-29,Scavenger Grounds,msc,Normal,0.3,0.59,0.2
-2026-12-29,Welcoming Vampire,vow,Normal,4.15,6.49,5.75
-2026-12-29,Angel of Indemnity,soc,Normal,0.39,0.79,0.73
-2026-12-29,Horn of Gondor,ltr,Foil,2.58,2.99,3.38
-2026-12-29,Touch the Spirit Realm,neo,Normal,0.59,1.79,1.19
-2026-12-29,Haunted Library,voc,Normal,0.52,1.29,0.5
-2026-12-29,Bender's Waterskin,tla,Normal,0.93,2.29,0.99
-2026-12-29,Restoration Seminar,sos,Normal,4.38,5.49,3.86
+2026-12-29,Command Tower,cc1,Normal,3.85,3.99,3.1
+2026-12-29,Necron Deathmark,40k,Normal,3.84,6.99,5.32
+2026-12-29,Satyr Wayfinder,znc,Normal,0.19,0.35,0.18
+2026-12-29,Skullwinder,m3c,Normal,0.35,0.39,0.13
+2026-12-29,Chthonian Nightmare,mh3,Foil,5.79,10.99,5.0
+2026-12-29,Rise of the Witch-king,ltr,Normal,0.4,1.29,0.31
+2026-12-29,Fabled Passage,eoc,Normal,1.37,1.79,1.38
+2026-12-29,"Vraska, the Cutting Glare",fra,Normal,0.28,0.49,0.31
+2026-12-29,Clifftop Lookout,blb,Normal,0.28,0.35,0.19
+2026-12-29,Ripples of Undeath,mh3,Normal,9.34,10.99,7.22
+2026-12-29,Primal Druid,emn,Normal,0.25,0.35,0.2
+2026-12-29,Undergrowth Stadium,cmr,Normal,6.39,10.99,7.66
+2026-12-29,"Takenuma, Abandoned Mire",neo,Normal,13.17,20.99,11.03
+2026-12-29,"Yavimaya, Cradle of Growth",mh2,Normal,21.01,27.99,22.98
+2026-12-29,Eternal Witness,m3c,Normal,2.48,3.49,1.49
+2026-12-29,Zulaport Cutthroat,bfz,Normal,1.38,3.99,1.73
+2026-12-29,"Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",fin,Normal,32.82,42.99,32.17
+2026-12-29,Field of the Dead,slc,Normal,28.18,34.99,24.24
+2026-12-29,Haywire Mite,bro,Normal,1.0,1.99,1.31
+2026-12-29,Blossoming Tortoise,woe,Normal,3.66,5.99,4.74
+2026-12-29,Deathcap Glade,vow,Foil,4.58,5.99,12.19
+2026-12-29,Metamorphosis Fanatic,dsc,Normal,7.06,10.99,8.42
+2026-12-29,Prowling Geistcatcher,mic,Normal,0.44,1.29,0.48
+2026-12-29,Wastewood Verge,dft,Normal,7.43,11.99,8.95
+2026-12-29,Accursed Marauder,mh3,Normal,0.34,0.69,0.42
+2026-12-29,Vein Ripper,mkm,Foil,7.56,9.99,8.99
+2026-12-29,"Urborg, Tomb of Yawgmoth",tsr,Normal,62.04,69.99,37.35
+2026-12-29,Birthing Ritual,mh3,Normal,4.23,5.99,5.45
+2026-12-29,"Braids, Arisen Nightmare",dmu,Normal,5.02,6.49,4.1
+2026-12-29,Sakura-Tribe Elder,plg24,Foil,3.46,3.99,2.5
+2026-12-29,Wight of the Reliquary,mh3,Normal,0.78,1.79,0.72
+2026-12-29,Spinner of Souls,fdn,Normal,0.75,1.49,0.77
+2026-12-29,"Lumra, Bellow of the Woods",blb,Normal,32.52,44.99,29.73
+2026-12-29,Incarnation Technique,c21,Normal,8.87,9.99,11.05
+2026-12-29,Skyfisher Spider,bro,Normal,0.21,0.39,0.18
+2026-12-29,Vernal Fen,eoc,Normal,2.2,2.29,1.49
+2026-12-29,Aftermath Analyst,mkm,Normal,1.22,2.29,1.62
+2026-12-29,Reclamation Sage,fdn,Normal,0.34,0.59,0.26
+2026-12-29,Umbral Collar Zealot,eoe,Foil,1.09,3.49,1.31
+2026-12-29,Disciple of Freyalise // Garden of Freyalise,mh3,Normal,2.91,4.99,3.4
+2026-12-29,Underground Mortuary,mkm,Normal,15.63,24.99,17.02
+2026-12-29,Hedge Shredder,dsk,Normal,3.7,5.99,2.41
+2026-12-29,Altar of Dementia,brr,Normal,22.63,37.99,18.95
 2026-12-29,Skullclamp,brc,Normal,6.65,9.49,6.0
-2026-12-29,Sevinne's Reclamation,c19,Normal,0.73,0.79,0.99
-2026-12-29,Soul Warden,exo,Normal,3.83,4.99,2.23
-2026-12-29,Whitemane Lion,plc,Normal,0.23,0.49,0.1
-2026-12-29,Wall of Omens,plst,Normal,0.28,0.79,0.14
-2026-12-29,Lazotep Quarry,m3c,Normal,5.08,7.99,5.64
-2026-12-29,Moonshaker Cavalry,soc,Normal,10.3,13.99,9.53
-2026-12-29,Kami of False Hope,bok,Normal,0.63,0.99,0.45
-2026-12-29,Fumigate,kld,Normal,0.37,0.79,0.08
-2026-12-29,"Cloud, Midgar Mercenary",fin,Normal,24.35,34.99,25.85
-2026-12-29,Victory Chimes,c21,Normal,4.03,6.99,6.52
-2026-12-29,Approach of the Second Sun,sta,Etched,8.08,12.99,7.5
-2026-12-29,Caretaker's Talent,blb,Normal,12.75,19.99,9.99
-2026-12-29,The Queen of Dale,hob,Foil,98.52,119.99,107.5
-2026-12-29,Monument to Endurance,dft,Foil,16.97,22.99,19.85
+2026-12-29,Icetill Explorer,eoe,Normal,32.86,44.99,39.99
+2026-12-29,Stinkweed Imp,gk1,Normal,1.99,1.99,1.78
+2026-12-29,Cauldron of Essence,sos,Normal,4.74,6.49,3.88
+2026-12-29,Dark Matter Manipulator,fra,Normal,2.05,4.49,4.27
+2026-12-29,Snow-Covered Forest,mb2,Normal,2.16,4.49,2.45
+2026-12-29,Fanatic of Rhonas,mh3,Normal,14.35,17.99,14.73
+2026-12-29,Llanowar Wastes,bro,Normal,3.11,6.49,4.48
+2026-12-29,Merchant of Venom,soc,Normal,0.27,0.49,0.25
+2026-12-29,Colossal Grave-Reaver,tdc,Normal,12.81,20.99,14.92
+2026-12-29,"Armaggon, Future Shark",tmt,Foil,2.59,1.99,2.47
+2026-12-29,Snow-Covered Swamp,mb2,Normal,1.98,5.49,1.5
+2026-12-29,Nurturing Peatland,mh1,Normal,6.46,8.99,5.16
+2026-12-29,Phyrexian Tower,jmp,Normal,32.33,39.99,27.0
+2026-12-29,Verdant Catacombs,zne,Normal,44.44,64.99,44.72
+2026-12-29,Twilight Mire,blc,Normal,0.6,0.99,0.91
+2026-12-29,Golgari Thug,rvr,Foil,2.97,5.99,0.45
+2026-12-29,Shifting Woodland,mh3,Normal,8.9,9.49,5.56
+2026-12-29,The Meathook Massacre,inr,Normal,38.13,49.99,30.0
+2026-12-29,Turbulent Fen,soc,Normal,9.91,11.99,7.01
+2026-12-29,Marsh Flats,zne,Normal,48.22,54.99,35.2
+2026-12-29,Bayou,3ed,Normal,504.48,649.99,273.3
+2026-12-29,"Boseiju, Who Endures",neo,Normal,54.07,74.99,48.4
+2026-12-29,"Mole Man, Moloid Master",msh,Normal,2.26,5.99,3.55
+2026-12-29,Liliana the Repentant,fra,Normal,2.3,1.99,2.23
+2026-12-29,Bloodghast,zen,Normal,3.87,5.49,1.89
+2026-12-29,Six,mh3,Normal,12.4,18.99,13.0
+2026-12-29,Wood Elves,s99,Normal,5.42,4.99,4.56
+2026-12-29,Forest,hob,Foil,0.32,0.99,0.15
+2026-12-29,Swamp,hob,Foil,0.32,0.49,0.51
+2026-12-29,Overgrown Tomb,ecl,Normal,7.01,9.99,7.98
+2026-12-29,Victimize,plst,Normal,0.71,2.29,2.49
+2026-12-29,"Winter, Tormented Loner",fra,Normal,0.19,0.35,0.09
+2026-12-29,Primal Witchstalker,fra,Normal,0.2,0.35,0.08
+2026-12-29,"Tom, Bert, and William",purl,Foil,15.36,18.99,35.0
+2026-12-29,Simulacrum Shaper,fra,Normal,2.24,3.49,2.77
+2026-12-29,Town Greeter,fin,Normal,0.19,0.35,0.09
+2026-12-29,Gray Merchant of Asphodel,ths,Normal,0.72,1.99,1.16
+2026-12-29,Twilight Diviner,ecl,Normal,2.17,4.49,3.51
+2026-12-29,Arcane Signet,p30m,Etched,,,
+2026-12-29,Peregrin Took,ltr,Normal,0.6,1.29,0.17
+2026-12-29,"Lonis, Cryptozoologist",mh2,Normal,0.3,0.49,0.18
+2026-12-29,Samwise Gamgee,ltr,Foil,3.68,2.99,3.98
+2026-12-29,Minas Tirith,ltr,Foil,6.98,10.99,6.5
+2026-12-29,Pendelhaven,ath,Normal,3.7,3.49,3.65
+2026-12-29,Razortide Bridge,brc,Normal,2.88,3.99,0.7
+2026-12-29,Trenzalore Clocktower,who,Normal,0.34,0.49,0.18
+2026-12-29,"Venser, Shaper Savant",tsr,Normal,0.97,1.79,0.29
+2026-12-29,"Raff Capashen, Ship's Mage",cmm,Normal,0.29,0.35,0.1
+2026-12-29,The Shire,ltr,Normal,2.25,3.99,2.33
+2026-12-29,Rivendell,ltr,Normal,1.38,3.49,1.53
+2026-12-29,"Eiganjo, Seat of the Empire",neo,Foil,7.01,13.99,7.5
+2026-12-29,"Jaheira, Friend of the Forest",clb,Normal,6.35,10.99,13.5
+2026-12-29,Relic of Legends,dmu,Normal,1.18,1.99,0.88
+2026-12-29,Command Tower,who,Normal,0.33,0.79,0.2
+2026-12-29,Thornglint Bridge,mh2,Normal,0.29,0.35,0.09
+2026-12-29,Braided Net // Braided Quipu,lci,Normal,0.28,0.49,0.2
+2026-12-29,Flagstones of Trokair,tsr,Normal,2.97,4.49,2.98
+2026-12-29,"Okina, Temple to the Grandfathers",chk,Normal,4.98,7.99,1.99
+2026-12-29,Tolaria,leg,Normal,8.08,9.99,11.98
+2026-12-29,"Oko, Thief of Crowns",otp,Normal,6.72,8.99,4.75
+2026-12-29,Island,who,Foil,0.39,0.99,0.35
+2026-12-29,Inventors' Fair,sld,Foil,23.14,24.99,15.95
+2026-12-29,"Otawara, Soaring City",neo,Normal,33.29,47.99,27.19
+2026-12-29,Tanglepool Bridge,mh2,Normal,0.28,0.35,0.1
+2026-12-29,"Minamo, School at Water's Edge",ltc,Foil,49.81,74.99,40.0
+2026-12-29,Haywire Mite,dsc,Normal,0.85,1.99,0.9
+2026-12-29,Gandalf the White,ltr,Normal,8.17,10.99,7.85
+2026-12-29,"Urza, Lord High Artificer",dmr,Normal,18.97,27.99,18.99
+2026-12-29,Officious Interrogation,mkm,Foil,0.24,0.49,0.33
+2026-12-29,Ancient Den,sld,Foil,37.6,,14.95
+2026-12-29,Seat of the Synod,sld,Foil,35.8,,
+2026-12-29,Tree of Tales,sld,Foil,12.8,,
+2026-12-29,Academy Ruins,2xm,Normal,6.63,7.49,6.25
+2026-12-29,Ignis Scientia,fin,Normal,0.17,0.35,0.02
+2026-12-29,Serah Farron // Crystallized Serah,fin,Normal,3.82,6.49,3.25
+2026-12-29,Eiganjo Castle,sld,Normal,9.93,13.99,10.0
+2026-12-29,"Oboro, Palace in the Clouds",ltc,Foil,17.26,27.99,18.0
+2026-12-29,Forest,who,Normal,0.23,0.49,0.1
+2026-12-29,Plains,who,Normal,0.27,0.49,0.23
+2026-12-29,Sonic Screwdriver,sld,Foil,49.25,57.99,42.0
+2026-12-29,Astrid Peth,who,Normal,4.12,4.49,2.87
+2026-12-29,"James, Wandering Dad // Follow Him",pip,Foil,3.48,2.49,1.62
+2026-12-29,Spectacular Spider-Man,spm,Normal,6.07,6.99,5.82
+2026-12-29,The Blue Spirit,tle,Normal,0.7,2.29,2.22
+2026-12-29,Loran of the Third Path,blc,Normal,4.46,6.49,4.45
+2026-12-29,"Aang, Swift Savior // Aang and La, Ocean's Fury",tla,Foil,6.03,7.99,6.15
+2026-12-29,The Cabbage Merchant,tle,Foil,35.27,39.99,31.0
+2026-12-29,"Reki, the History of Kamigawa",sld,Foil,16.62,18.99,17.84
+2026-12-29,Great Hall of the Citadel,ltr,Foil,0.41,0.79,0.4
+2026-12-29,Graham O'Brien,who,Foil,0.88,0.79,0.4
+2026-12-29,Dispatch,eoc,Normal,1.13,1.79,2.75
+2026-12-29,Sol Ring,sld,Foil,17.81,20.99,19.0
+2026-12-29,Spara's Headquarters,psnc,Normal,13.84,23.99,12.0
+2026-12-29,Plaza of Heroes,dmu,Foil,9.67,11.99,10.85
+2026-12-29,"Mondrak, Glory Dominus",one,Normal,50.7,69.99,39.99
+2026-12-29,Misty Rainforest,zne,Normal,50.7,64.99,38.0
+2026-12-29,Windswept Heath,zne,Normal,30.71,39.99,26.49
+2026-12-29,Flooded Strand,zne,Normal,37.99,37.99,33.66
+2026-12-29,Savannah,3ed,Normal,411.17,449.99,340.0
+2026-12-29,Tropical Island,3ed,Normal,616.57,799.99,405.0
+2026-12-29,Tundra,3ed,Normal,714.25,899.99,452.5
+2026-12-29,"David and Carol Marcus, Creators",trk,Normal,0.21,0.35,0.14
+2026-12-29,"Yavimaya, Cradle of Growth",ltc,Normal,49.78,49.99,51.44
+2026-12-29,"Adrix and Nev, Twincasters",c21,Foil,7.78,10.99,6.0
+2026-12-29,Academy Manufactor,sld,Foil,15.25,18.99,11.04
+2026-12-29,"Donatello, the Brains",tmc,Foil,0.43,0.99,0.41
+2026-12-29,The Wondrous Wasp,msh,Normal,1.97,3.99,2.87
+2026-12-29,"King T'Challa // Black Panther, Hope Enduring",msh,Normal,17.76,22.99,19.99
+2026-12-29,"Mister Fantastic, Reed Richards",msh,Normal,0.38,0.99,0.26
+2026-12-29,"Tippy-Toe, Terrific Partner",sld,Normal,15.34,14.99,20.0
+2026-12-29,"Justice, Vance Astrovik",msh,Normal,0.13,0.35,0.09
+2026-12-29,Oltec Matterweaver,big,Normal,5.5,7.99,5.0
+2026-12-29,"Lita, Little Orphan Amphibian",tmt,Foil,0.34,0.49,0.28
+2026-12-29,Sarah Jane Smith,who,Foil,1.72,1.49,0.98
+2026-12-29,"The Theorist, Jace Beleren",fra,Normal,41.78,59.99,43.98
+2026-12-29,Esper Sentinel,mh2,Normal,60.21,79.99,44.76
+2026-12-29,Mox Opal,2xm,Normal,211.23,299.99,150.0
+2026-12-29,Gemstone Caverns,tsr,Normal,63.04,79.99,44.89
+2026-12-29,The Reality Chip,neo,Normal,4.2,6.99,2.85
+2026-12-29,The Fourth Doctor,who,Foil,1.49,1.49,0.98
+2026-12-29,"Spot, Felis catus",trc,Normal,2.55,2.79,2.39
+2026-12-29,Radagast of Rhosgobel,hob,Normal,2.2,3.49,3.1
+2026-12-29,Campsite Cuisine,fic,Normal,13.21,32.99,13.98
+2026-12-29,"Appa, Steadfast Guardian",tla,Normal,6.24,8.99,7.02
+2026-12-29,"Mona Lisa, Ever Adaptable",tmc,Normal,2.38,2.49,2.84
+2026-12-29,Avatar's Wrath,tla,Normal,3.93,5.99,4.21
+2026-12-29,Mox Amber,dom,Normal,90.14,109.99,72.0
+2026-12-29,"Dr. Leonard ""Bones"" McCoy",trk,Foil,5.75,4.49,2.93
+2026-12-29,The Queen of Dale,hob,Normal,21.43,29.99,22.52
+2026-12-29,Chromatic Lantern,brr,Normal,1.42,1.49,1.17
+2026-12-29,"Bilbo, Fellow Conspirator",hoc,Foil,5.72,8.99,7.19
+2026-12-29,The One Ring,ltr,Normal,118.6,149.99,109.92
+2026-12-29,Clock of Omens,5dn,Normal,5.32,5.49,4.04
+2026-12-29,Cryptolith Fragment // Aurora of Emrakul,inr,Normal,0.37,0.69,0.1
+2026-12-29,Tezzeret the Seeker,sld,Normal,28.39,37.99,24.83
+2026-12-29,Nuka-Cola Vending Machine,pip,Normal,14.32,21.99,18.66
+2026-12-29,Transmutation Font,pw24,Foil,1.73,2.49,0.1
 2026-12-29,Battlefield Forge,c21,Normal,0.35,0.69,0.5
+2026-12-29,"Delney, Streetwise Lookout",mkm,Normal,38.31,54.99,35.44
 2026-12-29,Path of Ancestry,m3c,Normal,0.23,0.35,0.2
 2026-12-29,The Gaffer,ltc,Normal,7.22,11.99,8.56
 2026-12-29,Genji Glove,fin,Normal,12.68,13.99,7.03
@@ -24912,8 +25022,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Damn,mh2,Normal,2.92,3.49,2.01
 2026-12-29,Sundering Eruption // Volcanic Fissure,mh3,Normal,1.23,2.99,1.29
 2026-12-29,Steelshaper's Gift,sld,Foil,12.77,19.99,10.0
-2026-12-29,Avatar's Wrath,tla,Normal,3.93,5.99,4.21
-2026-12-29,Dusk // Dawn,blc,Normal,0.32,0.79,0.24
 2026-12-29,Duelist's Heritage,tle,Normal,1.21,2.79,4.0
 2026-12-29,Thieves' Tools,clb,Foil,0.37,0.49,0.23
 2026-12-29,Lightning Greaves,c19,Normal,4.52,5.99,3.0
@@ -24924,14 +25032,12 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,"Subira, Tulzidi Caravanner",m21,Normal,0.27,0.49,0.05
 2026-12-29,Brash Taunter,m21,Normal,2.28,3.99,1.38
 2026-12-29,Exotic Orchard,c19,Normal,0.29,0.69,0.13
-2026-12-29,Great Hall of the Citadel,ltr,Foil,0.41,0.79,0.4
 2026-12-29,Rogue's Passage,ltc,Normal,1.02,1.29,0.73
 2026-12-29,"Saradoc, Master of Buckland",ltr,Normal,0.34,0.59,0.5
 2026-12-29,"Mangara, the Diplomat",blc,Normal,0.65,1.29,1.75
 2026-12-29,Fellwar Stone,ncc,Normal,2.66,1.99,1.21
 2026-12-29,Orzhov Signet,brc,Normal,0.57,1.29,0.49
 2026-12-29,Deadly Rollick,sld,Foil,27.71,34.99,26.24
-2026-12-29,"Shanid, Sleepers' Scourge",dmc,Foil,1.84,3.99,2.99
 2026-12-29,Falcon and Redwing,msc,Normal,0.76,1.29,0.74
 2026-12-29,"Black Widow, Agile Avenger",msc,Normal,4.27,6.49,4.23
 2026-12-29,"General Kreat, the Boltbringer",j25,Normal,9.09,11.99,8.77
@@ -24941,7 +25047,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,"Lotho, Corrupt Shirriff",ltr,Normal,8.97,12.99,9.5
 2026-12-29,Loran of the Third Path,bro,Normal,8.75,9.49,5.5
 2026-12-29,"Moseo, Vein's New Dean",sos,Foil,1.35,1.49,0.9
-2026-12-29,Plaza of Heroes,dmu,Foil,9.67,11.99,10.85
 2026-12-29,"Minas Morgul, Dark Fortress",ltc,Foil,11.66,15.99,12.86
 2026-12-29,Eiganjo Castle,chk,Normal,13.71,17.99,13.47
 2026-12-29,Fabled Passage,tmc,Normal,1.3,1.49,0.98
@@ -24960,7 +25065,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Sacred Foundry,rvr,Normal,11.93,14.99,9.99
 2026-12-29,Scrubland,3ed,Normal,467.66,599.99,300.0
 2026-12-29,Arid Mesa,zne,Normal,42.26,57.99,28.49
-2026-12-29,Marsh Flats,zne,Normal,48.22,54.99,35.2
 2026-12-29,Badlands,3ed,Normal,600.76,599.99,345.0
 2026-12-29,Bloodstained Mire,zne,Normal,39.72,54.99,36.22
 2026-12-29,Godless Shrine,rvr,Normal,10.17,10.99,10.49
@@ -24975,11 +25079,88 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Lifecreed Duo,blb,Normal,0.21,0.49,0.09
 2026-12-29,"Kurn, Son of Mogh",trc,Normal,0.97,1.49,2.15
 2026-12-29,Break Through the Line,frf,Normal,0.17,0.39,0.5
-2026-12-29,The Queen of Dale,hob,Normal,21.43,29.99,22.52
 2026-12-29,"Mjölnir, Hammer of Thor",msh,Normal,17.85,21.99,15.25
 2026-12-29,Infernal Grasp,sld,Foil,18.56,,19.95
+2026-12-29,"Grenzo, Havoc Raiser",cmm,Normal,0.38,0.69,0.3
+2026-12-29,Slaughter the Strong,tdc,Normal,0.32,0.49,0.23
+2026-12-29,The Echoverse Fulcrum,fra,Normal,2.21,2.99,3.37
+2026-12-29,Castle Ardenvale,peld,Normal,2.58,2.49,0.2
+2026-12-29,Alhammarret's Archive,c21,Normal,8.83,11.99,10.0
+2026-12-29,Claim Jumper,otj,Foil,0.67,0.79,1.3
+2026-12-29,Spirited Companion,plst,Normal,0.26,0.79,0.49
+2026-12-29,Inspiring Overseer,snc,Normal,0.29,0.39,0.2
+2026-12-29,Helpful Hunter,fdn,Normal,0.4,0.39,0.22
+2026-12-29,Sun Titan,sld,Normal,6.05,7.99,5.76
+2026-12-29,Witch Enchanter // Witch-Blessed Meadow,mh3,Normal,3.94,6.49,4.36
+2026-12-29,Pearl Medallion,mh3,Normal,10.62,14.99,8.41
+2026-12-29,Tocasia's Welcome,bro,Normal,3.74,5.99,4.9
+2026-12-29,Path to Exile,ltc,Normal,1.64,3.49,1.47
+2026-12-29,Swords to Plowshares,dmr,Normal,2.08,2.99,1.4
+2026-12-29,Plains,hob,Foil,0.38,0.79,0.59
+2026-12-29,Enduring Innocence,dsk,Normal,2.97,4.49,3.95
+2026-12-29,Razorgrass Ambush // Razorgrass Field,mh3,Normal,0.33,0.49,0.31
+2026-12-29,Illustrious Wanderglyph,lcc,Normal,23.71,34.99,18.95
+2026-12-29,Charismatic Conqueror,lcc,Normal,27.24,37.99,26.02
+2026-12-29,Lotus Field,soc,Normal,2.76,4.49,2.96
+2026-12-29,Redemption Choir,lcc,Normal,0.34,0.79,0.51
+2026-12-29,Lotus Vale,wth,Normal,45.32,42.99,25.49
+2026-12-29,Tataru Taru,fic,Normal,7.93,9.49,7.74
+2026-12-29,"Emeria, the Sky Ruin",soc,Normal,8.15,12.99,6.4
+2026-12-29,War Room,soc,Normal,3.58,3.99,4.0
+2026-12-29,Three Tree City,blb,Normal,49.12,74.99,40.0
+2026-12-29,Trouble in Pairs,mkc,Normal,37.11,44.99,26.57
+2026-12-29,Arid Archway,otj,Normal,2.58,2.29,0.82
+2026-12-29,Sand Scout,otc,Normal,5.35,9.49,7.09
+2026-12-29,Soul's Attendant,roe,Normal,8.97,13.99,6.49
+2026-12-29,Idol of Oblivion,c19,Normal,4.2,5.49,4.84
+2026-12-29,Selfless Spirit,blc,Normal,0.67,1.99,1.0
+2026-12-29,Authority of the Consuls,fdn,Normal,7.33,9.49,4.98
+2026-12-29,Excise the Imperfect,moc,Normal,0.49,0.79,0.49
+2026-12-29,Recruiter of the Guard,mh3,Normal,7.09,11.99,7.0
+2026-12-29,Mirror Entity,plst,Normal,0.99,2.79,1.01
+2026-12-29,Parting Gust,blb,Foil,2.28,2.99,2.5
+2026-12-29,Knight of the White Orchid,sld,Foil,1.23,2.99,3.2
+2026-12-29,Remote Farm,mmq,Normal,1.24,0.99,0.87
+2026-12-29,"Boseiju, Who Shelters All",sld,Foil,14.39,16.99,12.5
+2026-12-29,Chivalric Alliance,moc,Normal,15.16,23.99,17.93
+2026-12-29,Archaeomancer's Map,soc,Normal,1.47,2.49,1.58
+2026-12-29,Guardian Scalelord,moc,Normal,3.31,2.29,2.99
+2026-12-29,"Legion's Landing // Adanto, the First Fort",xln,Normal,3.39,4.99,2.75
+2026-12-29,Fountainport,blb,Normal,2.86,3.49,3.1
+2026-12-29,Currency Converter,frc,Normal,0.45,0.49,0.45
+2026-12-29,Erode,sos,Normal,8.91,14.99,10.17
+2026-12-29,Abolish,pcy,Normal,1.02,1.49,0.76
+2026-12-29,"Emeria's Call // Emeria, Shattered Skyclave",znr,Normal,4.04,5.99,3.4
+2026-12-29,Guide of Souls,mh3,Foil,4.04,5.99,3.48
+2026-12-29,Loyal Warhound,blc,Normal,0.47,1.79,0.49
+2026-12-29,Kindly Customer,tle,Normal,0.3,0.69,0.65
+2026-12-29,Cathar Commando,mid,Normal,0.23,0.35,0.13
+2026-12-29,Mentor of the Meek,2x2,Normal,0.75,1.79,0.95
+2026-12-29,"Bennie Bracks, Zoologist",mkc,Normal,13.71,19.99,11.98
+2026-12-29,Deserted Temple,mh3,Normal,0.79,1.79,0.9
+2026-12-29,Scavenger Grounds,msc,Normal,0.3,0.59,0.2
+2026-12-29,Welcoming Vampire,vow,Normal,4.15,6.49,5.75
+2026-12-29,Angel of Indemnity,soc,Normal,0.39,0.79,0.73
+2026-12-29,Horn of Gondor,ltr,Foil,2.58,2.99,3.38
+2026-12-29,Touch the Spirit Realm,neo,Normal,0.59,1.79,1.19
+2026-12-29,Haunted Library,voc,Normal,0.52,1.29,0.5
+2026-12-29,Bender's Waterskin,tla,Normal,0.93,2.29,0.99
+2026-12-29,Restoration Seminar,sos,Normal,4.38,5.49,3.86
+2026-12-29,Sevinne's Reclamation,c19,Normal,0.73,0.79,0.99
+2026-12-29,Soul Warden,exo,Normal,3.83,4.99,2.23
+2026-12-29,Whitemane Lion,plc,Normal,0.23,0.49,0.1
+2026-12-29,Wall of Omens,plst,Normal,0.28,0.79,0.14
+2026-12-29,Lazotep Quarry,m3c,Normal,5.08,7.99,5.64
+2026-12-29,Moonshaker Cavalry,soc,Normal,10.3,13.99,9.53
+2026-12-29,Kami of False Hope,bok,Normal,0.63,0.99,0.45
+2026-12-29,Fumigate,kld,Normal,0.37,0.79,0.08
+2026-12-29,"Cloud, Midgar Mercenary",fin,Normal,24.35,34.99,25.85
+2026-12-29,Victory Chimes,c21,Normal,4.03,6.99,6.52
+2026-12-29,Approach of the Second Sun,sta,Etched,8.08,12.99,7.5
+2026-12-29,Caretaker's Talent,blb,Normal,12.75,19.99,9.99
+2026-12-29,The Queen of Dale,hob,Foil,98.52,119.99,107.5
+2026-12-29,Monument to Endurance,dft,Foil,16.97,22.99,19.85
 2026-12-29,Abandoned Air Temple,tla,Normal,7.47,12.99,8.03
-2026-12-29,Sakura-Tribe Elder,plg24,Foil,3.46,3.99,2.5
 2026-12-29,Birds of Paradise,sld,Foil,54.16,74.99,63.0
 2026-12-29,Three Visits,sld,Foil,56.29,64.99,32.5
 2026-12-29,Utopia Sprawl,pf26,Foil,4.52,6.99,6.07
@@ -24990,7 +25171,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,"Etali, Primal Conqueror // Etali, Primal Sickness",mom,Normal,30.45,42.99,24.9
 2026-12-29,Path to Exile,who,Normal,1.71,2.29,1.17
 2026-12-29,Healer's Hawk,fdn,Foil,0.3,0.49,0.39
-2026-12-29,Peregrin Took,ltr,Normal,0.6,1.29,0.17
 2026-12-29,"Ozolith, the Shattered Spire",mom,Foil,6.41,9.99,7.99
 2026-12-29,Kami of Whispered Hopes,mom,Normal,5.49,7.49,3.86
 2026-12-29,Rosie Cotton of South Lane,ltr,Normal,0.27,0.69,0.12
@@ -25020,7 +25200,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Generous Gift,blc,Normal,1.92,2.99,1.23
 2026-12-29,Call Forth the Tempest,hoc,Normal,15.81,27.99,17.75
 2026-12-29,Guff Rewrites History,cmm,Normal,3.47,6.49,3.79
-2026-12-29,Dispatch,eoc,Normal,1.13,1.79,2.75
 2026-12-29,Chaos Warp,c20,Normal,0.92,0.79,0.3
 2026-12-29,"Arwen, Weaver of Hope",ltc,Normal,4.63,5.99,4.87
 2026-12-29,Heartwood Crafter // Soul Tether,fra,Foil,0.29,0.49,0.15
@@ -25040,8 +25219,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Thornspire Verge,dsk,Normal,6.3,8.49,4.7
 2026-12-29,Exotic Orchard,c21,Normal,0.22,0.69,0.5
 2026-12-29,Sunbillow Verge,dft,Normal,12.34,18.99,9.48
-2026-12-29,"Yavimaya, Cradle of Growth",mh2,Normal,15.09,17.99,12.65
-2026-12-29,"Boseiju, Who Endures",neo,Normal,54.07,74.99,48.4
 2026-12-29,Commercial District,mkm,Normal,9.08,15.99,9.56
 2026-12-29,Lush Portico,mkm,Normal,7.11,12.99,6.17
 2026-12-29,Rockfall Vale,inr,Normal,2.12,2.29,2.49
@@ -25055,7 +25232,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Sundown Pass,inr,Normal,3.48,5.49,5.02
 2026-12-29,Spire Garden,clb,Normal,7.12,11.99,5.99
 2026-12-29,Temple Garden,rvr,Normal,9.19,9.99,8.97
-2026-12-29,Savannah,3ed,Normal,411.17,449.99,340.0
 2026-12-29,Arid Mesa,mh2,Normal,32.95,39.99,27.26
 2026-12-29,Sunpetal Grove,tdc,Normal,0.4,0.99,0.49
 2026-12-29,Windswept Heath,mh3,Normal,13.06,17.99,10.57
@@ -25143,7 +25319,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Inspiring Vantage,otj,Normal,2.62,4.49,2.22
 2026-12-29,Starting Town,fin,Normal,16.46,24.99,13.87
 2026-12-29,Staff of Compleation,one,Normal,4.79,7.49,5.0
-2026-12-29,Oltec Matterweaver,big,Normal,2.53,2.49,1.63
 2026-12-29,Plains,pip,Normal,0.27,0.49,0.2
 2026-12-29,Three Blind Mice,pwoe,Normal,0.49,1.29,0.4
 2026-12-29,Flare of Denial,mh3,Normal,3.51,4.99,3.85
@@ -25210,7 +25385,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,"Malcolm, Alluring Scoundrel",plci,Normal,3.09,4.49,3.15
 2026-12-29,Spyglass Siren,lci,Normal,0.28,0.35,0.14
 2026-12-29,Waterbender Ascension,tla,Normal,0.8,1.49,0.61
-2026-12-29,Misty Rainforest,zne,Normal,50.7,64.99,38.0
 2026-12-29,Flitterwing Nuisance,ecl,Normal,0.41,0.79,0.99
 2026-12-29,Siren Stormtamer,lcc,Normal,0.39,0.99,0.4
 2026-12-29,Cloud Pirates,por,Normal,1.86,1.99,2.3
@@ -25224,8 +25398,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Forest,inr,Normal,0.41,0.79,0.22
 2026-12-29,Polluted Delta,zne,Normal,49.29,59.99,40.0
 2026-12-29,Underground Sea,3ed,Normal,1177.7,1599.99,1250.0
-2026-12-29,Tropical Island,3ed,Normal,616.57,799.99,405.0
-2026-12-29,"Otawara, Soaring City",neo,Normal,33.29,47.99,27.19
 2026-12-29,"Wan Shi Tong, Librarian",tla,Foil,35.83,59.99,52.0
 2026-12-29,"Bilbo, Luckwearer // Burglar's Plot",pw26,Normal,0.24,0.49,0.4
 2026-12-29,"Ikra Shidiqi, the Usurper",c16,Foil,1.37,1.49,1.0
@@ -25327,177 +25499,6 @@ date,card_name,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarke
 2026-12-29,Nomad Stadium,ody,Normal,0.41,1.29,0.35
 2026-12-29,Tarnished Citadel,ody,Normal,20.0,18.99,10.9
 2026-12-29,Liliana the Faultless,fra,Foil,10.63,15.99,10.27
-2026-12-29,Bojuka Bog,brc,Normal,3.68,5.99,4.5
-2026-12-29,Blood Artist,plst,Normal,3.47,5.99,2.0
-2026-12-29,"Journey to Eternity // Atzal, Cave of Eternity",rix,Normal,4.35,6.49,5.0
-2026-12-29,Dread Return,cmm,Normal,0.53,1.49,0.8
-2026-12-29,Viridian Emissary,mbs,Normal,0.24,0.35,0.21
-2026-12-29,Woodland Cemetery,sld,Foil,18.08,18.99,16.99
-2026-12-29,Thespian's Stage,who,Normal,0.69,0.99,0.64
-2026-12-29,Stitcher's Supplier,m19,Normal,0.69,1.79,1.1
-2026-12-29,Noxious Gearhulk,moc,Normal,0.7,1.49,0.53
-2026-12-29,Command Tower,cc1,Normal,3.85,3.99,3.1
-2026-12-29,Necron Deathmark,40k,Normal,3.84,6.99,5.32
-2026-12-29,Satyr Wayfinder,znc,Normal,0.19,0.35,0.18
-2026-12-29,Skullwinder,m3c,Normal,0.35,0.39,0.13
-2026-12-29,Chthonian Nightmare,mh3,Foil,5.79,10.99,5.0
-2026-12-29,Rise of the Witch-king,ltr,Normal,0.4,1.29,0.31
-2026-12-29,Fabled Passage,eoc,Normal,1.37,1.79,1.38
-2026-12-29,"Vraska, the Cutting Glare",fra,Normal,0.28,0.49,0.31
-2026-12-29,Clifftop Lookout,blb,Normal,0.28,0.35,0.19
-2026-12-29,Ripples of Undeath,mh3,Normal,9.34,10.99,7.22
-2026-12-29,Primal Druid,emn,Normal,0.25,0.35,0.2
-2026-12-29,Undergrowth Stadium,cmr,Normal,6.39,10.99,7.66
-2026-12-29,"Takenuma, Abandoned Mire",neo,Normal,13.17,20.99,11.03
-2026-12-29,Eternal Witness,m3c,Normal,2.48,3.49,1.49
-2026-12-29,Zulaport Cutthroat,bfz,Normal,1.38,3.99,1.73
-2026-12-29,"Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",fin,Normal,32.82,42.99,32.17
-2026-12-29,Field of the Dead,slc,Normal,28.18,34.99,24.24
-2026-12-29,Haywire Mite,bro,Normal,1.0,1.99,1.31
-2026-12-29,Blossoming Tortoise,woe,Normal,3.66,5.99,4.74
-2026-12-29,Deathcap Glade,vow,Foil,4.58,5.99,12.19
-2026-12-29,Metamorphosis Fanatic,dsc,Normal,7.06,10.99,8.42
-2026-12-29,Prowling Geistcatcher,mic,Normal,0.44,1.29,0.48
-2026-12-29,Wastewood Verge,dft,Normal,7.43,11.99,8.95
-2026-12-29,Accursed Marauder,mh3,Normal,0.34,0.69,0.42
-2026-12-29,Vein Ripper,mkm,Foil,7.56,9.99,8.99
-2026-12-29,"Urborg, Tomb of Yawgmoth",tsr,Normal,62.04,69.99,37.35
-2026-12-29,Birthing Ritual,mh3,Normal,4.23,5.99,5.45
-2026-12-29,"Braids, Arisen Nightmare",dmu,Normal,5.02,6.49,4.1
-2026-12-29,Wight of the Reliquary,mh3,Normal,0.78,1.79,0.72
-2026-12-29,Spinner of Souls,fdn,Normal,0.75,1.49,0.77
-2026-12-29,"Lumra, Bellow of the Woods",blb,Normal,32.52,44.99,29.73
-2026-12-29,Incarnation Technique,c21,Normal,8.87,9.99,11.05
-2026-12-29,Skyfisher Spider,bro,Normal,0.21,0.39,0.18
-2026-12-29,Vernal Fen,eoc,Normal,2.2,2.29,1.49
-2026-12-29,Aftermath Analyst,mkm,Normal,1.22,2.29,1.62
-2026-12-29,Reclamation Sage,fdn,Normal,0.34,0.59,0.26
-2026-12-29,Umbral Collar Zealot,eoe,Foil,1.09,3.49,1.31
-2026-12-29,Disciple of Freyalise // Garden of Freyalise,mh3,Normal,2.91,4.99,3.4
-2026-12-29,Underground Mortuary,mkm,Normal,15.63,24.99,17.02
-2026-12-29,Hedge Shredder,dsk,Normal,3.7,5.99,2.41
-2026-12-29,Altar of Dementia,brr,Normal,22.63,37.99,18.95
-2026-12-29,Icetill Explorer,eoe,Normal,32.86,44.99,39.99
-2026-12-29,Stinkweed Imp,gk1,Normal,1.99,1.99,1.78
-2026-12-29,Cauldron of Essence,sos,Normal,4.74,6.49,3.88
-2026-12-29,Dark Matter Manipulator,fra,Normal,2.05,4.49,4.27
-2026-12-29,Snow-Covered Forest,mb2,Normal,2.16,4.49,2.45
-2026-12-29,Fanatic of Rhonas,mh3,Normal,14.35,17.99,14.73
-2026-12-29,Llanowar Wastes,bro,Normal,3.11,6.49,4.48
-2026-12-29,Merchant of Venom,soc,Normal,0.27,0.49,0.25
-2026-12-29,Colossal Grave-Reaver,tdc,Normal,12.81,20.99,14.92
-2026-12-29,"Armaggon, Future Shark",tmt,Foil,2.59,1.99,2.47
-2026-12-29,Snow-Covered Swamp,mb2,Normal,1.98,5.49,1.5
-2026-12-29,Nurturing Peatland,mh1,Normal,6.46,8.99,5.16
-2026-12-29,Phyrexian Tower,jmp,Normal,32.33,39.99,27.0
-2026-12-29,Verdant Catacombs,zne,Normal,44.44,64.99,44.72
-2026-12-29,Twilight Mire,blc,Normal,0.6,0.99,0.91
-2026-12-29,Golgari Thug,rvr,Foil,2.97,5.99,0.45
-2026-12-29,Shifting Woodland,mh3,Normal,8.9,9.49,5.56
-2026-12-29,The Meathook Massacre,inr,Normal,38.13,49.99,30.0
-2026-12-29,Turbulent Fen,soc,Normal,9.91,11.99,7.01
-2026-12-29,Bayou,3ed,Normal,504.48,649.99,273.3
-2026-12-29,"Mole Man, Moloid Master",msh,Normal,2.26,5.99,3.55
-2026-12-29,Springheart Nantuko,mh3,Normal,8.95,11.99,7.29
-2026-12-29,Liliana the Repentant,fra,Normal,2.3,1.99,2.23
-2026-12-29,Bloodghast,zen,Normal,3.87,5.49,1.89
-2026-12-29,Six,mh3,Normal,12.4,18.99,13.0
-2026-12-29,Wood Elves,s99,Normal,5.42,4.99,4.56
-2026-12-29,Forest,hob,Foil,0.32,0.99,0.15
-2026-12-29,Swamp,hob,Foil,0.32,0.49,0.51
-2026-12-29,Overgrown Tomb,ecl,Normal,7.01,9.99,7.98
-2026-12-29,Victimize,plst,Normal,0.71,2.29,2.49
-2026-12-29,"Winter, Tormented Loner",fra,Normal,0.19,0.35,0.09
-2026-12-29,Primal Witchstalker,fra,Normal,0.2,0.35,0.08
-2026-12-29,"Tom, Bert, and William",purl,Foil,15.36,18.99,35.0
-2026-12-29,Simulacrum Shaper,fra,Normal,2.24,3.49,2.77
-2026-12-29,Town Greeter,fin,Normal,0.19,0.35,0.09
-2026-12-29,Gray Merchant of Asphodel,ths,Normal,0.72,1.99,1.16
-2026-12-29,Arcane Signet,p30m,Etched,,,
-2026-12-29,"Lonis, Cryptozoologist",mh2,Normal,0.3,0.49,0.18
-2026-12-29,Samwise Gamgee,ltr,Foil,3.68,2.99,3.98
-2026-12-29,Minas Tirith,ltr,Foil,6.98,10.99,6.5
-2026-12-29,Pendelhaven,ath,Normal,3.7,3.49,3.65
-2026-12-29,Razortide Bridge,brc,Normal,2.88,3.99,0.7
-2026-12-29,Trenzalore Clocktower,who,Normal,0.34,0.49,0.18
-2026-12-29,"Venser, Shaper Savant",tsr,Normal,0.97,1.79,0.29
-2026-12-29,"Raff Capashen, Ship's Mage",cmm,Normal,0.29,0.35,0.1
-2026-12-29,The Shire,ltr,Normal,2.25,3.99,2.33
-2026-12-29,Rivendell,ltr,Normal,1.38,3.49,1.53
-2026-12-29,"Eiganjo, Seat of the Empire",neo,Foil,7.01,13.99,7.5
-2026-12-29,Trial of a Time Lord,who,Normal,0.28,0.49,0.37
-2026-12-29,"Jaheira, Friend of the Forest",clb,Normal,6.35,10.99,13.5
-2026-12-29,Relic of Legends,dmu,Normal,1.18,1.99,0.88
-2026-12-29,Command Tower,who,Normal,0.33,0.79,0.2
-2026-12-29,Thornglint Bridge,mh2,Normal,0.29,0.35,0.09
-2026-12-29,Braided Net // Braided Quipu,lci,Normal,0.28,0.49,0.2
-2026-12-29,Flagstones of Trokair,tsr,Normal,2.97,4.49,2.98
-2026-12-29,"Okina, Temple to the Grandfathers",chk,Normal,4.98,7.99,1.99
-2026-12-29,Tolaria,leg,Normal,8.08,9.99,11.98
-2026-12-29,"Oko, Thief of Crowns",otp,Normal,6.72,8.99,4.75
-2026-12-29,Island,who,Foil,0.39,0.99,0.35
-2026-12-29,Path of Ancestry,who,Normal,0.31,0.35,0.12
-2026-12-29,Inventors' Fair,sld,Foil,23.14,24.99,15.95
-2026-12-29,Tanglepool Bridge,mh2,Normal,0.28,0.35,0.1
-2026-12-29,"Minamo, School at Water's Edge",ltc,Foil,49.81,74.99,40.0
-2026-12-29,Haywire Mite,dsc,Normal,0.85,1.99,0.9
-2026-12-29,Gandalf the White,ltr,Normal,8.17,10.99,7.85
-2026-12-29,"Urza, Lord High Artificer",dmr,Normal,18.97,27.99,18.99
-2026-12-29,Fellwar Stone,onc,Normal,1.22,1.99,1.03
-2026-12-29,Stridehangar Automaton,drc,Normal,9.28,8.99,5.85
-2026-12-29,Officious Interrogation,mkm,Foil,0.24,0.49,0.33
-2026-12-29,Ancient Den,sld,Foil,37.6,,14.95
-2026-12-29,Seat of the Synod,sld,Foil,35.8,,
-2026-12-29,Tree of Tales,sld,Foil,12.8,,
-2026-12-29,Academy Ruins,2xm,Normal,6.63,7.49,6.25
-2026-12-29,Ignis Scientia,fin,Normal,0.17,0.35,0.02
-2026-12-29,Serah Farron // Crystallized Serah,fin,Normal,3.82,6.49,3.25
-2026-12-29,Eiganjo Castle,sld,Normal,9.93,13.99,10.0
-2026-12-29,"Oboro, Palace in the Clouds",ltc,Foil,17.26,27.99,18.0
-2026-12-29,Forest,who,Normal,0.23,0.49,0.1
-2026-12-29,Plains,who,Normal,0.27,0.49,0.23
-2026-12-29,Sonic Screwdriver,sld,Foil,49.25,57.99,42.0
-2026-12-29,Astrid Peth,who,Normal,4.12,4.49,2.87
-2026-12-29,"James, Wandering Dad // Follow Him",pip,Foil,3.48,2.49,1.62
-2026-12-29,Spectacular Spider-Man,spm,Normal,6.07,6.99,5.82
-2026-12-29,The Blue Spirit,tle,Normal,0.7,2.29,2.22
-2026-12-29,The Grey Havens,ltr,Normal,0.31,0.35,0.16
-2026-12-29,"Aang, Swift Savior // Aang and La, Ocean's Fury",tla,Foil,6.03,7.99,6.15
-2026-12-29,The Cabbage Merchant,tle,Foil,35.27,39.99,31.0
-2026-12-29,"Reki, the History of Kamigawa",sld,Foil,16.62,18.99,17.84
-2026-12-29,"Osgood, Operation Double",who,Normal,0.21,0.49,0.25
-2026-12-29,Graham O'Brien,who,Foil,0.88,0.79,0.4
-2026-12-29,Sol Ring,sld,Foil,17.81,20.99,19.0
-2026-12-29,Spara's Headquarters,psnc,Normal,13.84,23.99,12.0
-2026-12-29,"Mondrak, Glory Dominus",one,Normal,50.7,69.99,39.99
-2026-12-29,Windswept Heath,zne,Normal,30.71,39.99,26.49
-2026-12-29,Flooded Strand,zne,Normal,37.99,37.99,33.66
-2026-12-29,Tundra,3ed,Normal,714.25,899.99,452.5
-2026-12-29,"David and Carol Marcus, Creators",trk,Normal,0.21,0.35,0.14
-2026-12-29,"Yavimaya, Cradle of Growth",ltc,Normal,49.78,49.99,51.44
-2026-12-29,Talisman of Progress,who,Normal,0.46,0.49,0.37
-2026-12-29,"Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",lci,Normal,9.36,12.99,5.25
-2026-12-29,"Adrix and Nev, Twincasters",c21,Foil,7.78,10.99,6.0
-2026-12-29,Academy Manufactor,sld,Foil,15.25,18.99,11.04
-2026-12-29,"Donatello, the Brains",tmc,Foil,0.43,0.99,0.41
-2026-12-29,The Wondrous Wasp,msh,Normal,1.97,3.99,2.87
-2026-12-29,"King T'Challa // Black Panther, Hope Enduring",msh,Normal,17.76,22.99,19.99
-2026-12-29,"Mister Fantastic, Reed Richards",msh,Normal,0.38,0.99,0.26
-2026-12-29,"Tippy-Toe, Terrific Partner",sld,Normal,15.34,14.99,20.0
-2026-12-29,"Justice, Vance Astrovik",msh,Normal,0.13,0.35,0.09
-2026-12-29,"Lita, Little Orphan Amphibian",tmt,Foil,0.34,0.49,0.28
-2026-12-29,Sarah Jane Smith,who,Foil,1.72,1.49,0.98
-2026-12-29,"The Theorist, Jace Beleren",fra,Normal,41.78,59.99,43.98
-2026-12-29,The Reality Chip,neo,Normal,4.2,6.99,2.85
-2026-12-29,The Fourth Doctor,who,Foil,1.49,1.49,0.98
-2026-12-29,"Spot, Felis catus",trc,Normal,2.55,2.79,2.39
-2026-12-29,Radagast of Rhosgobel,hob,Normal,2.2,3.49,3.1
-2026-12-29,Campsite Cuisine,fic,Normal,13.21,32.99,13.98
-2026-12-29,"Appa, Steadfast Guardian",tla,Normal,6.24,8.99,7.02
-2026-12-29,"Mona Lisa, Ever Adaptable",tmc,Normal,2.38,2.49,2.84
-2026-12-29,"Dr. Leonard ""Bones"" McCoy",trk,Foil,5.75,4.49,2.93
-2026-12-29,Chromatic Lantern,brr,Normal,1.42,1.49,1.17
-2026-12-29,"Bilbo, Fellow Conspirator",hoc,Foil,5.72,8.99,7.19
 2026-12-29,Great Hall of the Citadel,ltr,Normal,0.34,0.59,0.18
 2026-12-29,Plaza of Heroes,dmu,Normal,5.07,7.99,5.75
 2026-12-29,Arena,mb2,Normal,0.79,1.79,1.02

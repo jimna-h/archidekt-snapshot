@@ -8,14 +8,15 @@ Speaker of the Heavens,,40c64f08-ab2f-4933-8e0e-d1a1c729008f,Angel,Token Creatur
 Beast Within,,6bb61f34-5d57-4eaa-a02c-f5d08c1ee920,Beast,Token Creature — Beast,3,3,G,,ca8e8a9a-d673-4644-9eec-f4f549307d9b
 Chocobo Camp,,b9b3385e-a899-46ca-b476-a5c7989b97ba,Bird,Token Creature — Bird,2,2,G,"Whenever a land you control enters, this token gets +1/+0 until end of turn.",8632216a-33c3-4d16-bf25-42e41af53986
 Falcon and Redwing,,b1a2b096-a440-4ef9-ab2a-059c79999297,Bird,Token Creature — Bird,1,1,W,Flying,456832f6-60b5-46d7-b37e-4fb44e60e792
+Transmutation Font,,03f45075-9423-454f-a256-94dcafb2a779,Blood,Token Artifact — Blood,,,,"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.",6b563165-b97f-42c6-82a8-65d8ee69e381
 Ingris Stingerquill,,2d321161-65cd-43ed-8285-551e3d4989e4,Cadet,Token Creature — Wizard Soldier,2,2,,,8f4534d8-2783-484f-8ebf-a47b1cc4c6df
 Ocelot Pride,,5ae6251d-cef9-4fb7-bdcd-e870a062f042,Cat,Token Creature — Cat,1,1,W,,74bacab2-a4c6-4ba5-a208-6bd09ae4cf9f
 Academy Manufactor,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",b7c52125-929a-4e03-a955-d55ae34a905b
 "James, Wandering Dad // Follow Him",,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",65ff5544-bdf8-43a3-a74d-4a2b7d79245a
 "Lonis, Cryptozoologist",,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",eb129b0d-1349-4e88-a6a7-b7968b26ee7e
 Officious Interrogation,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",ef607895-d6d2-44ab-a6b4-84af55fce593
-"Osgood, Operation Double",,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",1145be5c-62f5-43ef-8dea-3a1e85ad9b72
 Sarah Jane Smith,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",1145be5c-62f5-43ef-8dea-3a1e85ad9b72
+Transmutation Font,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",24c80ef6-747d-47b7-8e1f-148f5dfacc32
 "Urza, Lord High Artificer",,ee740c48-59cd-4fcc-b4a5-fe3dde1361d5,Construct,Token Artifact Creature — Construct,0,0,,This creature gets +1/+1 for each artifact you control.,4ad1fd1a-9c1e-4b01-974e-84f18d325cfc
 Darkstar Augur,,08887c45-02e5-40a3-b13f-5245a80938ff,Darkstar Augur,Token Creature — Bat Warlock,1,1,B,"Flying / At the beginning of your upkeep, reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. / (This token's mana cost is {2}{B}.)",01b55966-0910-484d-9b2b-0a59233c44c4
 The Lonely Mountain,,c92fc51f-5d4e-4e41-bcbc-4259d36f9f39,Dwarf,Token Creature — Dwarf,2,2,R,,9fcb3a3f-c0d4-43d4-8549-826a38bfa27d
@@ -35,6 +36,7 @@ Campsite Cuisine,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — F
 Graham O'Brien,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",be99852d-54f7-42bd-b2a2-e123302650eb
 Ignis Scientia,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",4853f6f5-476d-4109-a1c6-f98f4d332db3
 "Lita, Little Orphan Amphibian",,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",e2b62092-57df-4d95-b2b9-961794e7c20b
+Nuka-Cola Vending Machine,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",e5d0801a-9565-419f-bb0b-23547c9dd59d
 "Oko, Thief of Crowns",,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",870b481d-a84d-4351-bddb-042c9e2e6aae
 Peregrin Took,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",4a029bdc-92e3-4d85-8af5-e33429a5f017
 Replicator,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",dd703147-f546-45af-8511-2d108afd0ad2
@@ -46,6 +48,7 @@ The Cabbage Merchant,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact �
 The Fourth Doctor,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",be99852d-54f7-42bd-b2a2-e123302650eb
 The Shire,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",4a029bdc-92e3-4d85-8af5-e33429a5f017
 "Tippy-Toe, Terrific Partner",,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",276dedb8-3d41-499c-8804-bb1471fcb06f
+Transmutation Font,,a468338f-635e-4206-89d6-72d723071d45,Food,Token Artifact — Food,,,,"{2}, {T}, Sacrifice this token: You gain 3 life.",dd703147-f546-45af-8511-2d108afd0ad2
 "Anim Pakal, Thousandth Moon",,142c04da-7739-4e43-954b-3cd9b462f6bb,Gnome,Token Artifact Creature — Gnome,1,1,,,6def709a-53b3-4520-9544-74ab6472d256
 Illustrious Wanderglyph,,142c04da-7739-4e43-954b-3cd9b462f6bb,Gnome,Token Artifact Creature — Gnome,1,1,,,6def709a-53b3-4520-9544-74ab6472d256
 Oltec Matterweaver,,142c04da-7739-4e43-954b-3cd9b462f6bb,Gnome,Token Artifact Creature — Gnome,1,1,,,a257ae72-2a82-4861-a2fb-a0a09be00646
@@ -58,7 +61,6 @@ The Queen of Dale,,a4095286-d51b-4527-b6ce-23aa539fc23a,Human Soldier,Token Crea
 "The Theorist, Jace Beleren",,58a1e3c9-a718-4413-b14e-d8d6257567bf,Illusion,Token Creature — Illusion,1,1,U,,7bda0b63-fd0f-495d-9eb0-20057571c0ee
 Excise the Imperfect,,dd3bf75e-9ef0-4ded-9b65-1a60a78a6253,Incubator // Phyrexian,Token Artifact — Incubator // Token Artifact Creature — Phyrexian,,,,{2}: Transform this artifact.,2c5ed737-657b-43bf-b222-941da7579a4a
 Inkshield,,fbdbff76-c1ea-47ea-bfcc-7c64c23dad70,Inkling,Token Creature — Inkling,2,1,WB,Flying,6bd5937e-115c-411f-b3f0-ab3410726b98
-Springheart Nantuko,,c39cd31f-c4a2-4ca8-b4f9-b2e6289743bc,Insect,Token Creature — Insect,1,1,G,,059e9d51-c7bf-41c0-a6f0-c0bbc6d3b434
 Crimson Caravaneer,,7034bca4-8ba0-47a6-886e-ecbd829ddaec,Junk,Token Artifact — Junk,,,,"{T}, Sacrifice this artifact: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.",62c4a6f6-6425-4c0c-b35a-880fcab42aad
 Chivalric Alliance,,8d7d636d-4ae7-4411-8f45-fc57fead851e,Knight,Token Creature — Knight,2,2,WU,Vigilance,88439bfc-8942-473b-9e4f-863017788476
 Get Lost,,c050f054-1ccf-4819-bc30-a928aed60c56,Map,Token Artifact — Map,,,,"{1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)",64839118-09d2-4645-9d3c-f80755ac781f
@@ -70,7 +72,6 @@ Three Blind Mice,,94bc231d-49a3-44e0-b797-81a6e6961bbd,Mouse,Token Creature — 
 The Ooze,,4c1e395a-94c0-4e83-a621-b3387bfebbdf,Mutagen,Token Artifact — Mutagen,,,,"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.",6559c423-449c-4e8e-8384-3ce78183e317
 "David and Carol Marcus, Creators",,d01f45d8-36ae-49c4-9f1c-ba9bce6da2bc,New Planet,Token Land — Planet,,,,{T}: Add one mana of any color.,21d855f7-fd5c-4eb4-b997-a905849806b9
 Temporal Anomaly,,d01f45d8-36ae-49c4-9f1c-ba9bce6da2bc,New Planet,Token Land — Planet,,,,{T}: Add one mana of any color.,21d855f7-fd5c-4eb4-b997-a905849806b9
-"Osgood, Operation Double",,dce71fa4-5e0b-4c19-807e-59a60917fe6b,"Osgood, Operation Double",Token Creature — Human Alien Shapeshifter,2,2,U,"{T}: Add {C}. Spend this mana only to cast an artifact spell or activate an ability of an artifact. / Paradox — Whenever you cast a spell from anywhere other than your hand, investigate. / (This token's mana cost is {2}{U}{U}.)",6e7c9567-4e2a-4537-b391-5ce509f34382
 "Moseo, Vein's New Dean",,fdad48dc-8042-4763-bbf6-a69a1d609b20,Pest,Token Creature — Pest,1,1,BG,"Whenever this token attacks, you gain 1 life.",40b22872-7b7b-4a6d-a343-4152e552b00a
 Pest Infestation,,37c4adc8-7455-4725-95fb-169a8b0254e5,Pest,Token Creature — Pest,1,1,BG,"When this creature dies, you gain 1 life.",e2e4c096-b083-4d19-ab8f-799e767819b4
 Defend the Rider,,36a21469-6134-497d-9796-95454415a068,Pilot,Token Creature — Pilot,1,1,,This token saddles Mounts and crews Vehicles as though its power were 2 greater.,8672d795-04f9-4089-9c92-6d6ff628da12
@@ -84,7 +85,6 @@ Firebender Ascension,,768c67a6-a6d0-4001-a252-72ae24b2829e,Soldier,Token Creatur
 Forbidden Orchard,,6a7a9dff-ff9e-4005-a17f-6ea0c11c1d5a,Spirit,Token Creature — Spirit,1,1,,,5009729f-6365-42ca-979f-d854a10e463b
 Haunted Library,,dc4e2134-f0c2-49aa-9ea3-ebf83af1445c,Spirit,Token Creature — Spirit,1,1,W,Flying,6bee4081-5d74-4cc2-ba2f-887bc8799513
 Starscape Cleric,,7bdb02d9-20e2-40a9-a895-f1da83d739f4,Starscape Cleric,Token Creature — Bat Cleric,1,1,B,"Flying / This creature can't block. / Whenever you gain life, each opponent loses 1 life. / (This token's mana cost is {1}{B}.)",5379a77e-4b98-4abc-b967-fbc76bb85fc6
-Stridehangar Automaton,,7c0b6b53-4ddb-4bb5-8a26-0041b2006d3f,Thopter,Token Artifact Creature — Thopter,1,1,,Flying,78e52380-13a1-44fe-b762-e71261cac3d0
 Academy Manufactor,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",c860c832-ab9d-4618-9d7b-6e9e2807c885
 Currency Converter,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",03992f88-7a15-4234-9bed-b7617d7ff09c
 Fountainport,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",ff0357fb-d90c-49c7-b16a-8b52ac686c3b
@@ -94,6 +94,7 @@ Knuckles the Echidna,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifa
 "Lotho, Corrupt Shirriff",,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",b29d7556-9051-4451-812e-91513ef10e62
 "Malcolm, Keen-Eyed Navigator",,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",c860c832-ab9d-4618-9d7b-6e9e2807c885
 Monument to Endurance,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",ba7638ef-114b-4055-9855-390f82b7d5c5
+Nuka-Cola Vending Machine,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",1d74d012-66ca-4a0c-9e90-e31e96730d4d
 Orochi Soul-Reaver,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",7ec6f053-96f7-4e57-b2eb-4e7699a40a4f
 Professional Face-Breaker,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",93116d98-2dad-4b80-a3af-9e36e34da6d4
 "Prosper, Tome-Bound",,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",a3a684b7-27e0-4d9e-a064-9e03c6e50c89

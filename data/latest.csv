@@ -1,4 +1,289 @@
 date,deck_id,card_name,quantity,set_code,finish,price_tcgplayer,price_cardkingdom,price_cardmarket,proxied,scryfall_id,collector_number,tcg_min,ck_min,cm_min
+2026-12-29,6482039,Bojuka Bog,1,brc,Normal,3.68,5.99,4.5,false,ac21a3cc-f3d7-4ac8-9df0-a126738ab54c,176,1.56,3.99,0.25
+2026-12-29,6482039,Blood Artist,1,plst,Normal,3.47,5.99,2.0,false,877558c4-f633-4510-97db-f1205a080ecb,C17-99,2.86,4.99,1.0
+2026-12-29,6482039,"Journey to Eternity // Atzal, Cave of Eternity",1,rix,Normal,4.35,6.49,5.0,false,d81c4b3f-81c2-403b-8a5d-c9415f73a1f9,160,4.35,5.99,5.0
+2026-12-29,6482039,Dread Return,1,cmm,Normal,0.53,1.49,0.8,false,721aff76-9f80-4ec2-ae29-2dc8494a1a06,637,0.41,1.29,0.15
+2026-12-29,6482039,Viridian Emissary,1,mbs,Normal,0.24,0.35,0.21,false,129fa334-f561-4fbd-9f51-2fa044b674e1,95,0.21,0.35,0.05
+2026-12-29,6482039,Woodland Cemetery,1,sld,Foil,18.08,18.99,16.99,false,a5b62c98-8ca3-4768-addf-e255ca98c63c,738,0.93,2.29,0.8
+2026-12-29,6482039,Thespian's Stage,1,who,Normal,0.69,0.99,0.64,false,50ae3d9d-e269-4a83-9b2d-cfe34f5f0f78,323,0.45,0.79,0.25
+2026-12-29,6482039,Stitcher's Supplier,1,m19,Normal,0.69,1.79,1.1,false,2b737126-50b5-4678-91bf-197b64086fe4,121,0.34,0.49,0.44
+2026-12-29,6482039,Noxious Gearhulk,1,moc,Normal,0.7,1.49,0.53,false,36b1e963-9b8c-4103-abbc-580866f144e7,260,0.43,0.99,0.04
+2026-12-29,6482039,Urza's Cave,1,mh3,Normal,2.19,3.49,1.52,false,926916ed-2f22-4ba9-9427-194886ad6c1e,234,2.19,3.49,1.52
+2026-12-29,6482039,Command Tower,1,cc1,Normal,3.85,3.99,3.1,false,3beb6fa5-44db-4056-b8ec-42547aa5581f,8,0.18,0.69,0.02
+2026-12-29,6482039,Necron Deathmark,1,40k,Normal,3.84,6.99,5.32,false,4129cb0d-eefe-4971-9db8-1196201ef353,42,3.84,6.99,5.32
+2026-12-29,6482039,Satyr Wayfinder,1,znc,Normal,0.19,0.35,0.18,false,84cb8203-88e4-4a3b-9334-91b70c747091,81,0.09,0.35,0.04
+2026-12-29,6482039,Skullwinder,1,m3c,Normal,0.35,0.39,0.13,false,0d53c93a-3d02-4a89-bf3a-58c19d861f9b,247,0.13,0.35,0.08
+2026-12-29,6482039,Chthonian Nightmare,1,mh3,Foil,5.79,10.99,5.0,false,59cbd637-30d1-4c3c-95ce-b6c6f9248d15,406,0.82,1.99,1.2
+2026-12-29,6482039,Rise of the Witch-king,1,ltr,Normal,0.4,1.29,0.31,false,3f440fa1-5387-41d6-a80f-5b19dbb21514,221,0.4,1.29,0.22
+2026-12-29,6482039,Fabled Passage,1,eoc,Normal,1.37,1.79,1.38,false,6a21ecc8-f6fd-4670-91d8-94b9ce94c2fe,60,0.67,1.49,0.6
+2026-12-29,6482039,"Vraska, the Cutting Glare",1,fra,Normal,0.28,0.49,0.31,false,5c28b012-5efb-488f-a1c1-09e2dddfd6ee,278,0.28,0.49,0.31
+2026-12-29,6482039,Clifftop Lookout,1,blb,Normal,0.28,0.35,0.19,false,662d3bcc-65f3-4c69-8ea1-446870a1193d,168,0.28,0.35,0.15
+2026-12-29,6482039,Ripples of Undeath,1,mh3,Normal,9.34,10.99,7.22,false,a201d1bc-e3fe-4f59-bd48-3683996ac308,107,9.34,10.99,5.99
+2026-12-29,6482039,Primal Druid,1,emn,Normal,0.25,0.35,0.2,false,e928f694-c53b-46c5-8390-fa24b53f559c,167,0.25,0.35,0.2
+2026-12-29,6482039,Undergrowth Stadium,1,cmr,Normal,6.39,10.99,7.66,false,df64c9cf-17de-44f3-831d-ba09661f2308,359,5.25,8.99,3.96
+2026-12-29,6482039,"Takenuma, Abandoned Mire",1,neo,Normal,13.17,20.99,11.03,false,499037cc-a577-41cb-8ca2-5e117945634f,278,13.06,20.99,10.0
+2026-12-29,6482039,"Yavimaya, Cradle of Growth",1,mh2,Normal,21.01,27.99,22.98,false,b0063a44-6cde-4d7e-81e1-61bae08831ee,441,13.77,17.99,5.0
+2026-12-29,6482039,Eternal Witness,1,m3c,Normal,2.48,3.49,1.49,false,f13553a6-d565-4c18-a60d-20021bc813e7,227,1.49,2.99,0.73
+2026-12-29,6482039,Zulaport Cutthroat,1,bfz,Normal,1.38,3.99,1.73,false,5c963d97-c948-45d9-84cc-58e246d35970,126,1.24,3.49,0.1
+2026-12-29,6482039,"Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",1,fin,Normal,32.82,42.99,32.17,false,85eaf5e7-77dc-4842-a70c-ce4ac7f724df,115,32.82,42.99,31.0
+2026-12-29,6482039,Field of the Dead,1,slc,Normal,28.18,34.99,24.24,false,1e1f470f-1194-4a87-ab6e-3574f5731642,6,27.72,34.99,24.24
+2026-12-29,6482039,Haywire Mite,1,bro,Normal,1.0,1.99,1.31,false,847a175e-ead1-4596-baf3-5f7f57859e0b,199,0.55,1.79,0.73
+2026-12-29,6482039,Blossoming Tortoise,1,woe,Normal,3.66,5.99,4.74,false,7811a45d-6bfb-4c2a-b5a2-cccbd8cff186,163,3.66,5.99,4.74
+2026-12-29,6482039,Deathcap Glade,1,vow,Foil,4.58,5.99,12.19,false,d5523659-98a8-4ae2-9ec7-d77e7352c374,261,2.75,4.49,1.49
+2026-12-29,6482039,Metamorphosis Fanatic,1,dsc,Normal,7.06,10.99,8.42,false,16448d95-ee21-4def-b880-26f6f159c213,21,7.06,10.99,7.5
+2026-12-29,6482039,Prowling Geistcatcher,1,mic,Normal,0.44,1.29,0.48,false,c157b745-ce45-4d9f-8fc9-2a39030b2741,59,0.3,0.99,0.48
+2026-12-29,6482039,Wastewood Verge,1,dft,Normal,7.43,11.99,8.95,false,5ceacc7d-d407-4f82-af58-9bdf8426924e,268,7.43,11.99,7.49
+2026-12-29,6482039,Accursed Marauder,1,mh3,Normal,0.34,0.69,0.42,false,5da14d86-0780-4821-a799-96f64b377df4,80,0.34,0.69,0.25
+2026-12-29,6482039,Vein Ripper,1,mkm,Foil,7.56,9.99,8.99,false,65121bff-89f0-436d-89a5-b8191dc91891,346,7.1,9.99,6.48
+2026-12-29,6482039,"Urborg, Tomb of Yawgmoth",1,tsr,Normal,62.04,69.99,37.35,false,9e1a9e38-6ffc-490f-b0be-23ba4e8204c6,287,57.84,69.99,24.99
+2026-12-29,6482039,Birthing Ritual,1,mh3,Normal,4.23,5.99,5.45,false,4820d223-4ea1-4850-931c-3d2ab5eb003b,146,4.23,5.99,4.9
+2026-12-29,6482039,"Braids, Arisen Nightmare",1,dmu,Normal,5.02,6.49,4.1,false,4ff97c69-6a6b-401c-b0a1-55fa81045d19,84,3.59,5.99,0.25
+2026-12-29,6482039,Sakura-Tribe Elder,1,plg24,Foil,3.46,3.99,2.5,false,bf0b01ab-c846-459b-8d6f-7e5cb75a5d26,1,0.36,0.79,0.2
+2026-12-29,6482039,Wight of the Reliquary,1,mh3,Normal,0.78,1.79,0.72,false,a15570c0-4210-4959-8584-987ec85f8283,207,0.63,1.79,0.4
+2026-12-29,6482039,Spinner of Souls,1,fdn,Normal,0.75,1.49,0.77,false,3b3f233a-d4df-4836-84cc-9d3e86165926,474,0.44,1.29,0.57
+2026-12-29,6482039,"Lumra, Bellow of the Woods",1,blb,Normal,32.52,44.99,29.73,false,ae4f3aaf-3960-48cd-b34b-32e4ae5ae088,183,29.87,44.99,27.0
+2026-12-29,6482039,Incarnation Technique,1,c21,Normal,8.87,9.99,11.05,false,9655deda-f02b-47a0-89a3-2904b11b84aa,41,8.87,9.99,4.5
+2026-12-29,6482039,Skyfisher Spider,1,bro,Normal,0.21,0.39,0.18,false,87300ac8-8b6f-4c37-8058-beb59eaa66be,221,0.21,0.39,0.18
+2026-12-29,6482039,Vernal Fen,1,eoc,Normal,2.2,2.29,1.49,false,63a8b029-add2-4f47-8959-8bf1b6cff399,44,0.4,0.79,0.49
+2026-12-29,6482039,Aftermath Analyst,1,mkm,Normal,1.22,2.29,1.62,false,1c1aa6f8-2d34-4f4b-9184-0eab2e4745f7,148,1.22,2.29,1.48
+2026-12-29,6482039,Reclamation Sage,1,fdn,Normal,0.34,0.59,0.26,false,af3f0764-9d80-4e15-a402-1f93e652bcbb,340,0.2,0.35,0.05
+2026-12-29,6482039,Umbral Collar Zealot,1,eoe,Foil,1.09,3.49,1.31,false,9b14b659-9b4d-4099-90a0-d2a673b86648,395,0.38,0.99,0.32
+2026-12-29,6482039,Disciple of Freyalise // Garden of Freyalise,1,mh3,Normal,2.91,4.99,3.4,false,a8e9ea5a-5e10-4b77-baef-0352ff035483,250,2.91,4.99,3.4
+2026-12-29,6482039,Underground Mortuary,1,mkm,Normal,15.63,24.99,17.02,false,f6ca59cd-8779-4a84-a54b-e863b79c61f0,271,15.63,23.99,13.8
+2026-12-29,6482039,Hedge Shredder,1,dsk,Normal,3.7,5.99,2.41,false,01595caa-7abd-4b47-8015-3754d8eb39cf,320,2.96,4.49,1.5
+2026-12-29,6482039,Altar of Dementia,1,brr,Normal,22.63,37.99,18.95,false,908c9cc7-608c-43de-a6ea-06bc69a43f2f,66,16.8,24.99,8.65
+2026-12-29,6482039,Skullclamp,1,brc,Normal,6.65,9.49,6.0,false,3865d44e-7207-4440-9db4-627531979852,159,4.65,6.49,0.64
+2026-12-29,6482039,Icetill Explorer,1,eoe,Normal,32.86,44.99,39.99,false,f63de2e4-f094-4b10-b754-1285ad64effc,343,23.51,37.99,21.0
+2026-12-29,6482039,Stinkweed Imp,1,gk1,Normal,1.99,1.99,1.78,false,566be83c-14a8-42ca-b9e5-51b486dc7849,53,0.95,1.49,0.95
+2026-12-29,6482039,Cauldron of Essence,1,sos,Normal,4.74,6.49,3.88,false,96c53f07-b34c-4cc7-a054-f0bdfa48b975,347,2.91,4.99,3.0
+2026-12-29,6482039,Dark Matter Manipulator,1,fra,Normal,2.05,4.49,4.27,false,5fd4f195-ee14-4aff-91b0-7ed5b552fd35,340,2.05,4.49,3.59
+2026-12-29,6482039,Snow-Covered Forest,3,mb2,Normal,2.16,4.49,2.45,false,ce561d66-bdfd-408f-bf5b-49b4a53d3807,120,0.83,1.99,0.22
+2026-12-29,6482039,Fanatic of Rhonas,1,mh3,Normal,14.35,17.99,14.73,false,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,152,14.35,17.99,9.68
+2026-12-29,6482039,Llanowar Wastes,1,bro,Normal,3.11,6.49,4.48,false,d8528e41-299d-461e-83c6-04ba3da6b17d,299,0.82,1.99,0.7
+2026-12-29,6482039,Merchant of Venom,1,soc,Normal,0.27,0.49,0.25,false,d60cf719-d5ce-46c3-bf92-24682b1c53bd,27,0.27,0.49,0.19
+2026-12-29,6482039,Colossal Grave-Reaver,1,tdc,Normal,12.81,20.99,14.92,false,83073c9a-477b-475c-a9e2-92ef04e565ba,90,9.87,13.99,8.0
+2026-12-29,6482039,"Armaggon, Future Shark",1,tmt,Foil,2.59,1.99,2.47,false,00436b30-d342-4c1d-81af-8f305bf53c86,264,0.53,1.49,0.62
+2026-12-29,6482039,Snow-Covered Swamp,3,mb2,Normal,1.98,5.49,1.5,false,632e2c82-0122-4f87-bb83-88064fbb91ab,118,0.59,1.49,0.07
+2026-12-29,6482039,Nurturing Peatland,1,mh1,Normal,6.46,8.99,5.16,false,2744ac83-a79f-4042-8720-688b5adda382,243,6.46,8.99,0.44
+2026-12-29,6482039,Phyrexian Tower,1,jmp,Normal,32.33,39.99,27.0,false,05b2cc68-1d20-421f-9800-af0996071554,493,18.84,24.99,0.02
+2026-12-29,6482039,Verdant Catacombs,1,zne,Normal,44.44,64.99,44.72,false,efd97080-c5c7-47db-b605-8bdd06c2dd5a,8,31.15,42.99,24.8
+2026-12-29,6482039,Twilight Mire,1,blc,Normal,0.6,0.99,0.91,false,142a605f-ec69-43eb-bdde-dd9e29f9fd22,351,0.4,0.79,0.57
+2026-12-29,6482039,Golgari Thug,1,rvr,Foil,2.97,5.99,0.45,false,58d17fa5-b5a1-46d1-881a-b21e44b670ba,325,0.33,0.79,0.18
+2026-12-29,6482039,Shifting Woodland,1,mh3,Normal,8.9,9.49,5.56,false,059164e1-894d-4586-9800-e60d6fbd6eb6,228,8.9,9.49,5.56
+2026-12-29,6482039,The Meathook Massacre,1,inr,Normal,38.13,49.99,30.0,true,996e6444-66b7-4d92-85f2-4c44d58186fe,486,25.68,34.99,22.0
+2026-12-29,6482039,Turbulent Fen,1,soc,Normal,9.91,11.99,7.01,true,9737159b-256c-4004-ba5f-0417c35e1b30,55,9.82,11.99,6.29
+2026-12-29,6482039,Marsh Flats,1,zne,Normal,48.22,54.99,35.2,true,9e1e76a2-ec37-4fd8-8185-f98f675ff0cb,6,33.23,39.99,24.99
+2026-12-29,6482039,Bayou,1,3ed,Normal,504.48,649.99,273.3,true,56355ff3-2232-4a11-b868-aec9a50b9ee5,283,248.67,299.99,159.0
+2026-12-29,6482039,"Boseiju, Who Endures",1,neo,Normal,54.07,74.99,48.4,true,2135ac5a-187b-4dc9-8f82-34e8d1603416,266,53.08,74.99,48.4
+2026-12-29,6482039,"Mole Man, Moloid Master",1,msh,Normal,2.26,5.99,3.55,false,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,177,2.26,4.99,3.55
+2026-12-29,6482039,Liliana the Repentant,1,fra,Normal,2.3,1.99,2.23,true,ddefddbc-c769-4e53-a9b3-087578ae8bc0,305,1.18,0.99,0.5
+2026-12-29,6482039,Bloodghast,1,zen,Normal,3.87,5.49,1.89,false,63870c81-63bf-4a9a-aeb5-74c6eaded9f1,83,1.09,2.49,1.3
+2026-12-29,6482039,Six,1,mh3,Normal,12.4,18.99,13.0,false,c7ea0c62-a9b3-4e8f-9ede-1f0122149737,370,5.29,8.49,4.5
+2026-12-29,6482039,Wood Elves,1,s99,Normal,5.42,4.99,4.56,false,f0ca02f6-964a-427c-8978-17abae3322e1,153,0.19,0.35,0.05
+2026-12-29,6482039,Forest,3,hob,Foil,0.32,0.99,0.15,false,5f533364-0f91-4e49-aaeb-83c4c1f6d316,198,0.1,0.35,0.02
+2026-12-29,6482039,Swamp,3,hob,Foil,0.32,0.49,0.51,false,c5f590a3-9993-4ac4-a93c-1beb44eda17b,196,0.08,0.35,0.02
+2026-12-29,6482039,Overgrown Tomb,1,ecl,Normal,7.01,9.99,7.98,false,45b92924-baa1-4c9b-9932-9a5eda8f3446,266,4.94,9.49,0.07
+2026-12-29,6482039,Victimize,1,plst,Normal,0.71,2.29,2.49,false,cb40f79f-6ef2-494e-95b7-49e824fd44f9,CMA-72,0.66,1.99,0.15
+2026-12-29,6482039,"Winter, Tormented Loner",1,fra,Normal,0.19,0.35,0.09,false,9670f754-f41f-45ac-8e8b-025ad2c0f66b,240,0.19,0.35,0.09
+2026-12-29,6482039,Primal Witchstalker,1,fra,Normal,0.2,0.35,0.08,false,04e64af7-cca1-499e-8951-f386e84c8b5b,144,0.2,0.35,0.08
+2026-12-29,6482039,"Tom, Bert, and William",1,purl,Foil,15.36,18.99,35.0,false,1bc9137e-a1e0-4412-8034-8471ae308bc7,2026-1,0.33,0.49,0.23
+2026-12-29,6482039,Simulacrum Shaper,1,fra,Normal,2.24,3.49,2.77,false,071ed239-6875-4090-94b3-56b246a9407b,332,1.74,3.49,1.15
+2026-12-29,6482039,Town Greeter,1,fin,Normal,0.19,0.35,0.09,false,49cd4efa-4df4-4257-9a42-60330f7781e2,209,0.19,0.35,0.09
+2026-12-29,6482039,Gray Merchant of Asphodel,1,ths,Normal,0.72,1.99,1.16,false,b06078ce-f534-4e16-9a70-d51620a33eb2,89,0.64,1.79,0.8
+2026-12-29,6482039,Twilight Diviner,1,ecl,Normal,2.17,4.49,3.51,true,443b6f30-1493-4d48-93d9-a91e22a7ebb3,122,2.17,4.49,2.99
+2026-12-29,5714358,Arcane Signet,1,p30m,Etched,,,,false,7910ce6c-5cde-436e-8d28-62723f0fd592,1F★,0.39,0.79,0.09
+2026-12-29,5714358,Peregrin Took,1,ltr,Normal,0.6,1.29,0.17,false,f5baee8d-88e7-4468-94a9-66ca8e2caf15,181,0.41,0.99,0.17
+2026-12-29,5714358,"Lonis, Cryptozoologist",1,mh2,Normal,0.3,0.49,0.18,false,5dfd08da-6717-49ee-94ba-2562224f5baa,204,0.29,0.49,0.16
+2026-12-29,5714358,Samwise Gamgee,1,ltr,Foil,3.68,2.99,3.98,false,a1b6f13e-63d0-46bf-aa57-23c2dbdf62dd,222,1.03,1.99,1.24
+2026-12-29,5714358,Minas Tirith,1,ltr,Foil,6.98,10.99,6.5,false,b38b6760-616f-4b11-8ce7-ac1223c7fd53,256,5.99,9.49,6.5
+2026-12-29,5714358,Pendelhaven,1,ath,Normal,3.7,3.49,3.65,false,7ad62749-b2dc-4b2b-91cb-50175d983039,73,2.47,3.49,0.13
+2026-12-29,5714358,Razortide Bridge,1,brc,Normal,2.88,3.99,0.7,false,390d2c8e-d53f-4590-9a9c-9faad5824ea3,195,0.3,0.39,0.2
+2026-12-29,5714358,Trenzalore Clocktower,1,who,Normal,0.34,0.49,0.18,false,64444549-1198-4465-91d5-02a7903691dc,190,0.34,0.49,0.06
+2026-12-29,5714358,"Venser, Shaper Savant",1,tsr,Normal,0.97,1.79,0.29,false,c08dabd1-c043-4bcf-afa8-271225a099e1,96,0.38,1.79,0.29
+2026-12-29,5714358,"Raff Capashen, Ship's Mage",1,cmm,Normal,0.29,0.35,0.1,false,c681e33b-3d60-4aaa-8186-51866d8b79d1,351,0.18,0.35,0.05
+2026-12-29,5714358,The Shire,1,ltr,Normal,2.25,3.99,2.33,false,248ed7a6-982a-4ff4-ba9b-3c1f47e7605c,345,2.25,2.99,1.61
+2026-12-29,5714358,Rivendell,1,ltr,Normal,1.38,3.49,1.53,false,650fa2f4-2916-427c-a0f9-37e2dbe8e1fc,344,1.08,2.99,1.45
+2026-12-29,5714358,"Eiganjo, Seat of the Empire",1,neo,Foil,7.01,13.99,7.5,false,c375a022-5b57-496d-a802-e4ea8376e9e4,268,6.55,12.99,5.5
+2026-12-29,5714358,"Jaheira, Friend of the Forest",1,clb,Normal,6.35,10.99,13.5,false,feb7ad1b-4466-48f7-b46d-cc83d4e22b51,237,4.88,9.99,4.93
+2026-12-29,5714358,Relic of Legends,1,dmu,Normal,1.18,1.99,0.88,false,64a2809e-c441-416c-90ff-6fb1e246dff3,236,0.84,1.79,0.88
+2026-12-29,5714358,Command Tower,1,who,Normal,0.33,0.79,0.2,false,811d6e5d-c8a3-41ae-910e-e0f194f42292,263,0.18,0.69,0.02
+2026-12-29,5714358,Thornglint Bridge,1,mh2,Normal,0.29,0.35,0.09,false,9d483643-6a11-47f7-a0aa-190e0179525f,258,0.24,0.35,0.09
+2026-12-29,5714358,Braided Net // Braided Quipu,1,lci,Normal,0.28,0.49,0.2,false,68a6ede0-6d57-4e29-9e3b-3569ab7f0bcd,47,0.28,0.49,0.15
+2026-12-29,5714358,Flagstones of Trokair,1,tsr,Normal,2.97,4.49,2.98,false,a0acea27-88de-4d27-8da2-8f82439526a1,278,2.97,4.49,2.98
+2026-12-29,5714358,"Okina, Temple to the Grandfathers",1,chk,Normal,4.98,7.99,1.99,false,ee8cf7aa-388c-47ec-be59-6ba98f3853cb,280,4.98,7.49,1.99
+2026-12-29,5714358,Tolaria,1,leg,Normal,8.08,9.99,11.98,false,d43c01b7-443d-4061-a934-6863d230c9b8,308,8.08,9.99,11.98
+2026-12-29,5714358,"Oko, Thief of Crowns",1,otp,Normal,6.72,8.99,4.75,false,659e8760-c7a8-445d-bfef-7cd445ea67c3,50,6.72,8.99,0.9
+2026-12-29,5714358,Island,1,who,Foil,0.39,0.99,0.35,false,ca98e0fb-5f07-40c8-9958-84379bcdc35c,198,0.08,0.35,0.01
+2026-12-29,5714358,Inventors' Fair,1,sld,Foil,23.14,24.99,15.95,false,39000966-42f7-45ef-b25b-eb4b442f9c8b,1735,17.83,24.99,0.08
+2026-12-29,5714358,"Otawara, Soaring City",1,neo,Normal,33.29,47.99,27.19,false,486d7edc-d983-41f0-8b78-c99aecd72996,271,33.05,47.99,22.48
+2026-12-29,5714358,Tanglepool Bridge,1,mh2,Normal,0.28,0.35,0.1,false,57d2b895-8921-4615-a674-fb85eed5ea3f,257,0.28,0.35,0.1
+2026-12-29,5714358,"Minamo, School at Water's Edge",1,ltc,Foil,49.81,74.99,40.0,false,798c0faf-0de2-4397-8f03-2120d2a35351,369,22.15,27.99,16.17
+2026-12-29,5714358,Haywire Mite,1,dsc,Normal,0.85,1.99,0.9,false,286f4d3a-6b38-404f-aaea-a1d3694f4fe6,247,0.55,1.79,0.73
+2026-12-29,5714358,Gandalf the White,1,ltr,Normal,8.17,10.99,7.85,false,e384c20b-d0c1-4781-9d11-e89e5a6bf3fc,19,8.17,10.99,7.85
+2026-12-29,5714358,"Urza, Lord High Artificer",1,dmr,Normal,18.97,27.99,18.99,false,18b26e53-1fc2-4d07-a56f-9000ed25580d,71,16.81,27.99,17.25
+2026-12-29,5714358,Officious Interrogation,1,mkm,Foil,0.24,0.49,0.33,false,a433ca4c-82d0-4e49-bc8e-98e18dd174e9,222,0.24,0.49,0.1
+2026-12-29,5714358,Ancient Den,1,sld,Foil,37.6,,14.95,false,bd07ecf4-c06f-493f-a31e-f4241bf128d2,2883,3.41,5.49,0.13
+2026-12-29,5714358,Seat of the Synod,1,sld,Foil,35.8,,,false,50f0c34d-2106-446e-96fe-a50d124fff5a,2884,1.02,1.79,0.25
+2026-12-29,5714358,Tree of Tales,1,sld,Foil,12.8,,,false,562af1c7-cdcb-4856-99d1-a17387f30864,2887,1.22,2.99,0.77
+2026-12-29,5714358,Academy Ruins,1,2xm,Normal,6.63,7.49,6.25,false,a95b7645-154f-4904-bf71-db7eb24d4df2,309,2.65,5.49,2.83
+2026-12-29,5714358,Ignis Scientia,1,fin,Normal,0.17,0.35,0.02,false,ab4f9721-5b2c-4371-98a5-3f6714265e57,227,0.17,0.35,0.02
+2026-12-29,5714358,Serah Farron // Crystallized Serah,1,fin,Normal,3.82,6.49,3.25,false,7224bb1b-167c-47e5-8314-84aebca054b6,506,0.41,0.79,0.32
+2026-12-29,5714358,Eiganjo Castle,1,sld,Normal,9.93,13.99,10.0,false,b3bc5f0b-81d8-461b-9b0a-ee2e8acc6bf5,2230,9.93,13.99,9.99
+2026-12-29,5714358,"Oboro, Palace in the Clouds",1,ltc,Foil,17.26,27.99,18.0,false,22b7f560-ef32-496e-ac22-e1b725d08a08,371,9.91,14.99,10.99
+2026-12-29,5714358,Forest,1,who,Normal,0.23,0.49,0.1,false,c5c95d38-c135-4059-9379-051b2dd33f9c,204,0.1,0.35,0.02
+2026-12-29,5714358,Plains,1,who,Normal,0.27,0.49,0.23,false,2c4d8ef3-2b26-4376-a00e-ccd58e3ea2eb,196,0.07,0.35,0.02
+2026-12-29,5714358,Sonic Screwdriver,1,sld,Foil,49.25,57.99,42.0,false,7d3b2b9f-623f-4993-ad45-099ec3b570c6,803,3.04,2.99,1.73
+2026-12-29,5714358,Astrid Peth,1,who,Normal,4.12,4.49,2.87,false,4cda3aa2-5fac-4188-bdad-dc369a089d00,11,4.12,4.49,2.87
+2026-12-29,5714358,"James, Wandering Dad // Follow Him",1,pip,Foil,3.48,2.49,1.62,false,7450fcd7-e373-4122-aff5-73d9e8879c6f,903,0.29,0.49,0.03
+2026-12-29,5714358,Spectacular Spider-Man,1,spm,Normal,6.07,6.99,5.82,false,32bff506-efc0-42ef-8286-ed939bf853d7,14,6.07,6.99,5.82
+2026-12-29,5714358,The Blue Spirit,1,tle,Normal,0.7,2.29,2.22,false,d0d1f5b0-f842-40d5-ae51-015eefe68fa1,90,0.7,1.99,2.21
+2026-12-29,5714358,Loran of the Third Path,1,blc,Normal,4.46,6.49,4.45,false,647e6b32-c755-4700-b151-6a174dbb2bd0,143,2.34,3.49,0.66
+2026-12-29,5714358,"Aang, Swift Savior // Aang and La, Ocean's Fury",1,tla,Foil,6.03,7.99,6.15,false,077a1ad2-6317-4271-b86c-cc999776251d,347,1.8,3.49,2.63
+2026-12-29,5714358,The Cabbage Merchant,1,tle,Foil,35.27,39.99,31.0,false,65ffb473-0a11-44c2-9311-f39d69eef713,203,31.86,37.99,25.51
+2026-12-29,5714358,"Reki, the History of Kamigawa",1,sld,Foil,16.62,18.99,17.84,false,f8fac46f-cf4e-47df-8f20-e1710744630b,263,10.08,13.99,7.0
+2026-12-29,5714358,Great Hall of the Citadel,1,ltr,Foil,0.41,0.79,0.4,false,219c7b57-b62b-42d1-85d9-4b57624a3f54,254,0.34,0.59,0.18
+2026-12-29,5714358,Graham O'Brien,1,who,Foil,0.88,0.79,0.4,false,2a0410cb-e202-4bad-a6a5-e3e58e574157,987,0.28,0.49,0.15
+2026-12-29,5714358,Dispatch,1,eoc,Normal,1.13,1.79,2.75,false,27554761-8d6e-4de4-8ce3-f31b2c03708c,64,0.42,1.79,1.0
+2026-12-29,5714358,Sol Ring,1,sld,Foil,17.81,20.99,19.0,false,7d698bdd-b485-409d-b03e-c7c7d3fe9a92,1696,1.37,2.49,0.1
+2026-12-29,5714358,Spara's Headquarters,1,psnc,Normal,13.84,23.99,12.0,false,2bc770c4-4dd8-4129-8428-b730acc7bc68,257p,13.84,19.99,12.0
+2026-12-29,5714358,Plaza of Heroes,1,dmu,Foil,9.67,11.99,10.85,false,ea9fc6ee-2205-4f77-8e14-313bfbe68c1e,421,5.07,5.99,3.86
+2026-12-29,5714358,"Mondrak, Glory Dominus",1,one,Normal,50.7,69.99,39.99,true,c633ffe8-2198-4d62-969c-9a44a7ca132d,299,45.49,64.99,24.0
+2026-12-29,5714358,Misty Rainforest,1,zne,Normal,50.7,64.99,38.0,true,6d14bd1a-068e-4338-8014-d5271cb2fe4d,10,37.2,47.99,24.0
+2026-12-29,5714358,Windswept Heath,1,zne,Normal,30.71,39.99,26.49,true,63c59228-c742-4abd-b4d7-9f7880190e95,5,13.06,17.99,0.25
+2026-12-29,5714358,Flooded Strand,1,zne,Normal,37.99,37.99,33.66,true,acc4115b-4bbb-4bb7-81c6-466130982a9c,1,18.16,23.99,8.87
+2026-12-29,5714358,Savannah,1,3ed,Normal,411.17,449.99,340.0,true,5ae71290-c133-406c-8b17-9ea22b437806,285,221.32,249.99,1.0
+2026-12-29,5714358,Tropical Island,1,3ed,Normal,616.57,799.99,405.0,true,a0f5c6bc-65dc-42a1-a62d-a0b101310a1f,288,250.0,249.99,0.26
+2026-12-29,5714358,Tundra,1,3ed,Normal,714.25,899.99,452.5,true,9c9d5f72-e199-4d5b-ae7e-cc5b9bdfae99,289,317.94,299.99,0.13
+2026-12-29,5714358,"David and Carol Marcus, Creators",1,trk,Normal,0.21,0.35,0.14,true,55d21155-647e-4892-b349-86b8d4e6d9b9,193,0.2,0.35,0.14
+2026-12-29,5714358,"Yavimaya, Cradle of Growth",1,ltc,Normal,49.78,49.99,51.44,true,f442758d-4fee-43fa-a2cb-d09c326da149,377,13.77,17.99,5.0
+2026-12-29,5714358,"Adrix and Nev, Twincasters",1,c21,Foil,7.78,10.99,6.0,false,d495e084-92ec-4675-b6aa-8ade2775b796,9,1.35,8.49,0.5
+2026-12-29,5714358,Academy Manufactor,1,sld,Foil,15.25,18.99,11.04,false,5f0d37b6-c092-439b-ba8e-e297ad35f155,2195,7.66,9.99,2.8
+2026-12-29,5714358,"Donatello, the Brains",1,tmc,Foil,0.43,0.99,0.41,false,774716f4-d211-497a-be91-69cd700edbf2,2,0.43,0.99,0.41
+2026-12-29,5714358,The Wondrous Wasp,1,msh,Normal,1.97,3.99,2.87,false,484e80a4-1d5f-4c27-98a8-ee2ef9d6cbdc,84,1.97,3.99,2.87
+2026-12-29,5714358,"King T'Challa // Black Panther, Hope Enduring",1,msh,Normal,17.76,22.99,19.99,true,eeedc3a9-e5c0-4234-8653-1a005df095e1,346,11.23,16.99,12.75
+2026-12-29,5714358,"Mister Fantastic, Reed Richards",1,msh,Normal,0.38,0.99,0.26,false,6fa1c908-68cb-4832-b972-f9efe7d55cdb,320,0.3,0.49,0.1
+2026-12-29,5714358,"Tippy-Toe, Terrific Partner",1,sld,Normal,15.34,14.99,20.0,true,d3154e82-3497-47ad-99e5-369cb40ac869,2625,2.59,5.49,3.98
+2026-12-29,5714358,"Justice, Vance Astrovik",1,msh,Normal,0.13,0.35,0.09,false,f1448731-d50e-4b9c-8eb2-3d85c21516c6,61,0.13,0.35,0.09
+2026-12-29,5714358,Oltec Matterweaver,1,big,Normal,5.5,7.99,5.0,true,9e068335-92f9-4ebd-bb00-f4ff741e3d7d,33,0.79,2.29,0.5
+2026-12-29,5714358,"Lita, Little Orphan Amphibian",1,tmt,Foil,0.34,0.49,0.28,false,9fbaabb5-e981-4cbf-888c-46449412711f,19,0.24,0.35,0.16
+2026-12-29,5714358,Sarah Jane Smith,1,who,Foil,1.72,1.49,0.98,false,5f1a86e0-413c-45a0-a4c0-d85fe74361c1,938,0.34,0.49,0.21
+2026-12-29,5714358,"The Theorist, Jace Beleren",1,fra,Normal,41.78,59.99,43.98,true,707f6fbb-94f6-459b-8a21-bec360b7b668,363,38.72,59.99,40.0
+2026-12-29,5714358,Esper Sentinel,1,mh2,Normal,60.21,79.99,44.76,true,676758ee-dac8-4c97-8a62-fff25bcbb6df,328,59.54,74.99,42.0
+2026-12-29,5714358,"Boseiju, Who Endures",1,neo,Normal,54.07,74.99,48.4,true,2135ac5a-187b-4dc9-8f82-34e8d1603416,266,53.08,74.99,48.4
+2026-12-29,5714358,Mox Opal,1,2xm,Normal,211.23,299.99,150.0,false,56001a36-126b-4c08-af98-a6cc4d84210e,275,211.23,279.99,150.0
+2026-12-29,5714358,Gemstone Caverns,1,tsr,Normal,63.04,79.99,44.89,true,7f273641-c5f3-48bc-b89e-3cff52d26a0b,280,63.04,79.99,41.0
+2026-12-29,5714358,The Reality Chip,1,neo,Normal,4.2,6.99,2.85,false,d859de3a-0be1-4e66-b438-1c3d4ee756cd,74,3.16,6.99,1.99
+2026-12-29,5714358,The Fourth Doctor,1,who,Foil,1.49,1.49,0.98,false,d7ae754d-33a2-4a07-8b10-fe4dda9af745,1006,0.25,0.99,0.2
+2026-12-29,5714358,"Spot, Felis catus",1,trc,Normal,2.55,2.79,2.39,false,ccdc8c1a-68ba-4498-a336-13676d8de107,29,2.55,2.79,2.39
+2026-12-29,5714358,Radagast of Rhosgobel,1,hob,Normal,2.2,3.49,3.1,false,5741bbad-a6e4-45e0-b827-73f48c9975bf,136,2.1,3.49,2.61
+2026-12-29,5714358,Campsite Cuisine,1,fic,Normal,13.21,32.99,13.98,true,ec6d3402-eed6-44be-a572-9ec0678af403,464,11.37,19.99,11.99
+2026-12-29,5714358,"Appa, Steadfast Guardian",1,tla,Normal,6.24,8.99,7.02,false,829d91e9-4878-4e55-a262-ac0d55b65d4e,10,6.24,8.99,7.02
+2026-12-29,5714358,"Mona Lisa, Ever Adaptable",1,tmc,Normal,2.38,2.49,2.84,false,41f1503b-b056-4f7c-94a1-1e6d78eb209b,126,2.38,2.49,2.84
+2026-12-29,5714358,Avatar's Wrath,1,tla,Normal,3.93,5.99,4.21,true,4811072d-fac0-40dd-a5cf-9694d51b12cf,12,3.93,5.99,4.21
+2026-12-29,5714358,Mox Amber,1,dom,Normal,90.14,109.99,72.0,false,66024e69-ad60-4c9a-a0ca-da138d33ad80,224,90.14,109.99,72.0
+2026-12-29,5714358,"Dr. Leonard ""Bones"" McCoy",1,trk,Foil,5.75,4.49,2.93,false,cff4d056-1050-4c08-9b8d-9941e20e974e,329,0.25,0.49,0.08
+2026-12-29,5714358,The Queen of Dale,1,hob,Normal,21.43,29.99,22.52,true,7d635dfb-0a48-4965-82d1-d98f943bb28d,217,19.36,27.99,22.25
+2026-12-29,5714358,Chromatic Lantern,1,brr,Normal,1.42,1.49,1.17,true,15a0977c-e3cd-4963-935b-29cf3cbd28ff,10,0.59,0.99,0.25
+2026-12-29,5714358,"Bilbo, Fellow Conspirator",1,hoc,Foil,5.72,8.99,7.19,false,84a95ac5-e2f6-4cf5-bc5e-ac4410168c06,4,5.72,8.99,6.99
+2026-12-29,5714358,The One Ring,1,ltr,Normal,118.6,149.99,109.92,true,d5806e68-1054-458e-866d-1f2470f682b2,246,107.32,129.99,33.0
+2026-12-29,5714358,Clock of Omens,1,5dn,Normal,5.32,5.49,4.04,false,0ffce71b-eb60-4649-a62b-a1b4acaa9d2d,110,3.55,5.49,4.04
+2026-12-29,5714358,Cryptolith Fragment // Aurora of Emrakul,1,inr,Normal,0.37,0.69,0.1,false,262b7b55-0b32-4c4f-a2ca-02f0b83fa7a2,260,0.33,0.69,0.1
+2026-12-29,5714358,Tezzeret the Seeker,1,sld,Normal,28.39,37.99,24.83,true,b4b3d65d-3485-4d82-ba2e-9e2071f284b5,1619,20.7,22.99,13.5
+2026-12-29,5714358,Nuka-Cola Vending Machine,1,pip,Normal,14.32,21.99,18.66,false,405df7c7-0e37-499e-9826-6bf9f5db7a40,137,14.32,21.99,18.66
+2026-12-29,5714358,Transmutation Font,1,pw24,Foil,1.73,2.49,0.1,false,9e0834f7-e7fc-4f47-9d45-d555b50990a0,11,1.73,2.49,0.1
+2026-12-29,17493352,Battlefield Forge,1,c21,Normal,0.35,0.69,0.5,false,24bf3126-d962-40da-a2bb-84faf7cae05a,278,0.24,0.49,0.1
+2026-12-29,17493352,"Delney, Streetwise Lookout",1,mkm,Normal,38.31,54.99,35.44,false,be219928-3d0e-4d00-b124-152ce8a8c13b,12,35.33,54.99,25.0
+2026-12-29,17493352,Path of Ancestry,1,m3c,Normal,0.23,0.35,0.2,false,06869588-eb99-43b4-9521-948ca9f27c3e,363,0.18,0.35,0.03
+2026-12-29,17493352,The Gaffer,1,ltc,Normal,7.22,11.99,8.56,false,863ed552-dc6d-4910-b188-3cefc3ebf0ed,12,7.2,11.99,7.0
+2026-12-29,17493352,Genji Glove,1,fin,Normal,12.68,13.99,7.03,false,f724dde1-84b0-4e3b-a9b8-44cd22bb9f79,258,12.39,13.99,4.9
+2026-12-29,17493352,Ingris Stingerquill,1,fra,Normal,4.22,5.99,4.73,true,164a17bc-789b-437f-9798-1854b5cd3dda,351,3.47,5.49,3.95
+2026-12-29,17493352,Starscape Cleric,1,blb,Normal,0.8,1.99,1.74,false,53a938a7-0154-4350-87cb-00da24ec3824,116,0.8,1.99,1.74
+2026-12-29,17493352,Tymna the Weaver,1,pf26,Foil,40.11,42.99,36.41,false,144f04ea-6a74-4021-848b-f4bc4dc5ee27,16,10.11,14.99,10.81
+2026-12-29,17493352,"Arabella, Abandoned Doll",1,dsk,Normal,0.41,0.79,0.59,false,f683d5a1-b8bf-446f-9fe3-88a4398bf3cf,208,0.41,0.79,0.14
+2026-12-29,17493352,"Vito, Thorn of the Dusk Rose",1,pm21,Foil,13.22,17.99,13.99,false,2415707c-2b0a-4d4c-a9a0-2a6dca69589b,127★,9.86,10.99,6.5
+2026-12-29,17493352,Professional Face-Breaker,1,snc,Normal,6.46,6.99,6.0,false,42acbf52-b137-44f0-a815-2817fe8d2da2,116,3.04,5.49,3.45
+2026-12-29,17493352,Guild Artisan,1,clb,Normal,0.27,0.69,0.23,false,abe5cc84-db39-4f64-b877-599880a8729a,179,0.27,0.69,0.23
+2026-12-29,17493352,"Elas il-Kor, Sadistic Pilgrim",1,dmu,Normal,0.78,1.79,1.36,false,552fbde6-515d-457e-81c9-d67157eaaf37,297,0.78,1.79,0.99
+2026-12-29,17493352,Arbaaz Mir,1,acr,Normal,0.29,0.35,0.24,false,c7187506-4af3-47e9-bad0-4ce8c78ccc10,46,0.23,0.35,0.1
+2026-12-29,17493352,"Prosper, Tome-Bound",1,afc,Foil,7.84,6.99,8.49,false,d743336e-d5c7-4053-a23d-92ec7581f74e,2,1.12,3.99,0.9
+2026-12-29,17493352,Access Tunnel,1,ltc,Normal,1.39,1.29,0.54,false,8101166d-03e1-4bc9-b50a-05743c02d653,294,0.25,0.99,0.35
+2026-12-29,17493352,"Shizo, Death's Storehouse",1,dmc,Normal,24.05,34.99,19.4,false,099352e2-38c8-4fb4-a25f-6d928aa20f9e,233,12.52,19.99,1.0
+2026-12-29,17493352,Arcane Signet,1,nec,Normal,0.89,0.79,0.45,false,7bdf4615-7a08-40fe-9e04-cdbe10a62e06,144,0.39,0.79,0.09
+2026-12-29,17493352,Talisman of Hierarchy,1,pip,Normal,0.77,1.29,0.75,false,9b55b6cb-820c-4782-9f63-e04fe46e02d2,247,0.4,0.79,0.43
+2026-12-29,17493352,Boros Signet,1,c15,Normal,0.61,1.99,0.7,false,1c7eb511-cf4f-4dce-a376-d32a5f3141d2,247,0.6,1.79,0.11
+2026-12-29,17493352,Talisman of Conviction,1,ltc,Normal,0.4,0.79,0.62,false,c542cc26-f61a-416b-866e-8c500ff24783,285,0.34,0.69,0.22
+2026-12-29,17493352,Talisman of Indulgence,1,40k,Normal,2.15,2.79,2.17,false,2844e7be-32d2-41dd-9a03-eab9fd09bf14,257,0.46,1.79,0.59
+2026-12-29,17493352,Silver Shroud Costume,1,sld,Foil,8.11,12.99,6.99,false,49c85e36-de89-4fc0-8058-1eb5bf319c2d,915,5.48,8.99,6.94
+2026-12-29,17493352,Inkshield,1,sld,Foil,9.41,9.99,9.02,false,c442af6a-8f9c-466f-815c-f7890caff0d0,1694,5.57,8.99,4.0
+2026-12-29,17493352,Damn,1,mh2,Normal,2.92,3.49,2.01,false,efeae088-9ac5-4d2f-a15c-d8675a471ac5,80,1.81,3.49,1.9
+2026-12-29,17493352,Sundering Eruption // Volcanic Fissure,1,mh3,Normal,1.23,2.99,1.29,false,50686ac7-346c-43d1-bdaa-28d46a12ad93,248,1.23,2.99,1.29
+2026-12-29,17493352,Steelshaper's Gift,1,sld,Foil,12.77,19.99,10.0,false,81d99e5b-4c2a-47bf-b31b-71c50b944b69,2166,7.29,8.99,1.2
+2026-12-29,17493352,Avatar's Wrath,1,tla,Normal,3.93,5.99,4.21,false,4811072d-fac0-40dd-a5cf-9694d51b12cf,12,3.93,5.99,4.21
+2026-12-29,17493352,Duelist's Heritage,1,tle,Normal,1.21,2.79,4.0,false,45834bc6-be8d-4064-930d-efc73cf3c64d,153,0.64,0.99,0.5
+2026-12-29,17493352,Thieves' Tools,1,clb,Foil,0.37,0.49,0.23,false,c3bf4ee1-b6a8-4a69-adab-6839c1786cc9,152,0.23,0.35,0.03
+2026-12-29,17493352,Lightning Greaves,1,c19,Normal,4.52,5.99,3.0,false,9e01e0e4-7e2b-41b5-86de-8e022170b3fc,217,3.82,5.49,0.15
+2026-12-29,17493352,"Daxos, Blessed by the Sun",1,thb,Normal,0.3,0.39,0.1,false,f5770e8a-045d-42bc-b6aa-17b89488c9d4,258,0.27,0.39,0.09
+2026-12-29,17493352,"Gollum, Obsessed Stalker",1,ltc,Normal,0.42,0.79,0.23,false,e5a43cf0-60b3-4770-945c-41ee3ec54d5a,26,0.42,0.79,0.23
+2026-12-29,17493352,"Anim Pakal, Thousandth Moon",1,lci,Normal,4.36,6.49,4.5,false,7fc97d16-c54c-4a2b-9691-39e8a41c7777,300,3.52,6.49,4.22
+2026-12-29,17493352,"Elena, Turk Recruit",1,fic,Normal,0.21,0.59,0.24,false,d16553a3-65c3-4dec-af92-123d1e5dce10,18,0.21,0.59,0.24
+2026-12-29,17493352,"Subira, Tulzidi Caravanner",1,m21,Normal,0.27,0.49,0.05,false,034b8d6d-95ea-434a-967a-e6675a7ce88a,162,0.15,0.49,0.05
+2026-12-29,17493352,Brash Taunter,1,m21,Normal,2.28,3.99,1.38,false,ebb5e613-a803-42f3-840a-7089ac6b7e3d,133,2.28,3.99,1.0
+2026-12-29,17493352,Exotic Orchard,1,c19,Normal,0.29,0.69,0.13,false,23de2dc2-348f-4eeb-ae0c-dda422d654b0,242,0.22,0.59,0.05
+2026-12-29,17493352,Great Hall of the Citadel,1,ltr,Foil,0.41,0.79,0.4,false,219c7b57-b62b-42d1-85d9-4b57624a3f54,254,0.34,0.59,0.18
+2026-12-29,17493352,Rogue's Passage,1,ltc,Normal,1.02,1.29,0.73,false,86438671-fdb8-4a82-b1e8-ef51fa4078df,326,0.39,0.79,0.1
+2026-12-29,17493352,"Saradoc, Master of Buckland",1,ltr,Normal,0.34,0.59,0.5,false,a65a1fb5-cc2c-4556-b109-05c3d966ded9,282,0.34,0.59,0.5
+2026-12-29,17493352,"Mangara, the Diplomat",1,blc,Normal,0.65,1.29,1.75,false,26f0d639-9d7f-4a90-bbfd-f942bd59a89b,145,0.39,0.99,0.24
+2026-12-29,17493352,Fellwar Stone,1,ncc,Normal,2.66,1.99,1.21,false,68c3d065-0519-4472-ae6e-23f58af5e859,367,0.94,1.79,0.09
+2026-12-29,17493352,Orzhov Signet,1,brc,Normal,0.57,1.29,0.49,false,b99cac18-281d-437f-ae34-87a10b92c6e9,154,0.33,0.79,0.15
+2026-12-29,17493352,Deadly Rollick,1,sld,Foil,27.71,34.99,26.24,false,701335fe-657c-408e-9030-85c9d6f4a666,1754,27.71,34.99,25.0
+2026-12-29,17493352,Falcon and Redwing,1,msc,Normal,0.76,1.29,0.74,true,e565fb47-acca-4348-87bb-afdadbf55e8a,14,0.76,1.29,0.74
+2026-12-29,17493352,"Black Widow, Agile Avenger",1,msc,Normal,4.27,6.49,4.23,true,8c2bf77c-9acf-4e2c-9cad-e74546f26070,77,4.27,6.49,4.23
+2026-12-29,17493352,"General Kreat, the Boltbringer",1,j25,Normal,9.09,11.99,8.77,false,226fc101-abcc-4ed4-8c0b-3677dc8d8f0a,48,8.01,11.99,8.77
+2026-12-29,17493352,Savai Triome,1,iko,Normal,19.18,27.99,14.93,false,d21ef9e6-e2dd-4e0a-a36c-e07034ac4ba3,312,17.65,24.99,13.5
+2026-12-29,17493352,Darkstar Augur,1,blb,Normal,1.65,2.79,3.05,false,8e9abfd1-59ba-46f4-ad1d-cf0e125dd4b9,311,0.43,1.79,0.98
+2026-12-29,17493352,Brotherhood Regalia,1,acr,Foil,11.79,17.99,9.59,false,8a6439a6-288d-427e-b14b-a99e8ef8c5cd,71,11.64,17.99,9.59
+2026-12-29,17493352,"Lotho, Corrupt Shirriff",1,ltr,Normal,8.97,12.99,9.5,false,69d97af0-8af0-4124-b56f-2633d34e5574,370,8.66,11.99,9.0
+2026-12-29,17493352,Loran of the Third Path,1,bro,Normal,8.75,9.49,5.5,false,f35a0fc1-790e-4f47-b756-a6b4b298e299,304,2.34,3.49,0.66
+2026-12-29,17493352,"Moseo, Vein's New Dean",1,sos,Foil,1.35,1.49,0.9,false,6877180c-22a1-4c4d-9178-316f4c34661b,91,0.98,1.49,0.69
+2026-12-29,17493352,Plaza of Heroes,1,dmu,Foil,9.67,11.99,10.85,false,ea9fc6ee-2205-4f77-8e14-313bfbe68c1e,421,5.07,5.99,3.86
+2026-12-29,17493352,"Minas Morgul, Dark Fortress",1,ltc,Foil,11.66,15.99,12.86,false,50f76652-15e7-4190-842e-db6db6d66e91,514,11.66,15.99,12.86
+2026-12-29,17493352,Eiganjo Castle,1,chk,Normal,13.71,17.99,13.47,false,219c1d76-40cf-4edf-8145-e6cec8ca39ad,275,9.93,13.99,9.99
+2026-12-29,17493352,Fabled Passage,1,tmc,Normal,1.3,1.49,0.98,false,7c787c6b-b6c7-47a0-8f8d-761629f5568e,67,0.67,1.49,0.6
+2026-12-29,17493352,Clifftop Retreat,1,pip,Normal,0.29,0.59,0.46,false,e6454d4c-5820-4cb8-b625-3d9a09778513,258,0.25,0.49,0.19
+2026-12-29,17493352,Caves of Koilos,1,dmu,Normal,3.01,4.49,2.61,false,7328a565-966d-4053-b32b-25bdce031d9f,378,0.42,0.79,0.18
+2026-12-29,17493352,Isolated Chapel,1,ltc,Normal,0.4,0.99,0.98,false,62a7fc91-43c0-49be-ae14-d0a8efb3a185,318,0.25,0.59,0.24
+2026-12-29,17493352,Fetid Heath,1,tdc,Normal,0.41,0.69,0.67,false,16af23b7-db97-4dd0-84c2-c0095f6dbe96,362,0.24,0.59,0.32
+2026-12-29,17493352,Knuckles the Echidna,1,sld,Foil,23.28,32.99,20.87,false,54b65cca-7844-4d3e-9d7f-ed1f49f94425,2082,23.28,29.99,18.86
+2026-12-29,17493352,Scheming Silvertongue // Sign in Blood,1,sos,Foil,1.6,2.49,3.0,false,fe85a124-0d8b-4a29-8df1-65888a39147f,99,1.2,2.29,0.5
+2026-12-29,17493352,Villainous Wrath,1,spm,Foil,0.79,1.99,0.8,false,6f7d7311-2248-4841-960a-8c93497e3de1,259,0.74,0.99,0.39
+2026-12-29,17493352,Swamp,2,mkm,Foil,0.47,0.99,0.3,false,53d0a415-26b8-4ba2-9503-b4ee2b93617c,274,0.08,0.35,0.02
+2026-12-29,17493352,Mountain,2,mkm,Normal,0.34,0.69,0.21,false,5383b66e-e559-47d2-9967-9c2d5f898653,275,0.09,0.35,0.01
+2026-12-29,17493352,Plains,6,mkm,Foil,0.39,1.49,0.48,false,598f857d-ee17-4478-bb39-cc3ab77ab8d8,272,0.07,0.35,0.02
+2026-12-29,17493352,Plateau,1,3ed,Normal,426.42,599.99,180.0,true,c6ae9cff-8646-4069-8761-df734e067beb,284,248.74,299.99,140.0
+2026-12-29,17493352,Blood Crypt,1,rvr,Normal,10.23,13.99,9.99,true,0994aef4-b341-45f4-8881-523565a5956e,273,6.46,11.99,0.09
+2026-12-29,17493352,Sacred Foundry,1,rvr,Normal,11.93,14.99,9.99,true,8076a8c3-7c6c-4636-b5d8-9b09ee95f92c,285,6.9,10.99,0.06
+2026-12-29,17493352,Scrubland,1,3ed,Normal,467.66,599.99,300.0,true,472034a2-0ba9-4876-ab7a-aa7013d603bb,286,249.99,279.99,0.45
+2026-12-29,17493352,Arid Mesa,1,zne,Normal,42.26,57.99,28.49,true,245e16ae-4514-42fa-b409-2c3ae084436c,9,32.95,39.99,27.26
+2026-12-29,17493352,Marsh Flats,1,zne,Normal,48.22,54.99,35.2,true,9e1e76a2-ec37-4fd8-8185-f98f675ff0cb,6,33.23,39.99,24.99
+2026-12-29,17493352,Badlands,1,3ed,Normal,600.76,599.99,345.0,true,56058359-3c0b-49db-a0ce-9ded4c3f4372,282,243.39,279.99,4.86
+2026-12-29,17493352,Bloodstained Mire,1,zne,Normal,39.72,54.99,36.22,true,ed7bcbf1-9045-4810-93fa-9918c45856ca,3,20.6,29.99,17.64
+2026-12-29,17493352,Godless Shrine,1,rvr,Normal,10.17,10.99,10.49,true,9e26f6ad-c1b8-4ec6-a179-e86ce09824c1,277,6.91,9.99,0.07
+2026-12-29,17493352,Witch Enchanter // Witch-Blessed Meadow,1,mh3,Foil,9.94,8.99,6.24,false,62061e7c-cf19-4f03-b8fa-2bdba62d6b0b,239,3.94,6.49,4.36
+2026-12-29,17493352,Chaos Warp,1,sld,Foil,10.55,12.99,12.0,false,4f694292-3a9d-4d65-8917-d70a9efd3a88,2692,0.36,0.79,0.28
+2026-12-29,17493352,Wayfarer's Bauble,1,sld,Foil,4.93,5.49,9.49,false,8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a,2656,0.26,0.79,0.02
+2026-12-29,17493352,"Kellan, the Fae-Blooded // Birthright Boon",1,woe,Normal,5.55,6.49,7.99,false,ec5e2680-8b42-4571-ab45-4936aec51901,230,5.55,5.99,5.24
+2026-12-29,17493352,Stoneforge Mystic,1,spg,Normal,43.88,49.99,26.38,true,11130547-391b-4fe7-8821-ef9514f6073f,29,25.47,29.99,1.7
+2026-12-29,17493352,"Kediss, Emberclaw Familiar",1,sld,Foil,11.57,17.99,10.95,false,aa1c4ada-a218-4701-a293-ae6cbbe5c4d8,2364,4.37,5.99,2.9
+2026-12-29,17493352,Command Tower,1,sld,Foil,19.74,,,false,c83d68e4-0437-4708-af34-cac961e8266d,2610,0.18,0.69,0.02
+2026-12-29,17493352,Welcoming Vampire,1,lcc,Normal,4.47,5.99,3.2,false,2ea7710e-2eae-47e7-bcb1-3465f8b62728,140,2.25,5.49,2.4
+2026-12-29,17493352,Lifecreed Duo,1,blb,Normal,0.21,0.49,0.09,false,ca543405-5e12-48a0-9a77-082ac9bcb2f2,20,0.21,0.49,0.09
+2026-12-29,17493352,"Kurn, Son of Mogh",1,trc,Normal,0.97,1.49,2.15,false,78144bfd-21ed-40cf-bad0-1f7619773f51,273,0.32,0.49,0.39
+2026-12-29,17493352,Break Through the Line,1,frf,Normal,0.17,0.39,0.5,true,81c1cdbe-5ddb-4cc6-975b-42f3f1ee4749,94,0.17,0.39,0.5
+2026-12-29,17493352,The Queen of Dale,1,hob,Normal,21.43,29.99,22.52,true,7d635dfb-0a48-4965-82d1-d98f943bb28d,217,19.36,27.99,22.25
+2026-12-29,17493352,"Mjölnir, Hammer of Thor",1,msh,Normal,17.85,21.99,15.25,false,e0c7f566-5351-44e3-a346-b84b0eb10209,146,17.85,21.99,15.25
+2026-12-29,17493352,Infernal Grasp,1,sld,Foil,18.56,,19.95,false,7fd28504-916f-4b9e-8f44-124e3579ee68,2608,0.25,0.79,0.19
+2026-12-29,17493352,"Grenzo, Havoc Raiser",1,cmm,Normal,0.38,0.69,0.3,true,c84e4a51-e7ab-4107-b458-771e6d31d110,228,0.31,0.59,0.2
+2026-12-29,17493352,Slaughter the Strong,1,tdc,Normal,0.32,0.49,0.23,true,9b4a42d9-4568-414d-8caf-9a7c33073059,131,0.23,0.39,0.09
 2026-12-29,25536840,"Delney, Streetwise Lookout",1,mkm,Normal,36.55,54.99,34.75,false,b6297104-b73c-439c-ac0c-b7fac01d49dc,337,35.33,54.99,25.0
 2026-12-29,25536840,The Echoverse Fulcrum,1,fra,Normal,2.21,2.99,3.37,true,1b54a4c5-511f-439f-86d0-e84a30275462,378,1.34,2.29,1.5
 2026-12-29,25536840,Castle Ardenvale,1,peld,Normal,2.58,2.49,0.2,false,14255ada-7b64-497a-b9c4-5e25060ba6f8,238p,0.3,0.69,0.2
@@ -81,99 +366,6 @@ date,deck_id,card_name,quantity,set_code,finish,price_tcgplayer,price_cardkingdo
 2026-12-29,25536840,Caretaker's Talent,1,blb,Normal,12.75,19.99,9.99,false,ad5ea98a-e36e-4ab9-b4da-cc572f3777db,6,12.44,19.99,8.95
 2026-12-29,25536840,The Queen of Dale,1,hob,Foil,98.52,119.99,107.5,false,4cff1878-3f23-4a0a-ad79-28a44921cca8,253,19.36,27.99,22.25
 2026-12-29,25536840,Monument to Endurance,1,dft,Foil,16.97,22.99,19.85,false,d21433ba-0a14-42bc-ad0b-a4ef823a3295,237,13.69,20.99,15.94
-2026-12-29,17493352,Battlefield Forge,1,c21,Normal,0.35,0.69,0.5,false,24bf3126-d962-40da-a2bb-84faf7cae05a,278,0.24,0.49,0.1
-2026-12-29,17493352,"Delney, Streetwise Lookout",1,mkm,Normal,38.31,54.99,35.44,false,be219928-3d0e-4d00-b124-152ce8a8c13b,12,35.33,54.99,25.0
-2026-12-29,17493352,Path of Ancestry,1,m3c,Normal,0.23,0.35,0.2,false,06869588-eb99-43b4-9521-948ca9f27c3e,363,0.18,0.35,0.03
-2026-12-29,17493352,The Gaffer,1,ltc,Normal,7.22,11.99,8.56,false,863ed552-dc6d-4910-b188-3cefc3ebf0ed,12,7.2,11.99,7.0
-2026-12-29,17493352,Genji Glove,1,fin,Normal,12.68,13.99,7.03,false,f724dde1-84b0-4e3b-a9b8-44cd22bb9f79,258,12.39,13.99,4.9
-2026-12-29,17493352,Ingris Stingerquill,1,fra,Normal,4.22,5.99,4.73,true,164a17bc-789b-437f-9798-1854b5cd3dda,351,3.47,5.49,3.95
-2026-12-29,17493352,Starscape Cleric,1,blb,Normal,0.8,1.99,1.74,false,53a938a7-0154-4350-87cb-00da24ec3824,116,0.8,1.99,1.74
-2026-12-29,17493352,Tymna the Weaver,1,pf26,Foil,40.11,42.99,36.41,false,144f04ea-6a74-4021-848b-f4bc4dc5ee27,16,10.11,14.99,10.81
-2026-12-29,17493352,"Arabella, Abandoned Doll",1,dsk,Normal,0.41,0.79,0.59,false,f683d5a1-b8bf-446f-9fe3-88a4398bf3cf,208,0.41,0.79,0.14
-2026-12-29,17493352,"Vito, Thorn of the Dusk Rose",1,pm21,Foil,13.22,17.99,13.99,false,2415707c-2b0a-4d4c-a9a0-2a6dca69589b,127★,9.86,10.99,6.5
-2026-12-29,17493352,Professional Face-Breaker,1,snc,Normal,6.46,6.99,6.0,false,42acbf52-b137-44f0-a815-2817fe8d2da2,116,3.04,5.49,3.45
-2026-12-29,17493352,Guild Artisan,1,clb,Normal,0.27,0.69,0.23,false,abe5cc84-db39-4f64-b877-599880a8729a,179,0.27,0.69,0.23
-2026-12-29,17493352,"Elas il-Kor, Sadistic Pilgrim",1,dmu,Normal,0.78,1.79,1.36,false,552fbde6-515d-457e-81c9-d67157eaaf37,297,0.78,1.79,0.99
-2026-12-29,17493352,Arbaaz Mir,1,acr,Normal,0.29,0.35,0.24,false,c7187506-4af3-47e9-bad0-4ce8c78ccc10,46,0.23,0.35,0.1
-2026-12-29,17493352,"Prosper, Tome-Bound",1,afc,Foil,7.84,6.99,8.49,false,d743336e-d5c7-4053-a23d-92ec7581f74e,2,1.12,3.99,0.9
-2026-12-29,17493352,Access Tunnel,1,ltc,Normal,1.39,1.29,0.54,false,8101166d-03e1-4bc9-b50a-05743c02d653,294,0.25,0.99,0.35
-2026-12-29,17493352,"Shizo, Death's Storehouse",1,dmc,Normal,24.05,34.99,19.4,false,099352e2-38c8-4fb4-a25f-6d928aa20f9e,233,12.52,19.99,1.0
-2026-12-29,17493352,Arcane Signet,1,nec,Normal,0.89,0.79,0.45,false,7bdf4615-7a08-40fe-9e04-cdbe10a62e06,144,0.39,0.79,0.09
-2026-12-29,17493352,Talisman of Hierarchy,1,pip,Normal,0.77,1.29,0.75,false,9b55b6cb-820c-4782-9f63-e04fe46e02d2,247,0.4,0.79,0.43
-2026-12-29,17493352,Boros Signet,1,c15,Normal,0.61,1.99,0.7,false,1c7eb511-cf4f-4dce-a376-d32a5f3141d2,247,0.6,1.79,0.11
-2026-12-29,17493352,Talisman of Conviction,1,ltc,Normal,0.4,0.79,0.62,false,c542cc26-f61a-416b-866e-8c500ff24783,285,0.34,0.69,0.22
-2026-12-29,17493352,Talisman of Indulgence,1,40k,Normal,2.15,2.79,2.17,false,2844e7be-32d2-41dd-9a03-eab9fd09bf14,257,0.46,1.79,0.59
-2026-12-29,17493352,Silver Shroud Costume,1,sld,Foil,8.11,12.99,6.99,false,49c85e36-de89-4fc0-8058-1eb5bf319c2d,915,5.48,8.99,6.94
-2026-12-29,17493352,Inkshield,1,sld,Foil,9.41,9.99,9.02,false,c442af6a-8f9c-466f-815c-f7890caff0d0,1694,5.57,8.99,4.0
-2026-12-29,17493352,Damn,1,mh2,Normal,2.92,3.49,2.01,false,efeae088-9ac5-4d2f-a15c-d8675a471ac5,80,1.81,3.49,1.9
-2026-12-29,17493352,Sundering Eruption // Volcanic Fissure,1,mh3,Normal,1.23,2.99,1.29,false,50686ac7-346c-43d1-bdaa-28d46a12ad93,248,1.23,2.99,1.29
-2026-12-29,17493352,Steelshaper's Gift,1,sld,Foil,12.77,19.99,10.0,false,81d99e5b-4c2a-47bf-b31b-71c50b944b69,2166,7.29,8.99,1.2
-2026-12-29,17493352,Avatar's Wrath,1,tla,Normal,3.93,5.99,4.21,false,4811072d-fac0-40dd-a5cf-9694d51b12cf,12,3.93,5.99,4.21
-2026-12-29,17493352,Dusk // Dawn,1,blc,Normal,0.32,0.79,0.24,false,00bbcc83-7307-46cc-b164-e1ff502d18a3,138,0.27,0.69,0.03
-2026-12-29,17493352,Duelist's Heritage,1,tle,Normal,1.21,2.79,4.0,false,45834bc6-be8d-4064-930d-efc73cf3c64d,153,0.64,0.99,0.5
-2026-12-29,17493352,Thieves' Tools,1,clb,Foil,0.37,0.49,0.23,false,c3bf4ee1-b6a8-4a69-adab-6839c1786cc9,152,0.23,0.35,0.03
-2026-12-29,17493352,Lightning Greaves,1,c19,Normal,4.52,5.99,3.0,false,9e01e0e4-7e2b-41b5-86de-8e022170b3fc,217,3.82,5.49,0.15
-2026-12-29,17493352,"Daxos, Blessed by the Sun",1,thb,Normal,0.3,0.39,0.1,false,f5770e8a-045d-42bc-b6aa-17b89488c9d4,258,0.27,0.39,0.09
-2026-12-29,17493352,"Gollum, Obsessed Stalker",1,ltc,Normal,0.42,0.79,0.23,false,e5a43cf0-60b3-4770-945c-41ee3ec54d5a,26,0.42,0.79,0.23
-2026-12-29,17493352,"Anim Pakal, Thousandth Moon",1,lci,Normal,4.36,6.49,4.5,false,7fc97d16-c54c-4a2b-9691-39e8a41c7777,300,3.52,6.49,4.22
-2026-12-29,17493352,"Elena, Turk Recruit",1,fic,Normal,0.21,0.59,0.24,false,d16553a3-65c3-4dec-af92-123d1e5dce10,18,0.21,0.59,0.24
-2026-12-29,17493352,"Subira, Tulzidi Caravanner",1,m21,Normal,0.27,0.49,0.05,false,034b8d6d-95ea-434a-967a-e6675a7ce88a,162,0.15,0.49,0.05
-2026-12-29,17493352,Brash Taunter,1,m21,Normal,2.28,3.99,1.38,false,ebb5e613-a803-42f3-840a-7089ac6b7e3d,133,2.28,3.99,1.0
-2026-12-29,17493352,Exotic Orchard,1,c19,Normal,0.29,0.69,0.13,false,23de2dc2-348f-4eeb-ae0c-dda422d654b0,242,0.22,0.59,0.05
-2026-12-29,17493352,Great Hall of the Citadel,1,ltr,Foil,0.41,0.79,0.4,false,219c7b57-b62b-42d1-85d9-4b57624a3f54,254,0.34,0.59,0.18
-2026-12-29,17493352,Rogue's Passage,1,ltc,Normal,1.02,1.29,0.73,false,86438671-fdb8-4a82-b1e8-ef51fa4078df,326,0.39,0.79,0.1
-2026-12-29,17493352,"Saradoc, Master of Buckland",1,ltr,Normal,0.34,0.59,0.5,false,a65a1fb5-cc2c-4556-b109-05c3d966ded9,282,0.34,0.59,0.5
-2026-12-29,17493352,"Mangara, the Diplomat",1,blc,Normal,0.65,1.29,1.75,false,26f0d639-9d7f-4a90-bbfd-f942bd59a89b,145,0.39,0.99,0.24
-2026-12-29,17493352,Fellwar Stone,1,ncc,Normal,2.66,1.99,1.21,false,68c3d065-0519-4472-ae6e-23f58af5e859,367,0.94,1.79,0.09
-2026-12-29,17493352,Orzhov Signet,1,brc,Normal,0.57,1.29,0.49,false,b99cac18-281d-437f-ae34-87a10b92c6e9,154,0.33,0.79,0.15
-2026-12-29,17493352,Deadly Rollick,1,sld,Foil,27.71,34.99,26.24,false,701335fe-657c-408e-9030-85c9d6f4a666,1754,27.71,34.99,25.0
-2026-12-29,17493352,"Shanid, Sleepers' Scourge",1,dmc,Foil,1.84,3.99,2.99,false,1b0fb859-055d-4aa1-814c-0894cd2ccd4a,4,0.73,3.99,0.59
-2026-12-29,17493352,Falcon and Redwing,1,msc,Normal,0.76,1.29,0.74,true,e565fb47-acca-4348-87bb-afdadbf55e8a,14,0.76,1.29,0.74
-2026-12-29,17493352,"Black Widow, Agile Avenger",1,msc,Normal,4.27,6.49,4.23,true,8c2bf77c-9acf-4e2c-9cad-e74546f26070,77,4.27,6.49,4.23
-2026-12-29,17493352,"General Kreat, the Boltbringer",1,j25,Normal,9.09,11.99,8.77,false,226fc101-abcc-4ed4-8c0b-3677dc8d8f0a,48,8.01,11.99,8.77
-2026-12-29,17493352,Savai Triome,1,iko,Normal,19.18,27.99,14.93,false,d21ef9e6-e2dd-4e0a-a36c-e07034ac4ba3,312,17.65,24.99,13.5
-2026-12-29,17493352,Darkstar Augur,1,blb,Normal,1.65,2.79,3.05,false,8e9abfd1-59ba-46f4-ad1d-cf0e125dd4b9,311,0.43,1.79,0.98
-2026-12-29,17493352,Brotherhood Regalia,1,acr,Foil,11.79,17.99,9.59,false,8a6439a6-288d-427e-b14b-a99e8ef8c5cd,71,11.64,17.99,9.59
-2026-12-29,17493352,"Lotho, Corrupt Shirriff",1,ltr,Normal,8.97,12.99,9.5,false,69d97af0-8af0-4124-b56f-2633d34e5574,370,8.66,11.99,9.0
-2026-12-29,17493352,Loran of the Third Path,1,bro,Normal,8.75,9.49,5.5,false,f35a0fc1-790e-4f47-b756-a6b4b298e299,304,2.34,3.49,0.66
-2026-12-29,17493352,"Moseo, Vein's New Dean",1,sos,Foil,1.35,1.49,0.9,false,6877180c-22a1-4c4d-9178-316f4c34661b,91,0.98,1.49,0.69
-2026-12-29,17493352,Plaza of Heroes,1,dmu,Foil,9.67,11.99,10.85,false,ea9fc6ee-2205-4f77-8e14-313bfbe68c1e,421,5.07,5.99,3.86
-2026-12-29,17493352,"Minas Morgul, Dark Fortress",1,ltc,Foil,11.66,15.99,12.86,false,50f76652-15e7-4190-842e-db6db6d66e91,514,11.66,15.99,12.86
-2026-12-29,17493352,Eiganjo Castle,1,chk,Normal,13.71,17.99,13.47,false,219c1d76-40cf-4edf-8145-e6cec8ca39ad,275,9.93,13.99,9.99
-2026-12-29,17493352,Fabled Passage,1,tmc,Normal,1.3,1.49,0.98,false,7c787c6b-b6c7-47a0-8f8d-761629f5568e,67,0.67,1.49,0.6
-2026-12-29,17493352,Clifftop Retreat,1,pip,Normal,0.29,0.59,0.46,false,e6454d4c-5820-4cb8-b625-3d9a09778513,258,0.25,0.49,0.19
-2026-12-29,17493352,Caves of Koilos,1,dmu,Normal,3.01,4.49,2.61,false,7328a565-966d-4053-b32b-25bdce031d9f,378,0.42,0.79,0.18
-2026-12-29,17493352,Isolated Chapel,1,ltc,Normal,0.4,0.99,0.98,false,62a7fc91-43c0-49be-ae14-d0a8efb3a185,318,0.25,0.59,0.24
-2026-12-29,17493352,Fetid Heath,1,tdc,Normal,0.41,0.69,0.67,false,16af23b7-db97-4dd0-84c2-c0095f6dbe96,362,0.24,0.59,0.32
-2026-12-29,17493352,Knuckles the Echidna,1,sld,Foil,23.28,32.99,20.87,false,54b65cca-7844-4d3e-9d7f-ed1f49f94425,2082,23.28,29.99,18.86
-2026-12-29,17493352,Scheming Silvertongue // Sign in Blood,1,sos,Foil,1.6,2.49,3.0,false,fe85a124-0d8b-4a29-8df1-65888a39147f,99,1.2,2.29,0.5
-2026-12-29,17493352,Villainous Wrath,1,spm,Foil,0.79,1.99,0.8,false,6f7d7311-2248-4841-960a-8c93497e3de1,259,0.74,0.99,0.39
-2026-12-29,17493352,Swamp,2,mkm,Foil,0.47,0.99,0.3,false,53d0a415-26b8-4ba2-9503-b4ee2b93617c,274,0.08,0.35,0.02
-2026-12-29,17493352,Mountain,2,mkm,Normal,0.34,0.69,0.21,false,5383b66e-e559-47d2-9967-9c2d5f898653,275,0.09,0.35,0.01
-2026-12-29,17493352,Plains,6,mkm,Foil,0.39,1.49,0.48,false,598f857d-ee17-4478-bb39-cc3ab77ab8d8,272,0.07,0.35,0.02
-2026-12-29,17493352,Plateau,1,3ed,Normal,426.42,599.99,180.0,true,c6ae9cff-8646-4069-8761-df734e067beb,284,248.74,299.99,140.0
-2026-12-29,17493352,Blood Crypt,1,rvr,Normal,10.23,13.99,9.99,true,0994aef4-b341-45f4-8881-523565a5956e,273,6.46,11.99,0.09
-2026-12-29,17493352,Sacred Foundry,1,rvr,Normal,11.93,14.99,9.99,true,8076a8c3-7c6c-4636-b5d8-9b09ee95f92c,285,6.9,10.99,0.06
-2026-12-29,17493352,Scrubland,1,3ed,Normal,467.66,599.99,300.0,true,472034a2-0ba9-4876-ab7a-aa7013d603bb,286,249.99,279.99,0.45
-2026-12-29,17493352,Arid Mesa,1,zne,Normal,42.26,57.99,28.49,true,245e16ae-4514-42fa-b409-2c3ae084436c,9,32.95,39.99,27.26
-2026-12-29,17493352,Marsh Flats,1,zne,Normal,48.22,54.99,35.2,true,9e1e76a2-ec37-4fd8-8185-f98f675ff0cb,6,33.23,39.99,24.99
-2026-12-29,17493352,Badlands,1,3ed,Normal,600.76,599.99,345.0,true,56058359-3c0b-49db-a0ce-9ded4c3f4372,282,243.39,279.99,4.86
-2026-12-29,17493352,Bloodstained Mire,1,zne,Normal,39.72,54.99,36.22,true,ed7bcbf1-9045-4810-93fa-9918c45856ca,3,20.6,29.99,17.64
-2026-12-29,17493352,Godless Shrine,1,rvr,Normal,10.17,10.99,10.49,true,9e26f6ad-c1b8-4ec6-a179-e86ce09824c1,277,6.91,9.99,0.07
-2026-12-29,17493352,Witch Enchanter // Witch-Blessed Meadow,1,mh3,Foil,9.94,8.99,6.24,false,62061e7c-cf19-4f03-b8fa-2bdba62d6b0b,239,3.94,6.49,4.36
-2026-12-29,17493352,Chaos Warp,1,sld,Foil,10.55,12.99,12.0,false,4f694292-3a9d-4d65-8917-d70a9efd3a88,2692,0.36,0.79,0.28
-2026-12-29,17493352,Wayfarer's Bauble,1,sld,Foil,4.93,5.49,9.49,false,8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a,2656,0.26,0.79,0.02
-2026-12-29,17493352,"Kellan, the Fae-Blooded // Birthright Boon",1,woe,Normal,5.55,6.49,7.99,false,ec5e2680-8b42-4571-ab45-4936aec51901,230,5.55,5.99,5.24
-2026-12-29,17493352,Stoneforge Mystic,1,spg,Normal,43.88,49.99,26.38,true,11130547-391b-4fe7-8821-ef9514f6073f,29,25.47,29.99,1.7
-2026-12-29,17493352,"Kediss, Emberclaw Familiar",1,sld,Foil,11.57,17.99,10.95,false,aa1c4ada-a218-4701-a293-ae6cbbe5c4d8,2364,4.37,5.99,2.9
-2026-12-29,17493352,Command Tower,1,sld,Foil,19.74,,,false,c83d68e4-0437-4708-af34-cac961e8266d,2610,0.18,0.69,0.02
-2026-12-29,17493352,Welcoming Vampire,1,lcc,Normal,4.47,5.99,3.2,false,2ea7710e-2eae-47e7-bcb1-3465f8b62728,140,2.25,5.49,2.4
-2026-12-29,17493352,Lifecreed Duo,1,blb,Normal,0.21,0.49,0.09,false,ca543405-5e12-48a0-9a77-082ac9bcb2f2,20,0.21,0.49,0.09
-2026-12-29,17493352,"Kurn, Son of Mogh",1,trc,Normal,0.97,1.49,2.15,false,78144bfd-21ed-40cf-bad0-1f7619773f51,273,0.32,0.49,0.39
-2026-12-29,17493352,Break Through the Line,1,frf,Normal,0.17,0.39,0.5,true,81c1cdbe-5ddb-4cc6-975b-42f3f1ee4749,94,0.17,0.39,0.5
-2026-12-29,17493352,The Queen of Dale,1,hob,Normal,21.43,29.99,22.52,true,7d635dfb-0a48-4965-82d1-d98f943bb28d,217,19.36,27.99,22.25
-2026-12-29,17493352,"Mjölnir, Hammer of Thor",1,msh,Normal,17.85,21.99,15.25,false,e0c7f566-5351-44e3-a346-b84b0eb10209,146,17.85,21.99,15.25
-2026-12-29,17493352,Infernal Grasp,1,sld,Foil,18.56,,19.95,false,7fd28504-916f-4b9e-8f44-124e3579ee68,2608,0.25,0.79,0.19
 2026-12-29,26722467,Abandoned Air Temple,1,tla,Normal,7.47,12.99,8.03,false,9c0433f9-8f1e-4a19-a83f-a41925f1b1a9,263,7.23,12.99,8.03
 2026-12-29,26722467,Sakura-Tribe Elder,1,plg24,Foil,3.46,3.99,2.5,false,bf0b01ab-c846-459b-8d6f-7e5cb75a5d26,1,0.36,0.79,0.2
 2026-12-29,26722467,Birds of Paradise,1,sld,Foil,54.16,74.99,63.0,false,dae8751c-4c72-4034-a192-a1e166f20246,1675,9.21,12.99,3.0
@@ -553,198 +745,6 @@ date,deck_id,card_name,quantity,set_code,finish,price_tcgplayer,price_cardkingdo
 2026-12-29,4279849,Nomad Stadium,1,ody,Normal,0.41,1.29,0.35,false,64300b71-050f-47a3-83be-f24480bdc01d,322,0.41,1.29,0.35
 2026-12-29,4279849,Tarnished Citadel,1,ody,Normal,20.0,18.99,10.9,false,30375d24-ccfe-47a2-babd-1bda0a6298fe,329,4.89,6.99,3.8
 2026-12-29,4279849,Liliana the Faultless,1,fra,Foil,10.63,15.99,10.27,false,9a8ee54c-7b03-42d5-9143-f40c1016a67a,293,3.09,3.99,3.03
-2026-12-29,6482039,Bojuka Bog,1,brc,Normal,3.68,5.99,4.5,false,ac21a3cc-f3d7-4ac8-9df0-a126738ab54c,176,1.56,3.99,0.25
-2026-12-29,6482039,Blood Artist,1,plst,Normal,3.47,5.99,2.0,false,877558c4-f633-4510-97db-f1205a080ecb,C17-99,2.86,4.99,1.0
-2026-12-29,6482039,"Journey to Eternity // Atzal, Cave of Eternity",1,rix,Normal,4.35,6.49,5.0,false,d81c4b3f-81c2-403b-8a5d-c9415f73a1f9,160,4.35,5.99,5.0
-2026-12-29,6482039,Dread Return,1,cmm,Normal,0.53,1.49,0.8,false,721aff76-9f80-4ec2-ae29-2dc8494a1a06,637,0.41,1.29,0.15
-2026-12-29,6482039,Viridian Emissary,1,mbs,Normal,0.24,0.35,0.21,false,129fa334-f561-4fbd-9f51-2fa044b674e1,95,0.21,0.35,0.05
-2026-12-29,6482039,Woodland Cemetery,1,sld,Foil,18.08,18.99,16.99,false,a5b62c98-8ca3-4768-addf-e255ca98c63c,738,0.93,2.29,0.8
-2026-12-29,6482039,Thespian's Stage,1,who,Normal,0.69,0.99,0.64,false,50ae3d9d-e269-4a83-9b2d-cfe34f5f0f78,323,0.45,0.79,0.25
-2026-12-29,6482039,Stitcher's Supplier,1,m19,Normal,0.69,1.79,1.1,false,2b737126-50b5-4678-91bf-197b64086fe4,121,0.34,0.49,0.44
-2026-12-29,6482039,Noxious Gearhulk,1,moc,Normal,0.7,1.49,0.53,false,36b1e963-9b8c-4103-abbc-580866f144e7,260,0.43,0.99,0.04
-2026-12-29,6482039,Urza's Cave,1,mh3,Normal,2.19,3.49,1.52,false,926916ed-2f22-4ba9-9427-194886ad6c1e,234,2.19,3.49,1.52
-2026-12-29,6482039,Command Tower,1,cc1,Normal,3.85,3.99,3.1,false,3beb6fa5-44db-4056-b8ec-42547aa5581f,8,0.18,0.69,0.02
-2026-12-29,6482039,Necron Deathmark,1,40k,Normal,3.84,6.99,5.32,false,4129cb0d-eefe-4971-9db8-1196201ef353,42,3.84,6.99,5.32
-2026-12-29,6482039,Satyr Wayfinder,1,znc,Normal,0.19,0.35,0.18,false,84cb8203-88e4-4a3b-9334-91b70c747091,81,0.09,0.35,0.04
-2026-12-29,6482039,Skullwinder,1,m3c,Normal,0.35,0.39,0.13,false,0d53c93a-3d02-4a89-bf3a-58c19d861f9b,247,0.13,0.35,0.08
-2026-12-29,6482039,Chthonian Nightmare,1,mh3,Foil,5.79,10.99,5.0,false,59cbd637-30d1-4c3c-95ce-b6c6f9248d15,406,0.82,1.99,1.2
-2026-12-29,6482039,Rise of the Witch-king,1,ltr,Normal,0.4,1.29,0.31,false,3f440fa1-5387-41d6-a80f-5b19dbb21514,221,0.4,1.29,0.22
-2026-12-29,6482039,Fabled Passage,1,eoc,Normal,1.37,1.79,1.38,false,6a21ecc8-f6fd-4670-91d8-94b9ce94c2fe,60,0.67,1.49,0.6
-2026-12-29,6482039,"Vraska, the Cutting Glare",1,fra,Normal,0.28,0.49,0.31,false,5c28b012-5efb-488f-a1c1-09e2dddfd6ee,278,0.28,0.49,0.31
-2026-12-29,6482039,Clifftop Lookout,1,blb,Normal,0.28,0.35,0.19,false,662d3bcc-65f3-4c69-8ea1-446870a1193d,168,0.28,0.35,0.15
-2026-12-29,6482039,Ripples of Undeath,1,mh3,Normal,9.34,10.99,7.22,false,a201d1bc-e3fe-4f59-bd48-3683996ac308,107,9.34,10.99,5.99
-2026-12-29,6482039,Primal Druid,1,emn,Normal,0.25,0.35,0.2,false,e928f694-c53b-46c5-8390-fa24b53f559c,167,0.25,0.35,0.2
-2026-12-29,6482039,Undergrowth Stadium,1,cmr,Normal,6.39,10.99,7.66,false,df64c9cf-17de-44f3-831d-ba09661f2308,359,5.25,8.99,3.96
-2026-12-29,6482039,"Takenuma, Abandoned Mire",1,neo,Normal,13.17,20.99,11.03,false,499037cc-a577-41cb-8ca2-5e117945634f,278,13.06,20.99,10.0
-2026-12-29,6482039,"Yavimaya, Cradle of Growth",1,mh2,Normal,21.01,27.99,22.98,false,b0063a44-6cde-4d7e-81e1-61bae08831ee,441,13.77,17.99,5.0
-2026-12-29,6482039,Eternal Witness,1,m3c,Normal,2.48,3.49,1.49,false,f13553a6-d565-4c18-a60d-20021bc813e7,227,1.49,2.99,0.73
-2026-12-29,6482039,Zulaport Cutthroat,1,bfz,Normal,1.38,3.99,1.73,false,5c963d97-c948-45d9-84cc-58e246d35970,126,1.24,3.49,0.1
-2026-12-29,6482039,"Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",1,fin,Normal,32.82,42.99,32.17,false,85eaf5e7-77dc-4842-a70c-ce4ac7f724df,115,32.82,42.99,31.0
-2026-12-29,6482039,Field of the Dead,1,slc,Normal,28.18,34.99,24.24,false,1e1f470f-1194-4a87-ab6e-3574f5731642,6,27.72,34.99,24.24
-2026-12-29,6482039,Haywire Mite,1,bro,Normal,1.0,1.99,1.31,false,847a175e-ead1-4596-baf3-5f7f57859e0b,199,0.55,1.79,0.73
-2026-12-29,6482039,Blossoming Tortoise,1,woe,Normal,3.66,5.99,4.74,false,7811a45d-6bfb-4c2a-b5a2-cccbd8cff186,163,3.66,5.99,4.74
-2026-12-29,6482039,Deathcap Glade,1,vow,Foil,4.58,5.99,12.19,false,d5523659-98a8-4ae2-9ec7-d77e7352c374,261,2.75,4.49,1.49
-2026-12-29,6482039,Metamorphosis Fanatic,1,dsc,Normal,7.06,10.99,8.42,false,16448d95-ee21-4def-b880-26f6f159c213,21,7.06,10.99,7.5
-2026-12-29,6482039,Prowling Geistcatcher,1,mic,Normal,0.44,1.29,0.48,false,c157b745-ce45-4d9f-8fc9-2a39030b2741,59,0.3,0.99,0.48
-2026-12-29,6482039,Wastewood Verge,1,dft,Normal,7.43,11.99,8.95,false,5ceacc7d-d407-4f82-af58-9bdf8426924e,268,7.43,11.99,7.49
-2026-12-29,6482039,Accursed Marauder,1,mh3,Normal,0.34,0.69,0.42,false,5da14d86-0780-4821-a799-96f64b377df4,80,0.34,0.69,0.25
-2026-12-29,6482039,Vein Ripper,1,mkm,Foil,7.56,9.99,8.99,false,65121bff-89f0-436d-89a5-b8191dc91891,346,7.1,9.99,6.48
-2026-12-29,6482039,"Urborg, Tomb of Yawgmoth",1,tsr,Normal,62.04,69.99,37.35,false,9e1a9e38-6ffc-490f-b0be-23ba4e8204c6,287,57.84,69.99,24.99
-2026-12-29,6482039,Birthing Ritual,1,mh3,Normal,4.23,5.99,5.45,false,4820d223-4ea1-4850-931c-3d2ab5eb003b,146,4.23,5.99,4.9
-2026-12-29,6482039,"Braids, Arisen Nightmare",1,dmu,Normal,5.02,6.49,4.1,false,4ff97c69-6a6b-401c-b0a1-55fa81045d19,84,3.59,5.99,0.25
-2026-12-29,6482039,Sakura-Tribe Elder,1,plg24,Foil,3.46,3.99,2.5,false,bf0b01ab-c846-459b-8d6f-7e5cb75a5d26,1,0.36,0.79,0.2
-2026-12-29,6482039,Wight of the Reliquary,1,mh3,Normal,0.78,1.79,0.72,false,a15570c0-4210-4959-8584-987ec85f8283,207,0.63,1.79,0.4
-2026-12-29,6482039,Spinner of Souls,1,fdn,Normal,0.75,1.49,0.77,false,3b3f233a-d4df-4836-84cc-9d3e86165926,474,0.44,1.29,0.57
-2026-12-29,6482039,"Lumra, Bellow of the Woods",1,blb,Normal,32.52,44.99,29.73,false,ae4f3aaf-3960-48cd-b34b-32e4ae5ae088,183,29.87,44.99,27.0
-2026-12-29,6482039,Incarnation Technique,1,c21,Normal,8.87,9.99,11.05,false,9655deda-f02b-47a0-89a3-2904b11b84aa,41,8.87,9.99,4.5
-2026-12-29,6482039,Skyfisher Spider,1,bro,Normal,0.21,0.39,0.18,false,87300ac8-8b6f-4c37-8058-beb59eaa66be,221,0.21,0.39,0.18
-2026-12-29,6482039,Vernal Fen,1,eoc,Normal,2.2,2.29,1.49,false,63a8b029-add2-4f47-8959-8bf1b6cff399,44,0.4,0.79,0.49
-2026-12-29,6482039,Aftermath Analyst,1,mkm,Normal,1.22,2.29,1.62,false,1c1aa6f8-2d34-4f4b-9184-0eab2e4745f7,148,1.22,2.29,1.48
-2026-12-29,6482039,Reclamation Sage,1,fdn,Normal,0.34,0.59,0.26,false,af3f0764-9d80-4e15-a402-1f93e652bcbb,340,0.2,0.35,0.05
-2026-12-29,6482039,Umbral Collar Zealot,1,eoe,Foil,1.09,3.49,1.31,false,9b14b659-9b4d-4099-90a0-d2a673b86648,395,0.38,0.99,0.32
-2026-12-29,6482039,Disciple of Freyalise // Garden of Freyalise,1,mh3,Normal,2.91,4.99,3.4,false,a8e9ea5a-5e10-4b77-baef-0352ff035483,250,2.91,4.99,3.4
-2026-12-29,6482039,Underground Mortuary,1,mkm,Normal,15.63,24.99,17.02,false,f6ca59cd-8779-4a84-a54b-e863b79c61f0,271,15.63,23.99,13.8
-2026-12-29,6482039,Hedge Shredder,1,dsk,Normal,3.7,5.99,2.41,false,01595caa-7abd-4b47-8015-3754d8eb39cf,320,2.96,4.49,1.5
-2026-12-29,6482039,Altar of Dementia,1,brr,Normal,22.63,37.99,18.95,false,908c9cc7-608c-43de-a6ea-06bc69a43f2f,66,16.8,24.99,8.65
-2026-12-29,6482039,Skullclamp,1,brc,Normal,6.65,9.49,6.0,false,3865d44e-7207-4440-9db4-627531979852,159,4.65,6.49,0.64
-2026-12-29,6482039,Icetill Explorer,1,eoe,Normal,32.86,44.99,39.99,false,f63de2e4-f094-4b10-b754-1285ad64effc,343,23.51,37.99,21.0
-2026-12-29,6482039,Stinkweed Imp,1,gk1,Normal,1.99,1.99,1.78,false,566be83c-14a8-42ca-b9e5-51b486dc7849,53,0.95,1.49,0.95
-2026-12-29,6482039,Cauldron of Essence,1,sos,Normal,4.74,6.49,3.88,false,96c53f07-b34c-4cc7-a054-f0bdfa48b975,347,2.91,4.99,3.0
-2026-12-29,6482039,Dark Matter Manipulator,1,fra,Normal,2.05,4.49,4.27,false,5fd4f195-ee14-4aff-91b0-7ed5b552fd35,340,2.05,4.49,3.59
-2026-12-29,6482039,Snow-Covered Forest,3,mb2,Normal,2.16,4.49,2.45,false,ce561d66-bdfd-408f-bf5b-49b4a53d3807,120,0.83,1.99,0.22
-2026-12-29,6482039,Fanatic of Rhonas,1,mh3,Normal,14.35,17.99,14.73,false,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,152,14.35,17.99,9.68
-2026-12-29,6482039,Llanowar Wastes,1,bro,Normal,3.11,6.49,4.48,false,d8528e41-299d-461e-83c6-04ba3da6b17d,299,0.82,1.99,0.7
-2026-12-29,6482039,Merchant of Venom,1,soc,Normal,0.27,0.49,0.25,false,d60cf719-d5ce-46c3-bf92-24682b1c53bd,27,0.27,0.49,0.19
-2026-12-29,6482039,Colossal Grave-Reaver,1,tdc,Normal,12.81,20.99,14.92,false,83073c9a-477b-475c-a9e2-92ef04e565ba,90,9.87,13.99,8.0
-2026-12-29,6482039,"Armaggon, Future Shark",1,tmt,Foil,2.59,1.99,2.47,false,00436b30-d342-4c1d-81af-8f305bf53c86,264,0.53,1.49,0.62
-2026-12-29,6482039,Snow-Covered Swamp,3,mb2,Normal,1.98,5.49,1.5,false,632e2c82-0122-4f87-bb83-88064fbb91ab,118,0.59,1.49,0.07
-2026-12-29,6482039,Nurturing Peatland,1,mh1,Normal,6.46,8.99,5.16,false,2744ac83-a79f-4042-8720-688b5adda382,243,6.46,8.99,0.44
-2026-12-29,6482039,Phyrexian Tower,1,jmp,Normal,32.33,39.99,27.0,false,05b2cc68-1d20-421f-9800-af0996071554,493,18.84,24.99,0.02
-2026-12-29,6482039,Verdant Catacombs,1,zne,Normal,44.44,64.99,44.72,false,efd97080-c5c7-47db-b605-8bdd06c2dd5a,8,31.15,42.99,24.8
-2026-12-29,6482039,Twilight Mire,1,blc,Normal,0.6,0.99,0.91,false,142a605f-ec69-43eb-bdde-dd9e29f9fd22,351,0.4,0.79,0.57
-2026-12-29,6482039,Golgari Thug,1,rvr,Foil,2.97,5.99,0.45,false,58d17fa5-b5a1-46d1-881a-b21e44b670ba,325,0.33,0.79,0.18
-2026-12-29,6482039,Shifting Woodland,1,mh3,Normal,8.9,9.49,5.56,false,059164e1-894d-4586-9800-e60d6fbd6eb6,228,8.9,9.49,5.56
-2026-12-29,6482039,The Meathook Massacre,1,inr,Normal,38.13,49.99,30.0,true,996e6444-66b7-4d92-85f2-4c44d58186fe,486,25.68,34.99,22.0
-2026-12-29,6482039,Turbulent Fen,1,soc,Normal,9.91,11.99,7.01,true,9737159b-256c-4004-ba5f-0417c35e1b30,55,9.82,11.99,6.29
-2026-12-29,6482039,Marsh Flats,1,zne,Normal,48.22,54.99,35.2,true,9e1e76a2-ec37-4fd8-8185-f98f675ff0cb,6,33.23,39.99,24.99
-2026-12-29,6482039,Bayou,1,3ed,Normal,504.48,649.99,273.3,true,56355ff3-2232-4a11-b868-aec9a50b9ee5,283,248.67,299.99,159.0
-2026-12-29,6482039,"Boseiju, Who Endures",1,neo,Normal,54.07,74.99,48.4,true,2135ac5a-187b-4dc9-8f82-34e8d1603416,266,53.08,74.99,48.4
-2026-12-29,6482039,"Mole Man, Moloid Master",1,msh,Normal,2.26,5.99,3.55,false,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,177,2.26,4.99,3.55
-2026-12-29,6482039,Springheart Nantuko,1,mh3,Normal,8.95,11.99,7.29,true,cf723c91-e3ae-4a71-93b2-65d05bfa9b60,341,6.15,9.49,4.0
-2026-12-29,6482039,Liliana the Repentant,1,fra,Normal,2.3,1.99,2.23,true,ddefddbc-c769-4e53-a9b3-087578ae8bc0,305,1.18,0.99,0.5
-2026-12-29,6482039,Bloodghast,1,zen,Normal,3.87,5.49,1.89,false,63870c81-63bf-4a9a-aeb5-74c6eaded9f1,83,1.09,2.49,1.3
-2026-12-29,6482039,Six,1,mh3,Normal,12.4,18.99,13.0,false,c7ea0c62-a9b3-4e8f-9ede-1f0122149737,370,5.29,8.49,4.5
-2026-12-29,6482039,Wood Elves,1,s99,Normal,5.42,4.99,4.56,false,f0ca02f6-964a-427c-8978-17abae3322e1,153,0.19,0.35,0.05
-2026-12-29,6482039,Forest,3,hob,Foil,0.32,0.99,0.15,false,5f533364-0f91-4e49-aaeb-83c4c1f6d316,198,0.1,0.35,0.02
-2026-12-29,6482039,Swamp,3,hob,Foil,0.32,0.49,0.51,false,c5f590a3-9993-4ac4-a93c-1beb44eda17b,196,0.08,0.35,0.02
-2026-12-29,6482039,Overgrown Tomb,1,ecl,Normal,7.01,9.99,7.98,false,45b92924-baa1-4c9b-9932-9a5eda8f3446,266,4.94,9.49,0.07
-2026-12-29,6482039,Victimize,1,plst,Normal,0.71,2.29,2.49,false,cb40f79f-6ef2-494e-95b7-49e824fd44f9,CMA-72,0.66,1.99,0.15
-2026-12-29,6482039,"Winter, Tormented Loner",1,fra,Normal,0.19,0.35,0.09,false,9670f754-f41f-45ac-8e8b-025ad2c0f66b,240,0.19,0.35,0.09
-2026-12-29,6482039,Primal Witchstalker,1,fra,Normal,0.2,0.35,0.08,false,04e64af7-cca1-499e-8951-f386e84c8b5b,144,0.2,0.35,0.08
-2026-12-29,6482039,"Tom, Bert, and William",1,purl,Foil,15.36,18.99,35.0,false,1bc9137e-a1e0-4412-8034-8471ae308bc7,2026-1,0.33,0.49,0.23
-2026-12-29,6482039,Simulacrum Shaper,1,fra,Normal,2.24,3.49,2.77,false,071ed239-6875-4090-94b3-56b246a9407b,332,1.74,3.49,1.15
-2026-12-29,6482039,Town Greeter,1,fin,Normal,0.19,0.35,0.09,false,49cd4efa-4df4-4257-9a42-60330f7781e2,209,0.19,0.35,0.09
-2026-12-29,6482039,Gray Merchant of Asphodel,1,ths,Normal,0.72,1.99,1.16,false,b06078ce-f534-4e16-9a70-d51620a33eb2,89,0.64,1.79,0.8
-2026-12-29,5714358,Arcane Signet,1,p30m,Etched,,,,false,7910ce6c-5cde-436e-8d28-62723f0fd592,1F★,0.39,0.79,0.09
-2026-12-29,5714358,Peregrin Took,1,ltr,Normal,0.6,1.29,0.17,false,f5baee8d-88e7-4468-94a9-66ca8e2caf15,181,0.41,0.99,0.17
-2026-12-29,5714358,"Lonis, Cryptozoologist",1,mh2,Normal,0.3,0.49,0.18,false,5dfd08da-6717-49ee-94ba-2562224f5baa,204,0.29,0.49,0.16
-2026-12-29,5714358,Samwise Gamgee,1,ltr,Foil,3.68,2.99,3.98,false,a1b6f13e-63d0-46bf-aa57-23c2dbdf62dd,222,1.03,1.99,1.24
-2026-12-29,5714358,Minas Tirith,1,ltr,Foil,6.98,10.99,6.5,false,b38b6760-616f-4b11-8ce7-ac1223c7fd53,256,5.99,9.49,6.5
-2026-12-29,5714358,Pendelhaven,1,ath,Normal,3.7,3.49,3.65,false,7ad62749-b2dc-4b2b-91cb-50175d983039,73,2.47,3.49,0.13
-2026-12-29,5714358,Razortide Bridge,1,brc,Normal,2.88,3.99,0.7,false,390d2c8e-d53f-4590-9a9c-9faad5824ea3,195,0.3,0.39,0.2
-2026-12-29,5714358,Trenzalore Clocktower,1,who,Normal,0.34,0.49,0.18,false,64444549-1198-4465-91d5-02a7903691dc,190,0.34,0.49,0.06
-2026-12-29,5714358,"Venser, Shaper Savant",1,tsr,Normal,0.97,1.79,0.29,false,c08dabd1-c043-4bcf-afa8-271225a099e1,96,0.38,1.79,0.29
-2026-12-29,5714358,"Raff Capashen, Ship's Mage",1,cmm,Normal,0.29,0.35,0.1,false,c681e33b-3d60-4aaa-8186-51866d8b79d1,351,0.18,0.35,0.05
-2026-12-29,5714358,The Shire,1,ltr,Normal,2.25,3.99,2.33,false,248ed7a6-982a-4ff4-ba9b-3c1f47e7605c,345,2.25,2.99,1.61
-2026-12-29,5714358,Rivendell,1,ltr,Normal,1.38,3.49,1.53,false,650fa2f4-2916-427c-a0f9-37e2dbe8e1fc,344,1.08,2.99,1.45
-2026-12-29,5714358,"Eiganjo, Seat of the Empire",1,neo,Foil,7.01,13.99,7.5,false,c375a022-5b57-496d-a802-e4ea8376e9e4,268,6.55,12.99,5.5
-2026-12-29,5714358,Trial of a Time Lord,1,who,Normal,0.28,0.49,0.37,false,52b68ed3-0d26-4334-8d0c-2d28ced8ee4c,29,0.28,0.49,0.37
-2026-12-29,5714358,"Jaheira, Friend of the Forest",1,clb,Normal,6.35,10.99,13.5,false,feb7ad1b-4466-48f7-b46d-cc83d4e22b51,237,4.88,9.99,4.93
-2026-12-29,5714358,Relic of Legends,1,dmu,Normal,1.18,1.99,0.88,false,64a2809e-c441-416c-90ff-6fb1e246dff3,236,0.84,1.79,0.88
-2026-12-29,5714358,Command Tower,1,who,Normal,0.33,0.79,0.2,false,811d6e5d-c8a3-41ae-910e-e0f194f42292,263,0.18,0.69,0.02
-2026-12-29,5714358,Thornglint Bridge,1,mh2,Normal,0.29,0.35,0.09,false,9d483643-6a11-47f7-a0aa-190e0179525f,258,0.24,0.35,0.09
-2026-12-29,5714358,Braided Net // Braided Quipu,1,lci,Normal,0.28,0.49,0.2,false,68a6ede0-6d57-4e29-9e3b-3569ab7f0bcd,47,0.28,0.49,0.15
-2026-12-29,5714358,Flagstones of Trokair,1,tsr,Normal,2.97,4.49,2.98,false,a0acea27-88de-4d27-8da2-8f82439526a1,278,2.97,4.49,2.98
-2026-12-29,5714358,"Okina, Temple to the Grandfathers",1,chk,Normal,4.98,7.99,1.99,false,ee8cf7aa-388c-47ec-be59-6ba98f3853cb,280,4.98,7.49,1.99
-2026-12-29,5714358,Tolaria,1,leg,Normal,8.08,9.99,11.98,false,d43c01b7-443d-4061-a934-6863d230c9b8,308,8.08,9.99,11.98
-2026-12-29,5714358,"Oko, Thief of Crowns",1,otp,Normal,6.72,8.99,4.75,false,659e8760-c7a8-445d-bfef-7cd445ea67c3,50,6.72,8.99,0.9
-2026-12-29,5714358,Island,1,who,Foil,0.39,0.99,0.35,false,ca98e0fb-5f07-40c8-9958-84379bcdc35c,198,0.08,0.35,0.01
-2026-12-29,5714358,Path of Ancestry,1,who,Normal,0.31,0.35,0.12,false,30c6f93e-e03f-4749-8b30-9375c79f10f4,293,0.18,0.35,0.03
-2026-12-29,5714358,Inventors' Fair,1,sld,Foil,23.14,24.99,15.95,false,39000966-42f7-45ef-b25b-eb4b442f9c8b,1735,17.83,24.99,0.08
-2026-12-29,5714358,"Otawara, Soaring City",1,neo,Normal,33.29,47.99,27.19,false,486d7edc-d983-41f0-8b78-c99aecd72996,271,33.05,47.99,22.48
-2026-12-29,5714358,Tanglepool Bridge,1,mh2,Normal,0.28,0.35,0.1,false,57d2b895-8921-4615-a674-fb85eed5ea3f,257,0.28,0.35,0.1
-2026-12-29,5714358,"Minamo, School at Water's Edge",1,ltc,Foil,49.81,74.99,40.0,false,798c0faf-0de2-4397-8f03-2120d2a35351,369,22.15,27.99,16.17
-2026-12-29,5714358,Haywire Mite,1,dsc,Normal,0.85,1.99,0.9,false,286f4d3a-6b38-404f-aaea-a1d3694f4fe6,247,0.55,1.79,0.73
-2026-12-29,5714358,Gandalf the White,1,ltr,Normal,8.17,10.99,7.85,false,e384c20b-d0c1-4781-9d11-e89e5a6bf3fc,19,8.17,10.99,7.85
-2026-12-29,5714358,"Urza, Lord High Artificer",1,dmr,Normal,18.97,27.99,18.99,false,18b26e53-1fc2-4d07-a56f-9000ed25580d,71,16.81,27.99,17.25
-2026-12-29,5714358,Fellwar Stone,1,onc,Normal,1.22,1.99,1.03,false,b1914459-b29f-45c3-8def-39d1790a31c3,130,0.94,1.79,0.09
-2026-12-29,5714358,Stridehangar Automaton,1,drc,Normal,9.28,8.99,5.85,false,4c398d11-a2fc-43e2-96e9-7f3383e1a43c,19,8.81,8.99,4.0
-2026-12-29,5714358,Officious Interrogation,1,mkm,Foil,0.24,0.49,0.33,false,a433ca4c-82d0-4e49-bc8e-98e18dd174e9,222,0.24,0.49,0.1
-2026-12-29,5714358,Ancient Den,1,sld,Foil,37.6,,14.95,false,bd07ecf4-c06f-493f-a31e-f4241bf128d2,2883,3.41,5.49,0.13
-2026-12-29,5714358,Seat of the Synod,1,sld,Foil,35.8,,,false,50f0c34d-2106-446e-96fe-a50d124fff5a,2884,1.02,1.79,0.25
-2026-12-29,5714358,Tree of Tales,1,sld,Foil,12.8,,,false,562af1c7-cdcb-4856-99d1-a17387f30864,2887,1.22,2.99,0.77
-2026-12-29,5714358,Academy Ruins,1,2xm,Normal,6.63,7.49,6.25,false,a95b7645-154f-4904-bf71-db7eb24d4df2,309,2.65,5.49,2.83
-2026-12-29,5714358,Ignis Scientia,1,fin,Normal,0.17,0.35,0.02,false,ab4f9721-5b2c-4371-98a5-3f6714265e57,227,0.17,0.35,0.02
-2026-12-29,5714358,Serah Farron // Crystallized Serah,1,fin,Normal,3.82,6.49,3.25,false,7224bb1b-167c-47e5-8314-84aebca054b6,506,0.41,0.79,0.32
-2026-12-29,5714358,Eiganjo Castle,1,sld,Normal,9.93,13.99,10.0,false,b3bc5f0b-81d8-461b-9b0a-ee2e8acc6bf5,2230,9.93,13.99,9.99
-2026-12-29,5714358,"Oboro, Palace in the Clouds",1,ltc,Foil,17.26,27.99,18.0,false,22b7f560-ef32-496e-ac22-e1b725d08a08,371,9.91,14.99,10.99
-2026-12-29,5714358,Forest,1,who,Normal,0.23,0.49,0.1,false,c5c95d38-c135-4059-9379-051b2dd33f9c,204,0.1,0.35,0.02
-2026-12-29,5714358,Plains,1,who,Normal,0.27,0.49,0.23,false,2c4d8ef3-2b26-4376-a00e-ccd58e3ea2eb,196,0.07,0.35,0.02
-2026-12-29,5714358,Sonic Screwdriver,1,sld,Foil,49.25,57.99,42.0,false,7d3b2b9f-623f-4993-ad45-099ec3b570c6,803,3.04,2.99,1.73
-2026-12-29,5714358,Astrid Peth,1,who,Normal,4.12,4.49,2.87,false,4cda3aa2-5fac-4188-bdad-dc369a089d00,11,4.12,4.49,2.87
-2026-12-29,5714358,"James, Wandering Dad // Follow Him",1,pip,Foil,3.48,2.49,1.62,false,7450fcd7-e373-4122-aff5-73d9e8879c6f,903,0.29,0.49,0.03
-2026-12-29,5714358,Spectacular Spider-Man,1,spm,Normal,6.07,6.99,5.82,false,32bff506-efc0-42ef-8286-ed939bf853d7,14,6.07,6.99,5.82
-2026-12-29,5714358,The Blue Spirit,1,tle,Normal,0.7,2.29,2.22,false,d0d1f5b0-f842-40d5-ae51-015eefe68fa1,90,0.7,1.99,2.21
-2026-12-29,5714358,The Grey Havens,1,ltr,Normal,0.31,0.35,0.16,false,9714aa30-1db2-4670-9a0b-72acfc3f703c,443,0.26,0.35,0.16
-2026-12-29,5714358,Loran of the Third Path,1,blc,Normal,4.46,6.49,4.45,false,647e6b32-c755-4700-b151-6a174dbb2bd0,143,2.34,3.49,0.66
-2026-12-29,5714358,"Aang, Swift Savior // Aang and La, Ocean's Fury",1,tla,Foil,6.03,7.99,6.15,false,077a1ad2-6317-4271-b86c-cc999776251d,347,1.8,3.49,2.63
-2026-12-29,5714358,The Cabbage Merchant,1,tle,Foil,35.27,39.99,31.0,false,65ffb473-0a11-44c2-9311-f39d69eef713,203,31.86,37.99,25.51
-2026-12-29,5714358,"Reki, the History of Kamigawa",1,sld,Foil,16.62,18.99,17.84,false,f8fac46f-cf4e-47df-8f20-e1710744630b,263,10.08,13.99,7.0
-2026-12-29,5714358,Great Hall of the Citadel,1,ltr,Foil,0.41,0.79,0.4,false,219c7b57-b62b-42d1-85d9-4b57624a3f54,254,0.34,0.59,0.18
-2026-12-29,5714358,"Osgood, Operation Double",1,who,Normal,0.21,0.49,0.25,false,d180a882-84d9-4e38-8aed-1fc6ecd1df72,191,0.21,0.49,0.23
-2026-12-29,5714358,Graham O'Brien,1,who,Foil,0.88,0.79,0.4,false,2a0410cb-e202-4bad-a6a5-e3e58e574157,987,0.28,0.49,0.15
-2026-12-29,5714358,Dispatch,1,eoc,Normal,1.13,1.79,2.75,false,27554761-8d6e-4de4-8ce3-f31b2c03708c,64,0.42,1.79,1.0
-2026-12-29,5714358,Sol Ring,1,sld,Foil,17.81,20.99,19.0,false,7d698bdd-b485-409d-b03e-c7c7d3fe9a92,1696,1.37,2.49,0.1
-2026-12-29,5714358,Spara's Headquarters,1,psnc,Normal,13.84,23.99,12.0,false,2bc770c4-4dd8-4129-8428-b730acc7bc68,257p,13.84,19.99,12.0
-2026-12-29,5714358,Plaza of Heroes,1,dmu,Foil,9.67,11.99,10.85,false,ea9fc6ee-2205-4f77-8e14-313bfbe68c1e,421,5.07,5.99,3.86
-2026-12-29,5714358,"Mondrak, Glory Dominus",1,one,Normal,50.7,69.99,39.99,true,c633ffe8-2198-4d62-969c-9a44a7ca132d,299,45.49,64.99,24.0
-2026-12-29,5714358,Misty Rainforest,1,zne,Normal,50.7,64.99,38.0,true,6d14bd1a-068e-4338-8014-d5271cb2fe4d,10,37.2,47.99,24.0
-2026-12-29,5714358,Windswept Heath,1,zne,Normal,30.71,39.99,26.49,true,63c59228-c742-4abd-b4d7-9f7880190e95,5,13.06,17.99,0.25
-2026-12-29,5714358,Flooded Strand,1,zne,Normal,37.99,37.99,33.66,true,acc4115b-4bbb-4bb7-81c6-466130982a9c,1,18.16,23.99,8.87
-2026-12-29,5714358,Savannah,1,3ed,Normal,411.17,449.99,340.0,true,5ae71290-c133-406c-8b17-9ea22b437806,285,221.32,249.99,1.0
-2026-12-29,5714358,Tropical Island,1,3ed,Normal,616.57,799.99,405.0,true,a0f5c6bc-65dc-42a1-a62d-a0b101310a1f,288,250.0,249.99,0.26
-2026-12-29,5714358,Tundra,1,3ed,Normal,714.25,899.99,452.5,true,9c9d5f72-e199-4d5b-ae7e-cc5b9bdfae99,289,317.94,299.99,0.13
-2026-12-29,5714358,"David and Carol Marcus, Creators",1,trk,Normal,0.21,0.35,0.14,true,55d21155-647e-4892-b349-86b8d4e6d9b9,193,0.2,0.35,0.14
-2026-12-29,5714358,"Yavimaya, Cradle of Growth",1,ltc,Normal,49.78,49.99,51.44,true,f442758d-4fee-43fa-a2cb-d09c326da149,377,13.77,17.99,5.0
-2026-12-29,5714358,Talisman of Progress,1,who,Normal,0.46,0.49,0.37,false,c1f67117-3d40-466d-9ea8-f75e1ad10b45,253,0.29,0.49,0.16
-2026-12-29,5714358,"Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",1,lci,Normal,9.36,12.99,5.25,false,004524bf-b249-4dac-9c10-44d57143feb9,188,7.72,12.99,5.25
-2026-12-29,5714358,"Adrix and Nev, Twincasters",1,c21,Foil,7.78,10.99,6.0,false,d495e084-92ec-4675-b6aa-8ade2775b796,9,1.35,8.49,0.5
-2026-12-29,5714358,Academy Manufactor,1,sld,Foil,15.25,18.99,11.04,false,5f0d37b6-c092-439b-ba8e-e297ad35f155,2195,7.66,9.99,2.8
-2026-12-29,5714358,"Donatello, the Brains",1,tmc,Foil,0.43,0.99,0.41,false,774716f4-d211-497a-be91-69cd700edbf2,2,0.43,0.99,0.41
-2026-12-29,5714358,The Wondrous Wasp,1,msh,Normal,1.97,3.99,2.87,false,484e80a4-1d5f-4c27-98a8-ee2ef9d6cbdc,84,1.97,3.99,2.87
-2026-12-29,5714358,"King T'Challa // Black Panther, Hope Enduring",1,msh,Normal,17.76,22.99,19.99,true,eeedc3a9-e5c0-4234-8653-1a005df095e1,346,11.23,16.99,12.75
-2026-12-29,5714358,"Mister Fantastic, Reed Richards",1,msh,Normal,0.38,0.99,0.26,false,6fa1c908-68cb-4832-b972-f9efe7d55cdb,320,0.3,0.49,0.1
-2026-12-29,5714358,"Tippy-Toe, Terrific Partner",1,sld,Normal,15.34,14.99,20.0,true,d3154e82-3497-47ad-99e5-369cb40ac869,2625,2.59,5.49,3.98
-2026-12-29,5714358,"Justice, Vance Astrovik",1,msh,Normal,0.13,0.35,0.09,false,f1448731-d50e-4b9c-8eb2-3d85c21516c6,61,0.13,0.35,0.09
-2026-12-29,5714358,Oltec Matterweaver,1,big,Normal,5.5,7.99,5.0,true,9e068335-92f9-4ebd-bb00-f4ff741e3d7d,33,0.79,2.29,0.5
-2026-12-29,5714358,"Lita, Little Orphan Amphibian",1,tmt,Foil,0.34,0.49,0.28,false,9fbaabb5-e981-4cbf-888c-46449412711f,19,0.24,0.35,0.16
-2026-12-29,5714358,Sarah Jane Smith,1,who,Foil,1.72,1.49,0.98,false,5f1a86e0-413c-45a0-a4c0-d85fe74361c1,938,0.34,0.49,0.21
-2026-12-29,5714358,"The Theorist, Jace Beleren",1,fra,Normal,41.78,59.99,43.98,true,707f6fbb-94f6-459b-8a21-bec360b7b668,363,38.72,59.99,40.0
-2026-12-29,5714358,Esper Sentinel,1,mh2,Normal,60.21,79.99,44.76,true,676758ee-dac8-4c97-8a62-fff25bcbb6df,328,59.54,74.99,42.0
-2026-12-29,5714358,"Boseiju, Who Endures",1,neo,Normal,54.07,74.99,48.4,true,2135ac5a-187b-4dc9-8f82-34e8d1603416,266,53.08,74.99,48.4
-2026-12-29,5714358,The Reality Chip,1,neo,Normal,4.2,6.99,2.85,false,d859de3a-0be1-4e66-b438-1c3d4ee756cd,74,3.16,6.99,1.99
-2026-12-29,5714358,The Fourth Doctor,1,who,Foil,1.49,1.49,0.98,false,d7ae754d-33a2-4a07-8b10-fe4dda9af745,1006,0.25,0.99,0.2
-2026-12-29,5714358,"Spot, Felis catus",1,trc,Normal,2.55,2.79,2.39,false,ccdc8c1a-68ba-4498-a336-13676d8de107,29,2.55,2.79,2.39
-2026-12-29,5714358,Radagast of Rhosgobel,1,hob,Normal,2.2,3.49,3.1,false,5741bbad-a6e4-45e0-b827-73f48c9975bf,136,2.1,3.49,2.61
-2026-12-29,5714358,Campsite Cuisine,1,fic,Normal,13.21,32.99,13.98,true,ec6d3402-eed6-44be-a572-9ec0678af403,464,11.37,19.99,11.99
-2026-12-29,5714358,"Appa, Steadfast Guardian",1,tla,Normal,6.24,8.99,7.02,false,829d91e9-4878-4e55-a262-ac0d55b65d4e,10,6.24,8.99,7.02
-2026-12-29,5714358,"Mona Lisa, Ever Adaptable",1,tmc,Normal,2.38,2.49,2.84,false,41f1503b-b056-4f7c-94a1-1e6d78eb209b,126,2.38,2.49,2.84
-2026-12-29,5714358,Inspiring Statuary,1,brr,Normal,0.85,1.29,1.78,true,ef86ff2d-4a31-4414-8f5f-68f0c562296a,85,0.23,0.79,0.23
-2026-12-29,5714358,Avatar's Wrath,1,tla,Normal,3.93,5.99,4.21,true,4811072d-fac0-40dd-a5cf-9694d51b12cf,12,3.93,5.99,4.21
-2026-12-29,5714358,"Dr. Leonard ""Bones"" McCoy",1,trk,Foil,5.75,4.49,2.93,false,cff4d056-1050-4c08-9b8d-9941e20e974e,329,0.25,0.49,0.08
-2026-12-29,5714358,The Queen of Dale,1,hob,Normal,21.43,29.99,22.52,true,7d635dfb-0a48-4965-82d1-d98f943bb28d,217,19.36,27.99,22.25
-2026-12-29,5714358,Chromatic Lantern,1,brr,Normal,1.42,1.49,1.17,true,15a0977c-e3cd-4963-935b-29cf3cbd28ff,10,0.59,0.99,0.25
-2026-12-29,5714358,"Bilbo, Fellow Conspirator",1,hoc,Foil,5.72,8.99,7.19,false,84a95ac5-e2f6-4cf5-bc5e-ac4410168c06,4,5.72,8.99,6.99
 2026-12-29,16293254,Great Hall of the Citadel,1,ltr,Normal,0.34,0.59,0.18,false,219c7b57-b62b-42d1-85d9-4b57624a3f54,254,0.34,0.59,0.18
 2026-12-29,16293254,Plaza of Heroes,1,dmu,Normal,5.07,7.99,5.75,true,a2cfcf67-f83c-43af-9e2d-5513fcdde835,252,5.07,5.99,3.86
 2026-12-29,16293254,Arid Archway,1,otj,Normal,2.58,2.29,0.82,false,3f8c8fa2-12ab-4f6a-9f7a-2bc69e9ba024,252,2.58,2.29,0.82
