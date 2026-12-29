@@ -1308,3 +1308,13 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-12-27,4279849,Tarnished Citadel,ody,Normal,false,1
 2026-12-27,5005670,Mothdust Changeling,mor,Normal,true,1
 2026-12-27,5005670,Skyserpent Seeker,dft,Normal,false,0
+2026-12-29,5005670,Abundant Countryside,ecc,Normal,false,1
+2026-12-29,5005670,Command Tower,brc,Normal,false,0
+2026-12-29,5005670,Command Tower,pw25,Foil,false,1
+2026-12-29,5005670,Exotic Orchard,afc,Normal,false,1
+2026-12-29,5005670,Exotic Orchard,brc,Normal,false,0
+2026-12-29,5005670,Path of Ancestry,brc,Normal,false,0
+2026-12-29,17493352,Command Tower,pw25,Foil,false,0
+2026-12-29,17493352,Command Tower,sld,Foil,false,1
+2026-12-29,17493352,Infernal Grasp,sld,Foil,false,1
+2026-12-29,17493352,Swords to Plowshares,dmr,Normal,false,0
