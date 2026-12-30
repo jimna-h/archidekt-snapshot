@@ -655,73 +655,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-10-05,17493352,"Vito, Thorn of the Dusk Rose",pm21,Foil,false,1
 2026-10-05,17493352,Wayfarer's Bauble,sld,Foil,false,1
 2026-10-05,17493352,Witch Enchanter // Witch-Blessed Meadow,mh3,Foil,false,1
-2026-10-05,24974478,Abhorrent Oculus,pdsk,Normal,false,1
-2026-10-05,24974478,Baboon Spirit,tle,Foil,false,1
-2026-10-05,24974478,Bender's Waterskin,tla,Normal,false,1
-2026-10-05,24974478,Branch of Vitu-Ghazi,mkm,Normal,false,1
-2026-10-05,24974478,Brass Infiniscope,soc,Normal,false,1
-2026-10-05,24974478,Cavalier of Gales,j25,Normal,false,1
-2026-10-05,24974478,Chromatic Orrery,m21,Normal,true,1
-2026-10-05,24974478,Conjurer's Closet,inr,Normal,true,1
-2026-10-05,24974478,Displace,emn,Normal,false,1
-2026-10-05,24974478,Displacer Kitten,pclb,Foil,false,1
-2026-10-05,24974478,Dour Port-Mage,blb,Normal,false,1
-2026-10-05,24974478,Dowsing Dagger // Lost Vale,xln,Normal,true,1
-2026-10-05,24974478,Dreamstone Hedron,cmr,Normal,false,1
-2026-10-05,24974478,"Elrond, Moon-Reader",hob,Normal,true,1
-2026-10-05,24974478,Enigma Thief,znc,Normal,false,1
-2026-10-05,24974478,Essence Flux,inr,Normal,false,1
-2026-10-05,24974478,Exit Specialist,mkm,Normal,false,1
-2026-10-05,24974478,Fear of Sleep Paralysis,dsc,Normal,false,1
-2026-10-05,24974478,"Galactus, Devourer of Worlds",msc,Normal,true,1
-2026-10-05,24974478,"Gandalf, Shadow's Foe",hoc,Normal,true,1
-2026-10-05,24974478,Ghostly Flicker,sld,Foil,false,1
-2026-10-05,24974478,Gilded Lotus,msc,Normal,false,1
-2026-10-05,24974478,Glasspool Mimic // Glasspool Shore,znr,Normal,true,1
-2026-10-05,24974478,Glitch Interpreter,dsc,Normal,false,1
-2026-10-05,24974478,Gossip's Talent,blb,Foil,false,1
-2026-10-05,24974478,"Grazilaxx, Illithid Scholar",sld,Normal,true,1
-2026-10-05,24974478,Heartstone,sth,Normal,true,1
-2026-10-05,24974478,Hedron Archive,c21,Normal,false,1
-2026-10-05,24974478,Hide on the Ceiling,spm,Normal,false,1
-2026-10-05,24974478,Illusionist's Bracers,rvr,Foil,false,1
-2026-10-05,24974478,Island,j25,Normal,false,34
-2026-10-05,24974478,"Ixidor, Reality Sculptor",ons,Normal,true,1
-2026-10-05,24974478,Lord of Change,40k,Normal,true,1
-2026-10-05,24974478,Marang River Regent // Coil and Catch,tdm,Foil,false,1
-2026-10-05,24974478,"Otawara, Soaring City",neo,Normal,true,1
-2026-10-05,24974478,Primordial Mist,dsc,Normal,false,1
-2026-10-05,24974478,Relic of Legends,dmu,Normal,false,1
-2026-10-05,24974478,Ring of the Lucii,fin,Normal,false,1
-2026-10-05,24974478,"Sash and Waistcoat, Unmen",mbc,Normal,true,1
-2026-10-05,24974478,Sceptre of Eternal Glory,40k,Normal,true,1
-2026-10-05,24974478,Scourge of Fleets,jou,Normal,false,1
-2026-10-05,24974478,Scroll Rack,cmr,Normal,true,1
-2026-10-05,24974478,Scroll of Fate,c19,Normal,false,1
-2026-10-05,24974478,"Silver Surfer, Cosmic Voyager",msc,Normal,false,1
-2026-10-05,24974478,Sire of Seven Deaths,fdn,Normal,true,1
-2026-10-05,24974478,Siren Stormtamer,cmr,Normal,false,1
-2026-10-05,24974478,Sol Ring,blc,Normal,false,1
-2026-10-05,24974478,Sol Talisman,mh2,Normal,false,1
-2026-10-05,24974478,Spellskite,sld,Normal,true,1
-2026-10-05,24974478,Stonespeaker Crystal,clb,Normal,false,1
-2026-10-05,24974478,Stratus Dancer,c19,Normal,false,1
-2026-10-05,24974478,Sword of Hearth and Home,tmc,Foil,false,1
-2026-10-05,24974478,"Thassa, Deep-Dwelling",thb,Foil,false,1
-2026-10-05,24974478,The Eternity Elevator,eoe,Normal,true,1
-2026-10-05,24974478,Thran Dynamo,blc,Normal,false,1
-2026-10-05,24974478,Training Grounds,mat,Normal,true,1
-2026-10-05,24974478,"Tri-Sentinel, Act of Vengeance",msc,Normal,true,1
-2026-10-05,24974478,Unstoppable Plan,dft,Normal,true,1
-2026-10-05,24974478,Ur-Golem's Eye,dst,Normal,false,1
-2026-10-05,24974478,Voidwalk,gtc,Normal,false,1
-2026-10-05,24974478,"Wan Shi Tong, All-Knowing",tle,Foil,false,1
-2026-10-05,24974478,Waterbender's Restoration,tle,Normal,true,1
-2026-10-05,24974478,Willbender,lgn,Normal,false,1
-2026-10-05,24974478,Wonder,cma,Normal,true,1
-2026-10-05,24974478,Wurmcoil Engine,sld,Foil,false,1
-2026-10-05,24974478,Y'shtola Rhul,fin,Normal,true,1
-2026-10-05,24974478,Zoetic Cavern,fut,Normal,false,1
 2026-10-05,25536840,Abolish,pcy,Normal,false,1
 2026-10-05,25536840,Alhammarret's Archive,c21,Normal,false,1
 2026-10-05,25536840,Angel of Indemnity,soc,Normal,false,1
@@ -905,8 +838,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-10-08,6482039,Town Greeter,fin,Normal,false,0
 2026-10-08,6482039,Wood Elves,ncc,Normal,false,0
 2026-10-08,6482039,Wood Elves,s99,Normal,false,1
-2026-10-08,24974478,Heartstone,plst,Normal,false,1
-2026-10-08,24974478,Heartstone,sth,Normal,true,0
 2026-10-08,26722467,Utopia Sprawl,pf26,Foil,false,1
 2026-10-08,26722467,Utopia Sprawl,wot,Foil,false,0
 2026-10-09,26722467,Aerial Responder,kld,Normal,false,1
@@ -925,30 +856,12 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-10-11,6482039,"Winter, Tormented Loner",fra,Normal,true,0
 2026-10-11,16293254,Hall of Echoes,fra,Normal,false,1
 2026-10-11,16293254,Hall of Echoes,fra,Normal,true,0
-2026-10-11,24974478,Bender's Waterskin,tla,Normal,false,0
-2026-10-11,24974478,Extraplanar Lens,cmm,Normal,true,1
-2026-10-11,24974478,"Fblthp, Impossibly Lost",fra,Normal,true,1
-2026-10-11,24974478,Fear of Sleep Paralysis,dsc,Normal,false,0
-2026-10-11,24974478,"Gandalf, Shadow's Foe",hoc,Normal,true,0
-2026-10-11,24974478,Hidden Strings,dgm,Normal,true,1
-2026-10-11,24974478,Laboratory Maniac,slz,Normal,true,1
-2026-10-11,24974478,Marang River Regent // Coil and Catch,tdm,Foil,false,0
-2026-10-11,24974478,Sculpting Steel,sld,Foil,false,1
-2026-10-11,24974478,"Tri-Sentinel, Act of Vengeance",msc,Normal,true,0
-2026-10-11,24974478,Ugin's Mastery,cmm,Normal,true,1
-2026-10-11,24974478,Unstoppable Plan,dft,Normal,true,0
 2026-10-11,25536840,Moonshaker Cavalry,soc,Normal,false,1
 2026-10-11,25536840,Moonshaker Cavalry,soc,Normal,true,0
 2026-10-12,5005670,The Destined Thief,fic,Foil,false,1
 2026-10-12,5005670,The Destined Thief,fic,Foil,true,0
 2026-10-12,6482039,"Vraska, the Cutting Glare",fra,Normal,false,1
 2026-10-12,6482039,"Vraska, the Cutting Glare",fra,Normal,true,0
-2026-10-12,24974478,"Elrond, Moon-Reader",hob,Normal,false,1
-2026-10-12,24974478,"Elrond, Moon-Reader",hob,Normal,true,0
-2026-10-12,24974478,"Fblthp, Impossibly Lost",fra,Normal,false,1
-2026-10-12,24974478,"Fblthp, Impossibly Lost",fra,Normal,true,0
-2026-10-12,24974478,Glasspool Mimic // Glasspool Shore,znr,Normal,false,1
-2026-10-12,24974478,Glasspool Mimic // Glasspool Shore,znr,Normal,true,0
 2026-10-12,25536840,"Delney, Streetwise Lookout",mkm,Normal,false,1
 2026-10-12,25536840,"Delney, Streetwise Lookout",mkm,Normal,true,0
 2026-10-12,25536840,Erode,sos,Normal,false,1
@@ -965,8 +878,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-10-13,4279849,Sun Droplet,c21,Normal,false,1
 2026-10-13,4279849,Unflinching Hortimancer,fra,Normal,false,1
 2026-10-13,4279849,Unflinching Hortimancer,fra,Normal,true,0
-2026-10-13,24974478,The Eternity Elevator,eoe,Normal,true,0
-2026-10-13,24974478,The Eternity Elevator,peoe,Foil,false,1
 2026-10-13,26722467,Heartwood Crafter // Soul Tether,fra,Foil,false,1
 2026-10-13,26722467,Heartwood Crafter // Soul Tether,fra,Foil,true,0
 2026-10-14,26722467,Overgrown Farmland,fra,Normal,false,1
@@ -1025,8 +936,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-10-28,6482039,Simulacrum Shaper,fra,Normal,true,0
 2026-10-28,17493352,Welcoming Vampire,lcc,Normal,false,1
 2026-10-28,17493352,Welcoming Vampire,tdc,Normal,true,0
-2026-10-28,24974478,Training Grounds,mat,Normal,false,1
-2026-10-28,24974478,Training Grounds,mat,Normal,true,0
 2026-10-28,26722467,"Anim Pakal, Thousandth Moon",lci,Normal,false,1
 2026-10-28,26722467,"Anim Pakal, Thousandth Moon",lci,Normal,true,0
 2026-10-30,5714358,"Brigid, Clachan's Heart // Brigid, Doun's Mind",ecl,Normal,true,0
@@ -1061,8 +970,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-11-03,25536840,Victory Chimes,c21,Normal,false,1
 2026-11-09,5714358,"Dr. Leonard ""Bones"" McCoy",trk,Foil,true,1
 2026-11-09,5714358,"Dr. Leonard ""Bones"" McCoy",trk,Normal,true,0
-2026-11-12,24974478,Conjurer's Closet,inr,Normal,true,0
-2026-11-12,24974478,Conjurer's Closet,sld,Normal,true,1
 2026-11-13,16293254,Ash Barrens,40k,Foil,false,1
 2026-11-13,16293254,Ash Barrens,cmm,Normal,true,0
 2026-11-16,5714358,"Dr. Leonard ""Bones"" McCoy",trk,Foil,false,1
@@ -1085,14 +992,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-11-17,5714358,Semblance Anvil,som,Normal,false,1
 2026-11-18,5714358,Semblance Anvil,som,Normal,false,0
 2026-11-18,5714358,The Reality Chip,neo,Normal,false,1
-2026-11-18,24974478,Ancient Tomb,zne,Normal,true,1
-2026-11-18,24974478,Island,j25,Normal,false,33
-2026-11-19,24974478,Aphetto Alchemist,ons,Normal,true,1
-2026-11-19,24974478,"Elrond, Moon-Reader",hob,Normal,false,0
-2026-11-19,24974478,Ring of the Lucii,fin,Normal,false,0
-2026-11-19,24974478,Sisay's Ring,cmr,Normal,true,1
-2026-11-19,24974478,They Came from the Pipes,dsc,Normal,true,1
-2026-11-19,24974478,Wonder,cma,Normal,true,0
 2026-11-19,26722467,Farseek,ltc,Normal,false,0
 2026-11-19,26722467,Hit It!,trk,Normal,true,1
 2026-11-21,4279849,The Queen of Dale,hob,Normal,false,1
@@ -1256,28 +1155,6 @@ date,deck_id,card_name,set_code,finish,proxied,quantity
 2026-12-14,6482039,Victimize,plst,Normal,false,1
 2026-12-14,16293254,Ancient Tomb,zne,Foil,false,1
 2026-12-14,16293254,Ancient Tomb,zne,Normal,true,0
-2026-12-14,24974478,Ashnod's Altar,sld,Foil,false,1
-2026-12-14,24974478,Baboon Spirit,tle,Foil,false,0
-2026-12-14,24974478,Conjurer's Closet,sld,Normal,true,0
-2026-12-14,24974478,Deadeye Navigator,inr,Normal,true,1
-2026-12-14,24974478,"Fblthp, Impossibly Lost",fra,Normal,false,0
-2026-12-14,24974478,"Galactus, Devourer of Worlds",msc,Normal,true,0
-2026-12-14,24974478,Glaring Fleshraker,mh3,Normal,true,1
-2026-12-14,24974478,Hullbreaker Horror,inr,Normal,true,1
-2026-12-14,24974478,Island,j25,Normal,false,30
-2026-12-14,24974478,Leveler,mrd,Normal,true,1
-2026-12-14,24974478,Mox Amber,dom,Normal,true,1
-2026-12-14,24974478,Mox Opal,2xm,Normal,true,1
-2026-12-14,24974478,Mystic Sanctuary,mb2,Normal,true,1
-2026-12-14,24974478,Peregrine Drake,dmr,Normal,false,1
-2026-12-14,24974478,Scourge of Fleets,jou,Normal,false,0
-2026-12-14,24974478,Sensei's Divining Top,2x2,Normal,true,1
-2026-12-14,24974478,Sire of Seven Deaths,fdn,Normal,true,0
-2026-12-14,24974478,Thassa's Oracle,thb,Normal,true,1
-2026-12-14,24974478,The Reality Chip,neo,Normal,true,1
-2026-12-14,24974478,Ugin's Mastery,cmm,Normal,true,0
-2026-12-14,24974478,"Wan Shi Tong, All-Knowing",tle,Foil,false,0
-2026-12-14,24974478,Wurmcoil Engine,sld,Foil,false,0
 2026-12-14,26722467,"Agent Bishop, Man in Black",tmt,Normal,true,0
 2026-12-14,26722467,Maester Seymour,fic,Normal,false,1
 2026-12-15,5714358,"Appa, Steadfast Guardian",tla,Normal,false,1
