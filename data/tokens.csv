@@ -19,9 +19,10 @@ Sarah Jane Smith,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — C
 Transmutation Font,,496e1083-c792-40a4-adf4-fec1d559cd5e,Clue,Token Artifact — Clue,,,,"{2}, Sacrifice this token: Draw a card.",eb9d9cc3-969d-4bb7-a3cd-d2e2aea1410e
 "Urza, Lord High Artificer",,ee740c48-59cd-4fcc-b4a5-fe3dde1361d5,Construct,Token Artifact Creature — Construct,0,0,,This creature gets +1/+1 for each artifact you control.,4ad1fd1a-9c1e-4b01-974e-84f18d325cfc
 Darkstar Augur,,08887c45-02e5-40a3-b13f-5245a80938ff,Darkstar Augur,Token Creature — Bat Warlock,1,1,B,"Flying / At the beginning of your upkeep, reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. / (This token's mana cost is {2}{B}.)",01b55966-0910-484d-9b2b-0a59233c44c4
+Desculpting Blast,,1c68ec5e-2ffa-48b7-b369-4b6148d9dce4,Drone,Token Artifact Creature — Drone,1,1,,Flying / This token can block only creatures with flying.,3fcf8950-117a-4587-8522-79001dffa500
 The Lonely Mountain,,c92fc51f-5d4e-4e41-bcbc-4259d36f9f39,Dwarf,Token Creature — Dwarf,2,2,R,,9fcb3a3f-c0d4-43d4-8549-826a38bfa27d
 Idol of Oblivion,,41014a6a-0f5b-48ae-8cb8-9a89f0f0180f,Eldrazi,Token Creature — Eldrazi,10,10,,,c9854bcf-8729-45b9-9ea3-c43898e4fe5f
-Generous Gift,,079c46cc-feb0-4998-8593-c8b739afdb82,Elephant,Token Creature — Elephant,3,3,G,,f0a8841d-1d2d-429f-a14d-bb2251dbf898
+Generous Gift,,079c46cc-feb0-4998-8593-c8b739afdb82,Elephant,Token Creature — Elephant,3,3,G,,fb9a8f49-5b72-4480-ac58-904b7707ac0b
 Bitterbloom Bearer,,521939c6-cf5a-4b92-874f-11f2889061d7,Faerie,Token Creature — Faerie,1,1,UB,Flying,01524db2-c96f-4902-8394-bc7a7128e573
 Faerie Slumber Party,,6004bdef-b952-40db-9113-921e6d6b8964,Faerie,Token Creature — Faerie,1,1,U,Flying / This creature can block only creatures with flying.,0f9a993f-1f2b-4b17-b415-e975b7873e18
 Notorious Throng,,741b9f0d-8c0d-4865-b177-fb64b687ad11,Faerie Rogue,Token Creature — Faerie Rogue,1,1,B,Flying,01e6b701-d7a4-400d-b5f1-b6ef725248d1
@@ -95,7 +96,6 @@ Knuckles the Echidna,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifa
 "Malcolm, Keen-Eyed Navigator",,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",c860c832-ab9d-4618-9d7b-6e9e2807c885
 Monument to Endurance,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",ba7638ef-114b-4055-9855-390f82b7d5c5
 Nuka-Cola Vending Machine,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",1d74d012-66ca-4a0c-9e90-e31e96730d4d
-Orochi Soul-Reaver,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",7ec6f053-96f7-4e57-b2eb-4e7699a40a4f
 Professional Face-Breaker,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",93116d98-2dad-4b80-a3af-9e36e34da6d4
 "Prosper, Tome-Bound",,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",a3a684b7-27e0-4d9e-a064-9e03c6e50c89
 Tataru Taru,,3c549374-6c37-42e0-8d88-a8555d46732d,Treasure,Token Artifact — Treasure,,,,"{T}, Sacrifice this token: Add one mana of any color.",e5f4f810-f95a-41ac-9c3b-47254c03e766
